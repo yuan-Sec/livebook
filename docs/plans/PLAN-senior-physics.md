@@ -1052,3 +1052,7 @@
 3. **必修二、三必做**：projectile、projectilepaper、centripetal、fallenergy、capacitor、micrometer、wirewinding、resistivity、multimeter、batteryemf
 4. **选择性必修必做**：momentum、ballrange、pendulumgravity、glasspins、lenzcoil、transformer、lightswitch、dooralarm、oilfilm、gasisotherm
 5. **其余约 35 课**：按价值排，必做做完再定
+| molecularpotential | 1.4 分子动能和分子势能 | 图1.4-2 分子间的作用力与分子势能 | 19 | 拖动分子B改变间距看F与Ep曲线，在斥力区、r0、引力区记录找Ep最低点，调温度看平均动能 | 本地试玩 |
+| thermalscale | 2.1 温度和温标 | 图2.1-1 两个系统的热平衡过程 | 24 | 拖动传热进度看A、B温度计液柱趋于一致，记录不同时刻温差验证热平衡，切换热容比看平衡温度，附温标换算与绝对零度外推 | 本地试玩 |
+| secondlaw | 3.4 热力学第二定律 | 图3.4-2 热机工作时的能流分配 | 64 | 热机/冰箱能流管道与飞轮，拖放热Qc看效率与卡诺上限，判定单一热库全变功与不供电冰箱的不可能工况 | 本地试玩 |
+| matterwave | 4.5 粒子的波动性和量子力学的建立 | 图4.5-2 电子干涉条纹 | 97 | 电子枪双缝荧光屏实时画干涉条纹，拖加速电压看λ与条纹间距变化，对比电子/质子/子弹验证λ∝1/√U | 本地试玩 |
