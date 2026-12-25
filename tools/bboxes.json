@@ -1208,6 +1208,19 @@
    516
   ]
  },
+ "lavoisier": {
+  "id": "lavoisier",
+  "book": "huaxue-9s",
+  "sec": "课题1 我们周围的空气",
+  "fig": "图2-2 拉瓦锡研究空气成分",
+  "page": 36,
+  "bbox": [
+   216,
+   486,
+   430,
+   643
+  ]
+ },
  "airoxygen": {
   "id": "airoxygen",
   "book": "huaxue-9s",
@@ -1676,6 +1689,19 @@
    288
   ]
  },
+ "latlon": {
+  "id": "latlon",
+  "book": "dili-7s",
+  "sec": "第二节 地球与地球仪",
+  "fig": "图1.17 利用经纬网定位",
+  "page": 23,
+  "bbox": [
+   150,
+   425,
+   328,
+   612
+  ]
+ },
  "revolution": {
   "id": "revolution",
   "book": "dili-7s",
@@ -1709,10 +1735,2800 @@
   "fig": "图4.16 水和沙的温度变化实验示意",
   "page": 82,
   "bbox": [
-   61,
-   152,
-   437,
+   110,
+   292,
+   345,
    482
+  ]
+ },
+ "tempcurve": {
+  "id": "tempcurve",
+  "book": "dili-7s",
+  "sec": "第二节 气温的变化与分布",
+  "fig": "图4.11 绘制气温年变化曲线图",
+  "page": 78,
+  "bbox": [
+   150,
+   398,
+   340,
+   632
+  ]
+ },
+ "raincol": {
+  "id": "raincol",
+  "book": "dili-7s",
+  "sec": "第三节 降水的变化与分布",
+  "fig": "图4.20 绘制降水量柱状图",
+  "page": 85,
+  "bbox": [
+   200,
+   410,
+   372,
+   590
+  ]
+ },
+ "mapread": {
+  "id": "mapread",
+  "book": "dili-7s",
+  "sec": "第一节 地图的阅读",
+  "fig": "图2.2 台南延平郡王祠景区地图",
+  "page": 32,
+  "bbox": [
+   198,
+   322,
+   448,
+   580
+  ]
+ },
+ "jieti": {
+  "id": "jieti",
+  "book": "dili-8s",
+  "sec": "第一节 地形",
+  "fig": "图2.1 中国地势三级阶梯及沿36°N纬线的地形剖面示意",
+  "page": 28,
+  "bbox": [
+   48,
+   538,
+   448,
+   666
+  ]
+ },
+ "shushui": {
+  "id": "shushui",
+  "book": "dili-8s",
+  "sec": "跨学科主题学习 探究“束水攻沙”原理",
+  "fig": "图1 河流过水横截面示意",
+  "page": 57,
+  "bbox": [
+   68,
+   474,
+   462,
+   586
+  ]
+ },
+ "jieqi": {
+  "id": "jieqi",
+  "book": "dili-8x",
+  "sec": "跨学科主题学习 了解二十四节气",
+  "fig": "图1 二十四节气的划分",
+  "page": 14,
+  "bbox": [
+   58,
+   148,
+   445,
+   345
+  ]
+ },
+ "shuitu": {
+  "id": "shuitu",
+  "book": "dili-8x",
+  "sec": "第三节 世界最大的黄土堆积区——黄土高原",
+  "fig": "图7.29 在相同条件下植被对水土流失的影响",
+  "page": 37,
+  "bbox": [
+   70,
+   402,
+   470,
+   592
+  ]
+ },
+ "earthsun": {
+  "id": "earthsun",
+  "book": "dili-xb1",
+  "sec": "第一章第二节 地球运动的地理意义",
+  "fig": "图1.15 北纬40°地区二分二至日正午太阳高度和日出日落的大致时间",
+  "page": 14,
+  "bbox": [
+   246,
+   498,
+   548,
+   742
+  ]
+ },
+ "rockcycle": {
+  "id": "rockcycle",
+  "book": "dili-xb1",
+  "sec": "第二章第一节 塑造地表形态的力量",
+  "fig": "图2.10 岩石圈物质循环示意",
+  "page": 28,
+  "bbox": [
+   60,
+   100,
+   540,
+   550
+  ]
+ },
+ "plates": {
+  "id": "plates",
+  "book": "dili-xb1",
+  "sec": "第二章第二节 构造地貌的形成",
+  "fig": "图2.20 六大板块分布示意",
+  "page": 33,
+  "bbox": [
+   120,
+   222,
+   490,
+   500
+  ]
+ },
+ "fold": {
+  "id": "fold",
+  "book": "dili-xb1",
+  "sec": "第二章第二节 构造地貌的形成",
+  "fig": "图2.16 背斜成谷、向斜成山示意",
+  "page": 31,
+  "bbox": [
+   64,
+   248,
+   492,
+   438
+  ]
+ },
+ "fault": {
+  "id": "fault",
+  "book": "dili-xb1",
+  "sec": "第二章第二节 构造地貌的形成",
+  "fig": "图2.17 断层两侧岩石运动示意",
+  "page": 31,
+  "bbox": [
+   66,
+   576,
+   534,
+   740
+  ]
+ },
+ "river": {
+  "id": "river",
+  "book": "dili-xb1",
+  "sec": "第二章第三节 河流地貌的发育",
+  "fig": "图2.27 河谷的演变",
+  "page": 37,
+  "bbox": [
+   64,
+   424,
+   270,
+   676
+  ]
+ },
+ "front": {
+  "id": "front",
+  "book": "dili-xb1",
+  "sec": "第三章第一节 常见天气系统",
+  "fig": "图3.2 锋的形成",
+  "page": 47,
+  "bbox": [
+   64,
+   52,
+   376,
+   249
+  ]
+ },
+ "belts": {
+  "id": "belts",
+  "book": "dili-xb1",
+  "sec": "第三章第二节 气压带和风带",
+  "fig": "图3.10 地球上的气压带和风带",
+  "page": 53,
+  "bbox": [
+   52,
+   58,
+   330,
+   345
+  ]
+ },
+ "monsoon": {
+  "id": "monsoon",
+  "book": "dili-xb1",
+  "sec": "第三章第二节 气压带和风带",
+  "fig": "图3.15 大陆空气柱",
+  "page": 57,
+  "bbox": [
+   62,
+   40,
+   505,
+   250
+  ]
+ },
+ "current": {
+  "id": "current",
+  "book": "dili-xb1",
+  "sec": "第四章第二节 洋流",
+  "fig": "图4.11 全球风带和世界洋流模式",
+  "page": 74,
+  "bbox": [
+   222,
+   68,
+   528,
+   358
+  ]
+ },
+ "enso": {
+  "id": "enso",
+  "book": "dili-xb1",
+  "sec": "第四章第三节 海—气相互作用",
+  "fig": "图4.18 正常年份热带太平洋上空的大气热力环流模式",
+  "page": 79,
+  "bbox": [
+   68,
+   196,
+   398,
+   410
+  ]
+ },
+ "zonation": {
+  "id": "zonation",
+  "book": "dili-xb1",
+  "sec": "第五章第二节 自然环境的地域差异性",
+  "fig": "图5.12 喜马拉雅山脉的垂直地域分异",
+  "page": 93,
+  "bbox": [
+   66,
+   194,
+   476,
+   410
+  ]
+ },
+ "cyclone": {
+  "id": "cyclone",
+  "book": "dili-xb1",
+  "sec": "第三章第一节 常见天气系统",
+  "fig": "图3.6 北半球气旋的形成及其天气",
+  "page": 49,
+  "bbox": [
+   62,
+   272,
+   497,
+   460
+  ]
+ },
+ "karst": {
+  "id": "karst",
+  "book": "dili-bx1",
+  "sec": "第四章第一节 常见地貌类型",
+  "fig": "图4.2 地表喀斯特地貌景观演变示意",
+  "page": 71,
+  "bbox": [
+   120,
+   92,
+   470,
+   422
+  ]
+ },
+ "water": {
+  "id": "water",
+  "book": "dili-bx1",
+  "sec": "第三章第一节 水循环",
+  "fig": "图3.2 水循环示意",
+  "page": 51,
+  "bbox": [
+   0,
+   398,
+   595,
+   712
+  ]
+ },
+ "tide": {
+  "id": "tide",
+  "book": "dili-bx1",
+  "sec": "第三章第三节 海水的运动",
+  "fig": "图3.22 福建霞浦紫菜养殖场",
+  "page": 63,
+  "bbox": [
+   66,
+   292,
+   378,
+   500
+  ]
+ },
+ "heat": {
+  "id": "heat",
+  "book": "dili-bx1",
+  "sec": "第二章第二节 大气受热过程和大气运动",
+  "fig": "图2.10 地球和月球表面辐射过程示意",
+  "page": 39,
+  "bbox": [
+   42,
+   420,
+   558,
+   700
+  ]
+ },
+ "thermal": {
+  "id": "thermal",
+  "book": "dili-bx1",
+  "sec": "第二章第二节 大气受热过程和大气运动",
+  "fig": "图2.11 热力环流的形成示意",
+  "page": 40,
+  "bbox": [
+   57,
+   338,
+   304,
+   697
+  ]
+ },
+ "urban": {
+  "id": "urban",
+  "book": "dili-bx2",
+  "sec": "第二章第一节 乡村和城镇空间结构",
+  "fig": "图2.7 某城市各类土地利用付租能力随距离递减示意",
+  "page": 32,
+  "bbox": [
+   50,
+   255,
+   340,
+   520
+  ]
+ },
+ "industry": {
+  "id": "industry",
+  "book": "dili-bx2",
+  "sec": "第三章第二节 工业区位因素及其变化",
+  "fig": "图3.18 工业主要区位因素",
+  "page": 68,
+  "bbox": [
+   215,
+   120,
+   528,
+   380
+  ]
+ },
+ "basin": {
+  "id": "basin",
+  "book": "dili-xb2",
+  "sec": "第四章第一节 流域内协调发展",
+  "fig": "图4.5 黄河下游的“地上河”示意",
+  "page": 67,
+  "bbox": [
+   58,
+   228,
+   540,
+   336
+  ]
+ },
+ "fufu": {
+  "id": "fufu",
+  "book": "shuxue-7s",
+  "sec": "2.2.1 有理数的乘法",
+  "fig": "思考 有理数的乘法法则",
+  "page": 44,
+  "bbox": [
+   44,
+   308,
+   456,
+   434
+  ]
+ },
+ "zhankai": {
+  "id": "zhankai",
+  "book": "shuxue-7s",
+  "sec": "6.1.1 立体图形与平面图形",
+  "fig": "图6.1-9 展开图",
+  "page": 159,
+  "bbox": [
+   68,
+   427,
+   476,
+   669
+  ]
+ },
+ "riverhorse": {
+  "id": "riverhorse",
+  "book": "shuxue-8s",
+  "sec": "综合与实践 最短路径问题",
+  "fig": "图2 牧民饮马",
+  "page": 100,
+  "bbox": [
+   280,
+   540,
+   372,
+   602
+  ]
+ },
+ "gougu": {
+  "id": "gougu",
+  "book": "shuxue-8x",
+  "sec": "20.1 勾股定理及其应用",
+  "fig": "图20.1-3 勾股定理的猜想",
+  "page": 30,
+  "bbox": [
+   112,
+   128,
+   290,
+   240
+  ]
+ },
+ "yici": {
+  "id": "yici",
+  "book": "shuxue-8x",
+  "sec": "23.2 一次函数的图象和性质",
+  "fig": "图23.2-3 一次函数的图象",
+  "page": 125,
+  "bbox": [
+   240,
+   530,
+   480,
+   708
+  ]
+ },
+ "mayi": {
+  "id": "mayi",
+  "book": "shuxue-8x",
+  "sec": "第二十章 勾股定理 复习题",
+  "fig": "复习题 长方体石凳上的最短路径",
+  "page": 50,
+  "bbox": [
+   300,
+   330,
+   456,
+   446
+  ]
+ },
+ "inscribed": {
+  "id": "inscribed",
+  "book": "shuxue-9s",
+  "sec": "29.2.3 圆周角",
+  "fig": "图29.2-5 圆周角",
+  "page": 133,
+  "bbox": [
+   378,
+   418,
+   458,
+   512
+  ]
+ },
+ "touhu": {
+  "id": "touhu",
+  "book": "shuxue-9s",
+  "sec": "26.2.2 二次函数 y=a(x−h)²+k 的图象和性质",
+  "fig": "图26.2-8 抛物线的平移",
+  "page": 45,
+  "bbox": [
+   328,
+   70,
+   478,
+   242
+  ]
+ },
+ "peifang": {
+  "id": "peifang",
+  "book": "shuxue-9s",
+  "sec": "25.2.1 配方法",
+  "fig": "思考 怎样解方程 x²+6x+4=0",
+  "page": 13,
+  "bbox": [
+   66,
+   140,
+   476,
+   333
+  ]
+ },
+ "fanbili": {
+  "id": "fanbili",
+  "book": "shuxue-9s",
+  "sec": "27.2 反比例函数的图象和性质",
+  "fig": "图27.2-1 反比例函数的图象",
+  "page": 74,
+  "bbox": [
+   56,
+   236,
+   260,
+   410
+  ]
+ },
+ "zhanfang": {
+  "id": "zhanfang",
+  "book": "shuxue-9s",
+  "sec": "29.3 弧长和扇形面积",
+  "fig": "图29.3-6 圆锥的侧面展开图",
+  "page": 143,
+  "bbox": [
+   64,
+   110,
+   470,
+   245
+  ]
+ },
+ "budengshi": {
+  "id": "budengshi",
+  "book": "shuxue-7x",
+  "sec": "11.1.2 不等式的性质",
+  "fig": "不等式的性质3",
+  "page": 131,
+  "bbox": [
+   68,
+   196,
+   476,
+   364
+  ]
+ },
+ "u6open": {
+  "id": "u6open",
+  "book": "yingyu-9s",
+  "sec": "Unit 6 Beyond Earth",
+  "fig": "Unit 6",
+  "page": 59,
+  "bbox": [
+   40,
+   40,
+   480,
+   600
+  ]
+ },
+ "starreach": {
+  "id": "starreach",
+  "book": "yingyu-9s",
+  "sec": "Unit 6 Beyond Earth",
+  "fig": "Section B 1b",
+  "page": 64,
+  "bbox": [
+   60,
+   195,
+   505,
+   360
+  ]
+ },
+ "squatsupport": {
+  "id": "squatsupport",
+  "book": "wuli-hs1",
+  "sec": "4.6 超重和失重",
+  "fig": "图4.6-5 观察下蹲和站起时的支持力",
+  "page": 114,
+  "bbox": [
+   306,
+   596,
+   511,
+   747
+  ]
+ },
+ "handtape": {
+  "id": "handtape",
+  "book": "wuli-hs1",
+  "sec": "1.3 位置变化快慢的描述——速度",
+  "fig": "图1.3-2 手拉纸带测速度",
+  "page": 27,
+  "bbox": [
+   63,
+   78,
+   537,
+   149
+  ]
+ },
+ "actionreaction": {
+  "id": "actionreaction",
+  "book": "wuli-hs1",
+  "sec": "3.3 牛顿第三定律",
+  "fig": "图3.3-3 用弹簧测力计探究作用力和反作用力的关系",
+  "page": 73,
+  "bbox": [
+   323,
+   143,
+   537,
+   245
+  ]
+ },
+ "tickertape": {
+  "id": "tickertape",
+  "book": "wuli-hs1",
+  "sec": "2.1 探究小车速度随时间变化的规律",
+  "fig": "图2.1-1 探究小车速度随时间变化的规律",
+  "page": 40,
+  "bbox": [
+   12,
+   690,
+   586,
+   810
+  ]
+ },
+ "hookelaw": {
+  "id": "hookelaw",
+  "book": "wuli-hs1",
+  "sec": "3.1 重力与弹力",
+  "fig": "图3.1-8 探究弹簧弹力与形变量的关系",
+  "page": 64,
+  "bbox": [
+   111,
+   532,
+   470,
+   736
+  ]
+ },
+ "newtontube": {
+  "id": "newtontube",
+  "book": "wuli-hs1",
+  "sec": "2.4 自由落体运动",
+  "fig": "图2.4-1 比较铁片和羽毛的下落",
+  "page": 52,
+  "bbox": [
+   59,
+   160,
+   198,
+   312
+  ]
+ },
+ "fallacceleration": {
+  "id": "fallacceleration",
+  "book": "wuli-hs1",
+  "sec": "2.4 自由落体运动",
+  "fig": "图2.4-2 研究自由落体运动规律",
+  "page": 52,
+  "bbox": [
+   75,
+   617,
+   164,
+   725
+  ]
+ },
+ "staticfriction": {
+  "id": "staticfriction",
+  "book": "wuli-hs1",
+  "sec": "3.2 摩擦力",
+  "fig": "图3.2-4 测量最大静摩擦力",
+  "page": 70,
+  "bbox": [
+   58,
+   58,
+   198,
+   152
+  ]
+ },
+ "forceaddition": {
+  "id": "forceaddition",
+  "book": "wuli-hs1",
+  "sec": "3.4 力的合成和分解",
+  "fig": "图3.4-3 探究两个互成角度的力的合成规律",
+  "page": 77,
+  "bbox": [
+   277,
+   258,
+   534,
+   442
+  ]
+ },
+ "newtoncart": {
+  "id": "newtoncart",
+  "book": "wuli-hs1",
+  "sec": "4.2 加速度与力、质量的关系",
+  "fig": "图4.2-2 探究加速度与力、质量的关系",
+  "page": 94,
+  "bbox": [
+   92,
+   274,
+   504,
+   395
+  ]
+ },
+ "pairedcarts": {
+  "id": "pairedcarts",
+  "book": "wuli-hs1",
+  "sec": "4.2 加速度与力、质量的关系",
+  "fig": "图4.2-3 通过位移之比测量加速度之比",
+  "page": 94,
+  "bbox": [
+   301,
+   575,
+   514,
+   671
+  ]
+ },
+ "pointframe": {
+  "id": "pointframe",
+  "book": "wuli-hs1",
+  "sec": "1.1 质点 参考系",
+  "fig": "图1.1-2 “香蕉球”示意图",
+  "page": 17,
+  "bbox": [
+   60,
+   155,
+   385,
+   435
+  ]
+ },
+ "displacement": {
+  "id": "displacement",
+  "book": "wuli-hs1",
+  "sec": "1.2 时间 位移",
+  "fig": "图1.2-5 位置坐标的变化量表示位移",
+  "page": 21,
+  "bbox": [
+   140,
+   125,
+   375,
+   185
+  ]
+ },
+ "acceleration": {
+  "id": "acceleration",
+  "book": "wuli-hs1",
+  "sec": "1.4 加速度",
+  "fig": "图1.4-2 从v-t图像看物体的加速度",
+  "page": 33,
+  "bbox": [
+   390,
+   60,
+   535,
+   250
+  ]
+ },
+ "uniformv": {
+  "id": "uniformv",
+  "book": "wuli-hs1",
+  "sec": "2.2 匀变速直线运动的速度与时间的关系",
+  "fig": "图2.2-1 匀变速直线运动的 v-t 图像",
+  "page": 43,
+  "bbox": [
+   400,
+   420,
+   532,
+   520
+  ]
+ },
+ "uniformx": {
+  "id": "uniformx",
+  "book": "wuli-hs1",
+  "sec": "2.3 匀变速直线运动的位移与时间的关系",
+  "fig": "图2.3-1 利用 v-t 图像求位移",
+  "page": 46,
+  "bbox": [
+   68,
+   505,
+   200,
+   530
+  ]
+ },
+ "forcebalance": {
+  "id": "forcebalance",
+  "book": "wuli-hs1",
+  "sec": "3.5 共点力的平衡",
+  "fig": "图3.5-4 正交分解法",
+  "page": 82,
+  "bbox": [
+   60,
+   520,
+   200,
+   640
+  ]
+ },
+ "inertia": {
+  "id": "inertia",
+  "book": "wuli-hs1",
+  "sec": "4.1 牛顿第一定律",
+  "fig": "图4.1-1 现代人所做伽利略斜面实验的频闪照片（组合图）",
+  "page": 88,
+  "bbox": [
+   240,
+   260,
+   535,
+   625
+  ]
+ },
+ "newton2": {
+  "id": "newton2",
+  "book": "wuli-hs1",
+  "sec": "4.3 牛顿第二定律",
+  "fig": "图4.3-1 探究加速度与力、质量的关系",
+  "page": 98,
+  "bbox": [
+   60,
+   460,
+   200,
+   600
+  ]
+ },
+ "units": {
+  "id": "units",
+  "book": "wuli-hs1",
+  "sec": "4.4 力学单位制",
+  "fig": "表 国际单位制的基本单位",
+  "page": 104,
+  "bbox": [
+   60,
+   450,
+   530,
+   600
+  ]
+ },
+ "newtonapp": {
+  "id": "newtonapp",
+  "book": "wuli-hs1",
+  "sec": "4.5 牛顿运动定律的应用",
+  "fig": "图4.5-1 冰壶运动",
+  "page": 108,
+  "bbox": [
+   395,
+   710,
+   535,
+   760
+  ]
+ },
+ "tangenttrack": {
+  "id": "tangenttrack",
+  "book": "wuli-hs2",
+  "sec": "5.1 曲线运动",
+  "fig": "图5.1-1 钢球离开弯道的方向",
+  "page": 6,
+  "bbox": [
+   78,
+   620,
+   194,
+   742
+  ]
+ },
+ "waxmotion": {
+  "id": "waxmotion",
+  "book": "wuli-hs2",
+  "sec": "5.2 运动的合成与分解",
+  "fig": "图5.2-1 蜡块的运动",
+  "page": 10,
+  "bbox": [
+   58,
+   530,
+   244,
+   690
+  ]
+ },
+ "projectile": {
+  "id": "projectile",
+  "book": "wuli-hs2",
+  "sec": "5.3 实验：探究平抛运动的特点",
+  "fig": "图5.3-2 研究平抛运动的竖直分运动",
+  "page": 15,
+  "bbox": [
+   416,
+   621,
+   507,
+   736
+  ]
+ },
+ "projectilepaper": {
+  "id": "projectilepaper",
+  "book": "wuli-hs2",
+  "sec": "5.3 实验：探究平抛运动的特点",
+  "fig": "图5.3-3 用落点探究平抛的水平分运动",
+  "page": 16,
+  "bbox": [
+   359,
+   194,
+   527,
+   318
+  ]
+ },
+ "centripetal": {
+  "id": "centripetal",
+  "book": "wuli-hs2",
+  "sec": "6.2 向心力",
+  "fig": "图6.2-4 向心力演示器",
+  "page": 33,
+  "bbox": [
+   62,
+   56,
+   303,
+   239
+  ]
+ },
+ "fallenergy": {
+  "id": "fallenergy",
+  "book": "wuli-hs2",
+  "sec": "8.5 实验：验证机械能守恒定律",
+  "fig": "图8.5-2 研究自由下落物体的机械能",
+  "page": 100,
+  "bbox": [
+   376,
+   405,
+   522,
+   619
+  ]
+ },
+ "inclineenergy": {
+  "id": "inclineenergy",
+  "book": "wuli-hs2",
+  "sec": "8.5 实验：验证机械能守恒定律",
+  "fig": "图8.5-4 研究沿斜面下滑物体的机械能",
+  "page": 101,
+  "bbox": [
+   76,
+   628,
+   527,
+   750
+  ]
+ },
+ "projectilelaw": {
+  "id": "projectilelaw",
+  "book": "wuli-hs2",
+  "sec": "5.4 抛体运动的规律",
+  "fig": "图5.4-1 平抛运动的速度",
+  "page": 18,
+  "bbox": [
+   60,
+   100,
+   200,
+   260
+  ]
+ },
+ "circularmotion": {
+  "id": "circularmotion",
+  "book": "wuli-hs2",
+  "sec": "6.1 圆周运动",
+  "fig": "图6.1-2 齿轮传动",
+  "page": 28,
+  "bbox": [
+   60,
+   290,
+   200,
+   430
+  ]
+ },
+ "centripetalacc": {
+  "id": "centripetalacc",
+  "book": "wuli-hs2",
+  "sec": "6.3 向心加速度",
+  "fig": "图6.3-1 匀速圆周运动的加速度方向",
+  "page": 35,
+  "bbox": [
+   400,
+   320,
+   535,
+   470
+  ]
+ },
+ "circularlife": {
+  "id": "circularlife",
+  "book": "wuli-hs2",
+  "sec": "6.4 生活中的圆周运动",
+  "fig": "图6.4-4 汽车通过拱形桥",
+  "page": 40,
+  "bbox": [
+   65,
+   260,
+   195,
+   350
+  ]
+ },
+ "kepler": {
+  "id": "kepler",
+  "book": "wuli-hs2",
+  "sec": "7.1 行星的运动",
+  "fig": "图7.1-1 用细绳和两只图钉画椭圆",
+  "page": 49,
+  "bbox": [
+   65,
+   270,
+   215,
+   388
+  ]
+ },
+ "gravitation": {
+  "id": "gravitation",
+  "book": "wuli-hs2",
+  "sec": "7.2 万有引力定律",
+  "fig": "图7.2-1 太阳与行星间的引力",
+  "page": 54,
+  "bbox": [
+   60,
+   45,
+   195,
+   172
+  ]
+ },
+ "weighplanet": {
+  "id": "weighplanet",
+  "book": "wuli-hs2",
+  "sec": "7.3 万有引力理论的成就",
+  "fig": "图7.3-1 木星和它的卫星",
+  "page": 61,
+  "bbox": [
+   399,
+   60,
+   536,
+   178
+  ]
+ },
+ "cosmicvelocity": {
+  "id": "cosmicvelocity",
+  "book": "wuli-hs2",
+  "sec": "7.4 宇宙航行",
+  "fig": "图7.4-1 三个宇宙速度",
+  "page": 64,
+  "bbox": [
+   50,
+   415,
+   230,
+   605
+  ]
+ },
+ "relativity": {
+  "id": "relativity",
+  "book": "wuli-hs2",
+  "sec": "7.5 相对论时空观与牛顿力学的局限性",
+  "fig": "图7.5-1 闪光是否同时到达前后两壁",
+  "page": 70,
+  "bbox": [
+   215,
+   330,
+   535,
+   395
+  ]
+ },
+ "workpower": {
+  "id": "workpower",
+  "book": "wuli-hs2",
+  "sec": "8.1 功与功率",
+  "fig": "图8.1-1 物体在力F的作用下发生位移l",
+  "page": 78,
+  "bbox": [
+   230,
+   640,
+   515,
+   702
+  ]
+ },
+ "gravpotential": {
+  "id": "gravpotential",
+  "book": "wuli-hs2",
+  "sec": "8.2 重力势能",
+  "fig": "图8.2-1 研究物体运动时重力做的功",
+  "page": 83,
+  "bbox": [
+   90,
+   615,
+   355,
+   740
+  ]
+ },
+ "kinetictheorem": {
+  "id": "kinetictheorem",
+  "book": "wuli-hs2",
+  "sec": "8.3 动能和动能定理",
+  "fig": "图8.3-1 物体在恒力作用下运动",
+  "page": 88,
+  "bbox": [
+   270,
+   535,
+   480,
+   575
+  ]
+ },
+ "mechanicalenergy": {
+  "id": "mechanicalenergy",
+  "book": "wuli-hs2",
+  "sec": "8.4 机械能守恒定律",
+  "fig": "图8.4-3 物体沿光滑曲面滑下",
+  "page": 95,
+  "bbox": [
+   400,
+   165,
+   535,
+   285
+  ]
+ },
+ "mutualinduction": {
+  "id": "mutualinduction",
+  "book": "wuli-hs3",
+  "sec": "13.3 电磁感应现象及应用",
+  "fig": "图13.3-3 探究感应电流产生的条件",
+  "page": 119,
+  "bbox": [
+   292,
+   518,
+   511,
+   626
+  ]
+ },
+ "staticshielding": {
+  "id": "staticshielding",
+  "book": "wuli-hs3",
+  "sec": "9.4 静电的防止与利用",
+  "fig": "图9.4-5 观察静电屏蔽",
+  "page": 24,
+  "bbox": [
+   60,
+   106,
+   185,
+   200
+  ]
+ },
+ "staticinduction": {
+  "id": "staticinduction",
+  "book": "wuli-hs3",
+  "sec": "9.1 电荷",
+  "fig": "图9.1-3 观察静电感应",
+  "page": 7,
+  "bbox": [
+   352,
+   591,
+   553,
+   689
+  ]
+ },
+ "capacitor": {
+  "id": "capacitor",
+  "book": "wuli-hs3",
+  "sec": "10.4 电容器的电容",
+  "fig": "图10.4-1 观察电容器的充、放电现象",
+  "page": 42,
+  "bbox": [
+   55,
+   578,
+   200,
+   681
+  ]
+ },
+ "capacitorsharing": {
+  "id": "capacitorsharing",
+  "book": "wuli-hs3",
+  "sec": "10.4 电容器的电容",
+  "fig": "图10.4-4 用两只电容器研究电荷量与电压",
+  "page": 44,
+  "bbox": [
+   58,
+   247,
+   201,
+   338
+  ]
+ },
+ "amperefactors": {
+  "id": "amperefactors",
+  "book": "wuli-hs3",
+  "sec": "13.2 磁感应强度",
+  "fig": "图13.2-1 探究安培力大小的影响因素",
+  "page": 114,
+  "bbox": [
+   42,
+   50,
+   230,
+   216
+  ]
+ },
+ "fourconductors": {
+  "id": "fourconductors",
+  "book": "wuli-hs3",
+  "sec": "11.2 导体的电阻",
+  "fig": "图11.2-2 用串联电压比研究导体电阻",
+  "page": 62,
+  "bbox": [
+   225,
+   190,
+   520,
+   311
+  ]
+ },
+ "caliper": {
+  "id": "caliper",
+  "book": "wuli-hs3",
+  "sec": "11.3 长度的测量及测量工具的选用",
+  "fig": "图11.3-1 游标卡尺测圆管的外径与内径",
+  "page": 66,
+  "bbox": [
+   147,
+   531,
+   530,
+   675
+  ]
+ },
+ "micrometer": {
+  "id": "micrometer",
+  "book": "wuli-hs3",
+  "sec": "11.3 长度的测量及测量工具的选用",
+  "fig": "图11.3-4 螺旋测微器测电阻丝直径",
+  "page": 68,
+  "bbox": [
+   214,
+   311,
+   526,
+   507
+  ]
+ },
+ "resistivity": {
+  "id": "resistivity",
+  "book": "wuli-hs3",
+  "sec": "11.3 实验：导体电阻率的测量",
+  "fig": "图11.3-7 金属丝电阻率的测量",
+  "page": 69,
+  "bbox": [
+   403,
+   416,
+   529,
+   546
+  ]
+ },
+ "wirewinding": {
+  "id": "wirewinding",
+  "book": "wuli-hs3",
+  "sec": "11.3 长度测量与工具选用",
+  "fig": "图11.3-8 用刻度尺测量细丝直径",
+  "page": 70,
+  "bbox": [
+   69,
+   234,
+   194,
+   310
+  ]
+ },
+ "multimeter": {
+  "id": "multimeter",
+  "book": "wuli-hs3",
+  "sec": "11.5 实验：练习使用多用电表",
+  "fig": "图11.5-1 练习使用指针式多用电表",
+  "page": 76,
+  "bbox": [
+   214,
+   339,
+   413,
+   602
+  ]
+ },
+ "batteryemf": {
+  "id": "batteryemf",
+  "book": "wuli-hs3",
+  "sec": "12.3 实验：电池电动势和内阻的测量",
+  "fig": "图12.3-1 电池电动势和内阻的测量",
+  "page": 93,
+  "bbox": [
+   395,
+   238,
+   535,
+   322
+  ]
+ },
+ "fruitbattery": {
+  "id": "fruitbattery",
+  "book": "wuli-hs3",
+  "sec": "12.3 实验：电池电动势和内阻的测量",
+  "fig": "图12.3-3 测量水果电池的电动势和内阻",
+  "page": 95,
+  "bbox": [
+   129,
+   505,
+   488,
+   647
+  ]
+ },
+ "coulomb": {
+  "id": "coulomb",
+  "book": "wuli-hs3",
+  "sec": "9.2 库仑定律",
+  "fig": "图9.2-1 扭秤实验装置",
+  "page": 11,
+  "bbox": [
+   400,
+   250,
+   535,
+   518
+  ]
+ },
+ "efield": {
+  "id": "efield",
+  "book": "wuli-hs3",
+  "sec": "9.3 电场 电场强度",
+  "fig": "图9.3-2 场源电荷和试探电荷",
+  "page": 16,
+  "bbox": [
+   60,
+   625,
+   230,
+   702
+  ]
+ },
+ "epotential": {
+  "id": "epotential",
+  "book": "wuli-hs3",
+  "sec": "10.1 电势能和电势",
+  "fig": "图10.1-1 重力场与匀强电场做功对照",
+  "page": 30,
+  "bbox": [
+   60,
+   560,
+   535,
+   685
+  ]
+ },
+ "potentialdiff": {
+  "id": "potentialdiff",
+  "book": "wuli-hs3",
+  "sec": "10.2 电势差",
+  "fig": "图10.2-3 几种电场的等势面和电场线",
+  "page": 37,
+  "bbox": [
+   60,
+   580,
+   535,
+   760
+  ]
+ },
+ "uanded": {
+  "id": "uanded",
+  "book": "wuli-hs3",
+  "sec": "10.3 电势差与电场强度的关系",
+  "fig": "图10.3-1 讨论匀强电场的电势差与电场强度的关系",
+  "page": 39,
+  "bbox": [
+   395,
+   355,
+   535,
+   460
+  ]
+ },
+ "chargedparticle": {
+  "id": "chargedparticle",
+  "book": "wuli-hs3",
+  "sec": "10.5 带电粒子在电场中的运动",
+  "fig": "图10.5-2 带电粒子在电场中的偏转",
+  "page": 50,
+  "bbox": [
+   380,
+   295,
+   535,
+   420
+  ]
+ },
+ "powersource": {
+  "id": "powersource",
+  "book": "wuli-hs3",
+  "sec": "11.1 电源和电流",
+  "fig": "图11.1-2 电源",
+  "page": 58,
+  "bbox": [
+   50,
+   58,
+   178,
+   158
+  ]
+ },
+ "resistorseries": {
+  "id": "resistorseries",
+  "book": "wuli-hs3",
+  "sec": "11.4 串联电路和并联电路",
+  "fig": "图11.4-3 电阻的串联",
+  "page": 73,
+  "bbox": [
+   368,
+   222,
+   482,
+   300
+  ]
+ },
+ "energyconvert": {
+  "id": "energyconvert",
+  "book": "wuli-hs3",
+  "sec": "12.1 电路中的能量转化",
+  "fig": "图12.1-1 电路中电荷定向移动的示意图",
+  "page": 83,
+  "bbox": [
+   362,
+   458,
+   490,
+   548
+  ]
+ },
+ "closedohm": {
+  "id": "closedohm",
+  "book": "wuli-hs3",
+  "sec": "12.2 闭合电路的欧姆定律",
+  "fig": "图12.2-1 闭合电路",
+  "page": 87,
+  "bbox": [
+   362,
+   278,
+   490,
+   410
+  ]
+ },
+ "energysustain": {
+  "id": "energysustain",
+  "book": "wuli-hs3",
+  "sec": "12.4 能源与可持续发展",
+  "fig": "图12.4-1 太阳能的转化",
+  "page": 98,
+  "bbox": [
+   22,
+   18,
+   520,
+   488
+  ]
+ },
+ "magneticfield": {
+  "id": "magneticfield",
+  "book": "wuli-hs3",
+  "sec": "13.1 磁场 磁感线",
+  "fig": "图13.1-6 直线电流的磁感线分布",
+  "page": 110,
+  "bbox": [
+   50,
+   542,
+   175,
+   672
+  ]
+ },
+ "emwaves": {
+  "id": "emwaves",
+  "book": "wuli-hs3",
+  "sec": "13.4 电磁波的发现及应用",
+  "fig": "图13.4-1 电磁波的产生与传播示意图",
+  "page": 124,
+  "bbox": [
+   208,
+   128,
+   468,
+   226
+  ]
+ },
+ "quantum": {
+  "id": "quantum",
+  "book": "wuli-hs3",
+  "sec": "13.5 能量量子化",
+  "fig": "图13.5-2 氦原子光谱",
+  "page": 130,
+  "bbox": [
+   60,
+   384,
+   496,
+   446
+  ]
+ },
+ "singleslit": {
+  "id": "singleslit",
+  "book": "wuli-hsx1",
+  "sec": "4.5 光的衍射",
+  "fig": "图4.5-1 观察光的单缝衍射",
+  "page": 108,
+  "bbox": [
+   55,
+   604,
+   350,
+   752
+  ]
+ },
+ "thinfilminterference": {
+  "id": "thinfilminterference",
+  "book": "wuli-hsx1",
+  "sec": "4.3 光的干涉",
+  "fig": "图4.3-5 观察肥皂膜反射灯焰的干涉",
+  "page": 102,
+  "bbox": [
+   56,
+   454,
+   239,
+   597
+  ]
+ },
+ "springphase": {
+  "id": "springphase",
+  "book": "wuli-hsx1",
+  "sec": "2.2 简谐运动的描述",
+  "fig": "图2.2-4 观察两个小球的振动",
+  "page": 42,
+  "bbox": [
+   87,
+   506,
+   187,
+   575
+  ]
+ },
+ "freespring": {
+  "id": "freespring",
+  "book": "wuli-hsx1",
+  "sec": "2.2 简谐运动的描述",
+  "fig": "图2.2-3 测量弹簧振子的周期",
+  "page": 41,
+  "bbox": [
+   442,
+   587,
+   498,
+   728
+  ]
+ },
+ "forcedvibration": {
+  "id": "forcedvibration",
+  "book": "wuli-hsx1",
+  "sec": "2.6 受迫振动 共振",
+  "fig": "图2.6-2 研究受迫振动的频率",
+  "page": 59,
+  "bbox": [
+   403,
+   239,
+   505,
+   363
+  ]
+ },
+ "coupledpendulums": {
+  "id": "coupledpendulums",
+  "book": "wuli-hsx1",
+  "sec": "2.6 受迫振动 共振",
+  "fig": "图2.6-3 演示共振现象",
+  "page": 59,
+  "bbox": [
+   398,
+   598,
+   525,
+   733
+  ]
+ },
+ "ropewave": {
+  "id": "ropewave",
+  "book": "wuli-hsx1",
+  "sec": "3.1 波的形成",
+  "fig": "图3.1-1 观察绳波的产生和传播",
+  "page": 66,
+  "bbox": [
+   55,
+   605,
+   208,
+   655
+  ]
+ },
+ "longitudinalwave": {
+  "id": "longitudinalwave",
+  "book": "wuli-hsx1",
+  "sec": "3.1 波的形成",
+  "fig": "图3.1-4 观察弹簧形成的波",
+  "page": 68,
+  "bbox": [
+   265,
+   374,
+   483,
+   472
+  ]
+ },
+ "momentum": {
+  "id": "momentum",
+  "book": "wuli-hsx1",
+  "sec": "1.4 实验：验证动量守恒定律",
+  "fig": "图1.4-1 气垫导轨验证动量守恒定律",
+  "page": 22,
+  "bbox": [
+   66,
+   522,
+   521,
+   696
+  ]
+ },
+ "ballrange": {
+  "id": "ballrange",
+  "book": "wuli-hsx1",
+  "sec": "1.4 实验：验证动量守恒定律",
+  "fig": "图1.4-5 用两球落点验证动量守恒",
+  "page": 23,
+  "bbox": [
+   299,
+   508,
+   537,
+   718
+  ]
+ },
+ "pendulumgravity": {
+  "id": "pendulumgravity",
+  "book": "wuli-hsx1",
+  "sec": "2.5 实验：用单摆测量重力加速度",
+  "fig": "图2.5-1 用单摆测量重力加速度",
+  "page": 55,
+  "bbox": [
+   393,
+   467,
+   541,
+   667
+  ]
+ },
+ "wavereflection": {
+  "id": "wavereflection",
+  "book": "wuli-hsx1",
+  "sec": "3.3 波的反射、折射和衍射",
+  "fig": "图3.3-1 水波的反射",
+  "page": 75,
+  "bbox": [
+   330,
+   410,
+   520,
+   531
+  ]
+ },
+ "waverefraction": {
+  "id": "waverefraction",
+  "book": "wuli-hsx1",
+  "sec": "3.3 波的反射、折射和衍射",
+  "fig": "图3.3-2 深浅水中的折射",
+  "page": 76,
+  "bbox": [
+   60,
+   60,
+   197,
+   166
+  ]
+ },
+ "ripplediffraction": {
+  "id": "ripplediffraction",
+  "book": "wuli-hsx1",
+  "sec": "3.3 波的反射、折射和衍射",
+  "fig": "图3.3-3 水波通过宽窄狭缝",
+  "page": 76,
+  "bbox": [
+   59,
+   409,
+   275,
+   488
+  ]
+ },
+ "ropesuperposition": {
+  "id": "ropesuperposition",
+  "book": "wuli-hsx1",
+  "sec": "3.4 波的干涉",
+  "fig": "图3.4-1 观察波的叠加",
+  "page": 78,
+  "bbox": [
+   58,
+   480,
+   245,
+   583
+  ]
+ },
+ "waveinterference": {
+  "id": "waveinterference",
+  "book": "wuli-hsx1",
+  "sec": "3.4 波的干涉",
+  "fig": "图3.4-2 水波的干涉图样",
+  "page": 79,
+  "bbox": [
+   395,
+   365,
+   538,
+   475
+  ]
+ },
+ "totalreflection": {
+  "id": "totalreflection",
+  "book": "wuli-hsx1",
+  "sec": "4.2 全反射",
+  "fig": "图4.2-1 观察全反射现象",
+  "page": 94,
+  "bbox": [
+   125,
+   638,
+   464,
+   747
+  ]
+ },
+ "glasspins": {
+  "id": "glasspins",
+  "book": "wuli-hsx1",
+  "sec": "4.1 光的折射",
+  "fig": "图4.1-3 用插针法测量玻璃砖折射率",
+  "page": 91,
+  "bbox": [
+   381,
+   515,
+   537,
+   658
+  ]
+ },
+ "doubleslit": {
+  "id": "doubleslit",
+  "book": "wuli-hsx1",
+  "sec": "4.4 实验：用双缝干涉测量光的波长",
+  "fig": "图4.4-1 用双缝干涉测量光的波长",
+  "page": 105,
+  "bbox": [
+   66,
+   456,
+   376,
+   542
+  ]
+ },
+ "polarization": {
+  "id": "polarization",
+  "book": "wuli-hsx1",
+  "sec": "4.6 光的偏振 激光",
+  "fig": "图4.6-3 自然光通过偏振片的实验结果",
+  "page": 113,
+  "bbox": [
+   274,
+   380,
+   530,
+   590
+  ]
+ },
+ "momentumdef": {
+  "id": "momentumdef",
+  "book": "wuli-hsx1",
+  "sec": "1.1 动量",
+  "fig": "图1.1-2 碰撞实验",
+  "page": 7,
+  "bbox": [
+   76,
+   738,
+   158,
+   757
+  ]
+ },
+ "momentumtheorem": {
+  "id": "momentumtheorem",
+  "book": "wuli-hsx1",
+  "sec": "1.2 动量定理",
+  "fig": "图1.2-1 力改变物体的动量",
+  "page": 10,
+  "bbox": [
+   56,
+   345,
+   538,
+   487
+  ]
+ },
+ "momentumcons": {
+  "id": "momentumcons",
+  "book": "wuli-hsx1",
+  "sec": "1.3 动量守恒定律",
+  "fig": "图1.3-2 弹簧使静止小车分开",
+  "page": 17,
+  "bbox": [
+   38,
+   572,
+   564,
+   688
+  ]
+ },
+ "collisions": {
+  "id": "collisions",
+  "book": "wuli-hsx1",
+  "sec": "1.5 弹性碰撞和非弹性碰撞",
+  "fig": "图1.5-4 运动物体与静止物体碰撞",
+  "page": 26,
+  "bbox": [
+   49,
+   534,
+   532,
+   761
+  ]
+ },
+ "recoil": {
+  "id": "recoil",
+  "book": "wuli-hsx1",
+  "sec": "1.6 反冲现象 火箭",
+  "fig": "图1.6-2 反冲现象",
+  "page": 30,
+  "bbox": [
+   55,
+   52,
+   269,
+   229
+  ]
+ },
+ "shm": {
+  "id": "shm",
+  "book": "wuli-hsx1",
+  "sec": "2.1 简谐运动",
+  "fig": "图2.1-2 弹簧振子的频闪照片",
+  "page": 37,
+  "bbox": [
+   45,
+   278,
+   571,
+   622
+  ]
+ },
+ "shmenergy": {
+  "id": "shmenergy",
+  "book": "wuli-hsx1",
+  "sec": "2.3 简谐运动的回复力和能量",
+  "fig": "图2.3-1 简谐运动的回复力",
+  "page": 47,
+  "bbox": [
+   63,
+   493,
+   542,
+   719
+  ]
+ },
+ "simplependulum": {
+  "id": "simplependulum",
+  "book": "wuli-hsx1",
+  "sec": "2.4 单摆",
+  "fig": "图2.4-1 分析单摆的回复力",
+  "page": 50,
+  "bbox": null
+ },
+ "wavedesc": {
+  "id": "wavedesc",
+  "book": "wuli-hsx1",
+  "sec": "3.2 波的描述",
+  "fig": "图3.2-1 绳上的横波",
+  "page": 71,
+  "bbox": [
+   63,
+   430,
+   537,
+   511
+  ]
+ },
+ "doppler": {
+  "id": "doppler",
+  "book": "wuli-hsx1",
+  "sec": "3.5 多普勒效应",
+  "fig": "图3.5-2 多普勒效应的模拟实验",
+  "page": 84,
+  "bbox": [
+   56,
+   44,
+   531,
+   354
+  ]
+ },
+ "amperedirection": {
+  "id": "amperedirection",
+  "book": "wuli-hsx2",
+  "sec": "1.1 磁场对通电导线的作用力",
+  "fig": "图1.1-1 观察安培力的方向",
+  "page": 6,
+  "bbox": [
+   72,
+   525,
+   182,
+   647
+  ]
+ },
+ "lorentzbeam": {
+  "id": "lorentzbeam",
+  "book": "wuli-hsx2",
+  "sec": "1.3 带电粒子在匀强磁场中的运动",
+  "fig": "图1.3-2 洛伦兹力演示仪",
+  "page": 18,
+  "bbox": [
+   111,
+   592,
+   198,
+   682
+  ]
+ },
+ "lenzcoil": {
+  "id": "lenzcoil",
+  "book": "wuli-hsx2",
+  "sec": "2.1 楞次定律",
+  "fig": "图2.1-1 探究影响感应电流方向的因素",
+  "page": 29,
+  "bbox": [
+   114,
+   126,
+   485,
+   249
+  ]
+ },
+ "faradaydrop": {
+  "id": "faradaydrop",
+  "book": "wuli-hsx2",
+  "sec": "2.2 法拉第电磁感应定律",
+  "fig": "图2.2-1 探究感应电动势大小的影响因素",
+  "page": 34,
+  "bbox": [
+   402,
+   510,
+   508,
+   622
+  ]
+ },
+ "selfinductionon": {
+  "id": "selfinductionon",
+  "book": "wuli-hsx2",
+  "sec": "2.4 互感和自感",
+  "fig": "图2.4-1 观察通电自感",
+  "page": 45,
+  "bbox": [
+   145,
+   254,
+   265,
+   364
+  ]
+ },
+ "selfinductionoff": {
+  "id": "selfinductionoff",
+  "book": "wuli-hsx2",
+  "sec": "2.4 互感和自感",
+  "fig": "图2.4-3 观察断电自感",
+  "page": 45,
+  "bbox": [
+   403,
+   565,
+   536,
+   659
+  ]
+ },
+ "acgenerator": {
+  "id": "acgenerator",
+  "book": "wuli-hsx2",
+  "sec": "3.1 交变电流",
+  "fig": "图3.1-2 观察交变电流的方向",
+  "page": 54,
+  "bbox": [
+   142,
+   333,
+   455,
+   468
+  ]
+ },
+ "transformer": {
+  "id": "transformer",
+  "book": "wuli-hsx2",
+  "sec": "3.3 变压器",
+  "fig": "图3.3-2 探究变压器原、副线圈电压与匝数的关系",
+  "page": 63,
+  "bbox": [
+   115,
+   147,
+   488,
+   288
+  ]
+ },
+ "lcoscillation": {
+  "id": "lcoscillation",
+  "book": "wuli-hsx2",
+  "sec": "4.1 电磁振荡",
+  "fig": "图4.1-1 观察振荡电路中电压的波形",
+  "page": 75,
+  "bbox": [
+   289,
+   611,
+   538,
+   730
+  ]
+ },
+ "photoresistor": {
+  "id": "photoresistor",
+  "book": "wuli-hsx2",
+  "sec": "5.2 常见传感器的工作原理及应用",
+  "fig": "图5.2-2 观察光敏电阻特性",
+  "page": 101,
+  "bbox": [
+   348,
+   596,
+   537,
+   696
+  ]
+ },
+ "thermistor": {
+  "id": "thermistor",
+  "book": "wuli-hsx2",
+  "sec": "5.2 常见传感器的工作原理及应用",
+  "fig": "实验 观察热敏电阻特性",
+  "page": 103,
+  "bbox": [
+   65,
+   59,
+   537,
+   187
+  ]
+ },
+ "dooralarm": {
+  "id": "dooralarm",
+  "book": "wuli-hsx2",
+  "sec": "5.3 利用传感器制作简单的自动控制装置",
+  "fig": "图5.3-2 门窗防盗报警装置",
+  "page": 107,
+  "bbox": [
+   412,
+   479,
+   538,
+   578
+  ]
+ },
+ "lightswitch": {
+  "id": "lightswitch",
+  "book": "wuli-hsx2",
+  "sec": "5.3 利用传感器制作简单的自动控制装置",
+  "fig": "图5.3-5 用光敏电阻制作光控开关",
+  "page": 109,
+  "bbox": [
+   65,
+   500,
+   190,
+   617
+  ]
+ },
+ "capillarity": {
+  "id": "capillarity",
+  "book": "wuli-hsx3",
+  "sec": "2.5 液体的表面张力",
+  "fig": "图2.5-6 观察毛细现象",
+  "page": 42,
+  "bbox": [
+   310,
+   361,
+   518,
+   499
+  ]
+ },
+ "surfacetension": {
+  "id": "surfacetension",
+  "book": "wuli-hsx3",
+  "sec": "2.5 液体",
+  "fig": "图2.5-2 观察肥皂膜和棉线的变化",
+  "page": 40,
+  "bbox": [
+   58,
+   628,
+   530,
+   762
+  ]
+ },
+ "brownianmotion": {
+  "id": "brownianmotion",
+  "book": "wuli-hsx3",
+  "sec": "1.1 分子动理论的基本内容",
+  "fig": "图1.1-3 用显微镜观察炭粒的运动",
+  "page": 7,
+  "bbox": [
+   306,
+   462,
+   537,
+   707
+  ]
+ },
+ "gasisotherm": {
+  "id": "gasisotherm",
+  "book": "wuli-hsx3",
+  "sec": "2.2 气体的等温变化",
+  "fig": "图2.2-1 探究气体等温变化的规律",
+  "page": 27,
+  "bbox": [
+   393,
+   481,
+   523,
+   717
+  ]
+ },
+ "oilfilm": {
+  "id": "oilfilm",
+  "book": "wuli-hsx3",
+  "sec": "1.2 用油膜法估测油酸分子的大小",
+  "fig": "图1.2-2 用油膜法估测油酸分子的大小",
+  "page": 12,
+  "bbox": [
+   77,
+   159,
+   179,
+   280
+  ]
+ },
+ "halflife": {
+  "id": "halflife",
+  "book": "wuli-hsx3",
+  "sec": "5.2 放射性元素的衰变",
+  "fig": "图5.2-4 模拟放射性元素的衰变",
+  "page": 114,
+  "bbox": [
+   50,
+   588,
+   206,
+   760
+  ]
+ },
+ "speeddistribution": {
+  "id": "speeddistribution",
+  "book": "wuli-hsx3",
+  "sec": "1.3 分子运动速率分布规律",
+  "fig": "图1.3-2 模拟氧气分子的速率分布",
+  "page": 15,
+  "bbox": [
+   248,
+   495,
+   535,
+   700
+  ]
+ },
+ "photoelectric": {
+  "id": "photoelectric",
+  "book": "wuli-hsx3",
+  "sec": "4.2 光电效应",
+  "fig": "图4.2-1 研究光电效应的规律",
+  "page": 75,
+  "bbox": [
+   384,
+   505,
+   548,
+   762
+  ]
+ },
+ "gasisobaric": {
+  "id": "gasisobaric",
+  "book": "wuli-hsx3",
+  "sec": "2.3 气体的等压变化和等容变化",
+  "fig": "图2.3-1 探究气体等压变化的规律",
+  "page": 30,
+  "bbox": [
+   55,
+   380,
+   200,
+   546
+  ]
+ },
+ "firstlaw": {
+  "id": "firstlaw",
+  "book": "wuli-hsx3",
+  "sec": "3.2 热力学第一定律",
+  "fig": "图3.2-4 探究热力学第一定律",
+  "page": 57,
+  "bbox": [
+   116,
+   636,
+   238,
+   730
+  ]
+ },
+ "bohratom": {
+  "id": "bohratom",
+  "book": "wuli-hsx3",
+  "sec": "4.4 氢原子光谱和玻尔的原子模型",
+  "fig": "图4.4-6 氢原子能级与光谱",
+  "page": 92,
+  "bbox": [
+   202,
+   212,
+   536,
+   604
+  ]
+ },
+ "crystalmelt": {
+  "id": "crystalmelt",
+  "book": "wuli-hsx3",
+  "sec": "2.4 固体",
+  "fig": "实验 探究晶体与非晶体的熔化",
+  "page": 36,
+  "bbox": [
+   76,
+   296,
+   196,
+   470
+  ]
+ },
+ "blackbody": {
+  "id": "blackbody",
+  "book": "wuli-hsx3",
+  "sec": "4.1 普朗克黑体辐射理论",
+  "fig": "图4.1-2 黑体辐射的实验规律",
+  "page": 72,
+  "bbox": [
+   44,
+   88,
+   204,
+   312
+  ]
+ },
+ "rutherford": {
+  "id": "rutherford",
+  "book": "wuli-hsx3",
+  "sec": "4.3 原子的核式结构模型",
+  "fig": "图4.3-4 α粒子散射图景",
+  "page": 86,
+  "bbox": [
+   60,
+   262,
+   198,
+   412
+  ]
+ },
+ "bindingenergy": {
+  "id": "bindingenergy",
+  "book": "wuli-hsx3",
+  "sec": "5.3 核力与结合能",
+  "fig": "图5.3-4 原子核的比结合能",
+  "page": 122,
+  "bbox": [
+   310,
+   255,
+   512,
+   444
+  ]
+ },
+ "fission": {
+  "id": "fission",
+  "book": "wuli-hsx3",
+  "sec": "5.4 核裂变与核聚变",
+  "fig": "图5.4-4 反应堆示意图",
+  "page": 125,
+  "bbox": [
+   403,
+   494,
+   536,
+   660
+  ]
+ },
+ "molecularpotential": {
+  "id": "molecularpotential",
+  "book": "wuli-hsx3",
+  "sec": "1.4 分子动能和分子势能",
+  "fig": "图1.4-2 分子间的作用力与分子势能",
+  "page": 19,
+  "bbox": [
+   398,
+   355,
+   538,
+   605
+  ]
+ },
+ "thermalscale": {
+  "id": "thermalscale",
+  "book": "wuli-hsx3",
+  "sec": "2.1 温度和温标",
+  "fig": "图2.1-1 两个系统的热平衡过程",
+  "page": 24,
+  "bbox": [
+   56,
+   470,
+   205,
+   600
+  ]
+ },
+ "secondlaw": {
+  "id": "secondlaw",
+  "book": "wuli-hsx3",
+  "sec": "3.4 热力学第二定律",
+  "fig": "图3.4-2 热机工作时的能流分配",
+  "page": 64,
+  "bbox": [
+   60,
+   490,
+   200,
+   610
+  ]
+ },
+ "matterwave": {
+  "id": "matterwave",
+  "book": "wuli-hsx3",
+  "sec": "4.5 粒子的波动性和量子力学的建立",
+  "fig": "图4.5-2 电子干涉条纹",
+  "page": 97,
+  "bbox": [
+   225,
+   290,
+   375,
+   390
+  ]
+ },
+ "joulepaddle": {
+  "id": "joulepaddle",
+  "book": "wuli-hsx3",
+  "sec": "3.1 功、热和内能的改变",
+  "fig": "图3.1-1 焦耳的实验装置",
+  "page": 51,
+  "bbox": [
+   120,
+   100,
+   380,
+   290
+  ]
+ },
+ "energyconservation": {
+  "id": "energyconservation",
+  "book": "wuli-hsx3",
+  "sec": "3.3 能量守恒定律",
+  "fig": "能量守恒定律",
+  "page": 60,
+  "bbox": [
+   218,
+   426,
+   535,
+   510
+  ]
+ },
+ "raybend": {
+  "id": "raybend",
+  "book": "wuli-hsx3",
+  "sec": "5.1 原子核的组成",
+  "fig": "图5.1-1 三种射线在磁场中的运动径迹不同",
+  "page": 106,
+  "bbox": [
+   60,
+   90,
+   200,
+   256
+  ]
+ },
+ "naburn": {
+  "id": "naburn",
+  "book": "huaxue-hs1",
+  "sec": "2.1 钠及其化合物",
+  "fig": "图2-3 钠在空气中燃烧",
+  "page": 39,
+  "bbox": [
+   64,
+   295,
+   366,
+   596
+  ]
+ },
+ "nawater": {
+  "id": "nawater",
+  "book": "huaxue-hs1",
+  "sec": "2.1 钠及其化合物",
+  "fig": "图2-4 钠与水反应",
+  "page": 40,
+  "bbox": [
+   91,
+   236,
+   513,
+   414
+  ]
+ },
+ "nahco3": {
+  "id": "nahco3",
+  "book": "huaxue-hs1",
+  "sec": "2.1 钠及其化合物",
+  "fig": "图2-7 加热NaHCO₃或Na₂CO₃",
+  "page": 43,
+  "bbox": [
+   390,
+   475,
+   564,
+   605
+  ]
+ },
+ "h2cl2": {
+  "id": "h2cl2",
+  "book": "huaxue-hs1",
+  "sec": "2.2 氯及其化合物",
+  "fig": "图2-12 H₂在Cl₂中燃烧",
+  "page": 49,
+  "bbox": [
+   392,
+   335,
+   532,
+   514
+  ]
+ },
+ "cl2bleach": {
+  "id": "cl2bleach",
+  "book": "huaxue-hs1",
+  "sec": "2.2 氯及其化合物",
+  "fig": "图2-14 干燥的氯气使有色鲜花变色",
+  "page": 50,
+  "bbox": [
+   95,
+   580,
+   505,
+   735
+  ]
+ },
+ "na2o2": {
+  "id": "na2o2",
+  "book": "huaxue-hs1",
+  "sec": "2.1 钠及其化合物",
+  "fig": "图2-5 过氧化钠与水反应",
+  "page": 41,
+  "bbox": [
+   415,
+   520,
+   530,
+   650
+  ]
+ },
+ "molsol": {
+  "id": "molsol",
+  "book": "huaxue-hs1",
+  "sec": "2.3 物质的量",
+  "fig": "图2-25 向容量瓶中转移溶液",
+  "page": 63,
+  "bbox": [
+   402,
+   540,
+   535,
+   712
+  ]
+ },
+ "dianzhi": {
+  "id": "dianzhi",
+  "book": "huaxue-hs1",
+  "sec": "1.2 离子反应",
+  "fig": "图1-9 试验物质的导电性",
+  "page": 18,
+  "bbox": [
+   0,
+   438,
+   208,
+   596
+  ]
+ },
+ "ionreact": {
+  "id": "ionreact",
+  "book": "huaxue-hs1",
+  "sec": "1.2 离子反应",
+  "fig": "实验1-3 离子反应",
+  "page": 21,
+  "bbox": [
+   56,
+   652,
+   540,
+   735
+  ]
+ },
+ "feoh2": {
+  "id": "feoh2",
+  "book": "huaxue-hs1",
+  "sec": "3.1 铁及其化合物",
+  "fig": "图3-8 Fe(OH)₃和Fe(OH)₂的生成",
+  "page": 75,
+  "bbox": [
+   62,
+   555,
+   540,
+   741
+  ]
+ },
+ "kwater": {
+  "id": "kwater",
+  "book": "huaxue-hs1",
+  "sec": "4.1 原子结构与元素周期表",
+  "fig": "图4-9 钾与水反应",
+  "page": 104,
+  "bbox": [
+   338,
+   335,
+   452,
+   478
+  ]
+ },
+ "period3": {
+  "id": "period3",
+  "book": "huaxue-hs1",
+  "sec": "4.2 元素周期律",
+  "fig": "探究 第三周期元素性质的递变",
+  "page": 113,
+  "bbox": [
+   76,
+   185,
+   532,
+   336
+  ]
+ },
+ "galvanic": {
+  "id": "galvanic",
+  "book": "huaxue-hs2",
+  "sec": "6.1 化学反应与能量变化",
+  "fig": "图6-6 原电池实验",
+  "page": 40,
+  "bbox": [
+   55,
+   340,
+   210,
+   480
+  ]
+ },
+ "so2bleach": {
+  "id": "so2bleach",
+  "book": "huaxue-hs2",
+  "sec": "5.1 硫及其化合物",
+  "fig": "图5-3 二氧化硫的漂白作用",
+  "page": 8,
+  "bbox": [
+   56,
+   56,
+   208,
+   218
+  ]
+ },
+ "cuh2so4": {
+  "id": "cuh2so4",
+  "book": "huaxue-hs2",
+  "sec": "5.1 硫及其化合物",
+  "fig": "图5-6 浓硫酸与铜反应",
+  "page": 9,
+  "bbox": [
+   64,
+   502,
+   318,
+   627
+  ]
+ },
+ "no2water": {
+  "id": "no2water",
+  "book": "huaxue-hs2",
+  "sec": "5.2 氮及其化合物",
+  "fig": "图5-10 二氧化氮溶于水的实验",
+  "page": 17,
+  "bbox": [
+   147,
+   425,
+   277,
+   470
+  ]
+ },
+ "fountain": {
+  "id": "fountain",
+  "book": "huaxue-hs2",
+  "sec": "5.2 氮及其化合物",
+  "fig": "图5-11 氨溶于水的喷泉实验",
+  "page": 17,
+  "bbox": [
+   387,
+   523,
+   539,
+   760
+  ]
+ },
+ "cuhno3": {
+  "id": "cuhno3",
+  "book": "huaxue-hs2",
+  "sec": "5.2 氮及其化合物",
+  "fig": "图5-14 硝酸与铜反应",
+  "page": 19,
+  "bbox": [
+   412,
+   490,
+   539,
+   594
+  ]
+ },
+ "rate": {
+  "id": "rate",
+  "book": "huaxue-hs2",
+  "sec": "实验活动7 化学反应速率的影响因素",
+  "fig": "实验活动7 化学反应速率的影响因素",
+  "page": 62,
+  "bbox": [
+   57,
+   122,
+   535,
+   655
+  ]
+ },
+ "saltions": {
+  "id": "saltions",
+  "book": "huaxue-hs2",
+  "sec": "实验活动4 用化学沉淀法去除粗盐中的杂质离子",
+  "fig": "实验活动4 用化学沉淀法去除粗盐中的杂质离子",
+  "page": 33,
+  "bbox": [
+   63,
+   311,
+   544,
+   640
+  ]
+ },
+ "esterprep": {
+  "id": "esterprep",
+  "book": "huaxue-hs2",
+  "sec": "7.3 乙醇与乙酸",
+  "fig": "图7-22 乙酸乙酯的制备装置示意图",
+  "page": 84,
+  "bbox": [
+   57,
+   208,
+   188,
+   353
+  ]
+ },
+ "ballstick": {
+  "id": "ballstick",
+  "book": "huaxue-hs2",
+  "sec": "实验活动8 搭建球棍模型认识有机化合物分子结构的特点",
+  "fig": "实验活动8 搭建球棍模型认识有机化合物分子结构的特点",
+  "page": 99,
+  "bbox": [
+   64,
+   292,
+   540,
+   622
+  ]
+ },
+ "ch4cl2": {
+  "id": "ch4cl2",
+  "book": "huaxue-hs2",
+  "sec": "7.1 认识有机化合物",
+  "fig": "图7-8 甲烷与氯气反应",
+  "page": 68,
+  "bbox": [
+   56,
+   479,
+   183,
+   604
+  ]
+ },
+ "c2h4br2": {
+  "id": "c2h4br2",
+  "book": "huaxue-hs2",
+  "sec": "7.2 乙烯与有机高分子材料",
+  "fig": "图7-11 乙烯与溴反应",
+  "page": 72,
+  "bbox": [
+   56,
+   124,
+   209,
+   285
+  ]
+ },
+ "ethanolox": {
+  "id": "ethanolox",
+  "book": "huaxue-hs2",
+  "sec": "7.3 乙醇与乙酸",
+  "fig": "图7-20 乙醇的催化氧化",
+  "page": 82,
+  "bbox": [
+   55,
+   581,
+   184,
+   760
+  ]
+ },
+ "eqconc": {
+  "id": "eqconc",
+  "book": "huaxue-hsx1",
+  "sec": "2.2 化学平衡",
+  "fig": "实验2-1 浓度对化学平衡的影响",
+  "page": 41,
+  "bbox": [
+   65,
+   125,
+   380,
+   275
+  ]
+ },
+ "eqtemp": {
+  "id": "eqtemp",
+  "book": "huaxue-hsx1",
+  "sec": "2.2 化学平衡",
+  "fig": "图2-7 温度对化学平衡的影响",
+  "page": 43,
+  "bbox": [
+   388,
+   290,
+   540,
+   566
+  ]
+ },
+ "eqpressure": {
+  "id": "eqpressure",
+  "book": "huaxue-hsx1",
+  "sec": "2.2 化学平衡",
+  "fig": "图2-6 压强对化学平衡的影响",
+  "page": 42,
+  "bbox": [
+   47,
+   303,
+   213,
+   367
+  ]
+ },
+ "titration": {
+  "id": "titration",
+  "book": "huaxue-hsx1",
+  "sec": "实验活动2 强酸与强碱的中和滴定",
+  "fig": "实验活动2 强酸与强碱的中和滴定",
+  "page": 95,
+  "bbox": [
+   365,
+   411,
+   539,
+   554
+  ]
+ },
+ "saltbridge": {
+  "id": "saltbridge",
+  "book": "huaxue-hsx1",
+  "sec": "4.1 原电池",
+  "fig": "图4-1 锌铜原电池示意图",
+  "page": 100,
+  "bbox": [
+   56,
+   398,
+   190,
+   532
+  ]
+ },
+ "cucl2": {
+  "id": "cucl2",
+  "book": "huaxue-hsx1",
+  "sec": "4.2 电解池",
+  "fig": "图4-9 氯化铜溶液的电解装置示意图",
+  "page": 108,
+  "bbox": [
+   56,
+   368,
+   192,
+   578
+  ]
+ },
+ "weakacid": {
+  "id": "weakacid",
+  "book": "huaxue-hsx1",
+  "sec": "3.1 电离平衡",
+  "fig": "实验3-1 盐酸与醋酸的比较",
+  "page": 62,
+  "bbox": [
+   218,
+   397,
+   535,
+   619
+  ]
+ },
+ "pptconvert": {
+  "id": "pptconvert",
+  "book": "huaxue-hsx1",
+  "sec": "3.4 沉淀溶解平衡",
+  "fig": "图3-15 沉淀的转化（Ⅰ）",
+  "page": 87,
+  "bbox": [
+   63,
+   383,
+   377,
+   535
+  ]
+ },
+ "ferust": {
+  "id": "ferust",
+  "book": "huaxue-hsx1",
+  "sec": "4.3 金属的腐蚀与防护",
+  "fig": "图4-21 铁钉的吸氧腐蚀实验",
+  "page": 116,
+  "bbox": [
+   52,
+   530,
+   209,
+   653
+  ]
+ },
+ "neutheat": {
+  "id": "neutheat",
+  "book": "huaxue-hsx1",
+  "sec": "1.1 反应热",
+  "fig": "图1-3 简易量热计示意图",
+  "page": 9,
+  "bbox": [
+   417,
+   238,
+   527,
+   385
+  ]
+ },
+ "vsepr": {
+  "id": "vsepr",
+  "book": "huaxue-hsx2",
+  "sec": "2.2 分子的空间结构",
+  "fig": "研究与实践 制作分子的空间结构模型",
+  "page": 51,
+  "bbox": [
+   88,
+   510,
+   419,
+   760
+  ]
+ },
+ "silvermirror": {
+  "id": "silvermirror",
+  "book": "huaxue-hsx3",
+  "sec": "3.3 醛 酮",
+  "fig": "图3-17 乙醛的银镜反应",
+  "page": 73,
+  "bbox": [
+   388,
+   428,
+   536,
+   572
+  ]
+ },
+ "ethanolelim": {
+  "id": "ethanolelim",
+  "book": "huaxue-hsx3",
+  "sec": "3.2 醇 酚",
+  "fig": "图3-9 乙醇的消去反应",
+  "page": 65,
+  "bbox": [
+   387,
+   557,
+   539,
+   761
   ]
  }
 }

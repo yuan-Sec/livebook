@@ -204,10 +204,10 @@ async function check(browser, id) {
     await p.evaluate(() => { window.__lbTimeScale = 4; });
     for (let k = 0; k < n; k++) {
       let info;
-      if (MOUSE && await p.evaluate((k) => !!__lb.live.active.inst.debug.qa[k].mouse, k)) for (let i = 0, last = ''; i < 30; i++) {     // 真鼠标的那一步：等镜头停稳（演示刚退出时镜头还在往回飞）再算鼠标落点
+      if (MOUSE && await p.evaluate((k) => !!__lb.live.active.inst.debug.qa[k].mouse, k)) { let last = '', same = 0; for (let i = 0; i < 40; i++) {     // 真鼠标的那一步：等镜头停稳（演示刚退出/活页刚展开时镜头还在飞）再算鼠标落点，连续 3 次相同才算稳
         const c = await p.evaluate(() => { const c = __lb.stage.camera; return [c.position.x, c.position.y, c.position.z, c.quaternion.x, c.quaternion.y].map((v) => v.toFixed(4)).join(); });
-        if (c === last) break; last = c; await p.waitForTimeout(120);
-      }
+        if (c === last) { if (++same >= 3) break; } else { same = 0; last = c; } await p.waitForTimeout(150);
+      } }
       const plan = MOUSE ? await p.evaluate((k) => {
         const q = __lb.live.active.inst.debug.qa[k], m = q.mouse; if (!m) return null;
         const inst = __lb.live.active.inst, g = inst.group.children[0], cam = __lb.stage.camera;
