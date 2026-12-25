@@ -3861,6 +3861,41 @@
     "title": "用油膜法估测油酸分子的大小",
     "fig": "图1.2-2",
     "sec": "用油膜法估测油酸分子的大小"
+   },
+   "halflife": {
+    "title": "模拟放射性元素的衰变",
+    "fig": "图5.2-4",
+    "sec": "放射性元素的衰变"
+   },
+   "speeddistribution": {
+    "title": "模拟氧气分子的速率分布",
+    "fig": "图1.3-2",
+    "sec": "分子运动速率分布规律"
+   },
+   "photoelectric": {
+    "title": "研究光电效应的规律",
+    "fig": "图4.2-1",
+    "sec": "光电效应"
+   },
+   "gasisobaric": {
+    "title": "探究气体等压变化的规律",
+    "fig": "图2.3-1",
+    "sec": "气体的等压变化和等容变化"
+   },
+   "firstlaw": {
+    "title": "探究热力学第一定律",
+    "fig": "图3.2-4",
+    "sec": "热力学第一定律"
+   },
+   "bohratom": {
+    "title": "氢原子能级与光谱",
+    "fig": "图4.4-6",
+    "sec": "氢原子光谱和玻尔的原子模型"
+   },
+   "crystalmelt": {
+    "title": "探究晶体与非晶体的熔化",
+    "fig": "实验",
+    "sec": "固体"
    }
   },
   "spots": [
@@ -3918,6 +3953,83 @@
      280
     ],
     "label": "图1.2-2 · 翻开活页"
+   },
+   {
+    "lesson": "halflife",
+    "page": 114,
+    "bbox": [
+     50,
+     588,
+     206,
+     760
+    ],
+    "label": "图5.2-4 · 翻开活页"
+   },
+   {
+    "lesson": "speeddistribution",
+    "page": 15,
+    "bbox": [
+     248,
+     495,
+     535,
+     700
+    ],
+    "label": "图1.3-2 · 翻开活页"
+   },
+   {
+    "lesson": "photoelectric",
+    "page": 75,
+    "bbox": [
+     384,
+     505,
+     548,
+     762
+    ],
+    "label": "图4.2-1 · 翻开活页"
+   },
+   {
+    "lesson": "gasisobaric",
+    "page": 30,
+    "bbox": [
+     55,
+     380,
+     200,
+     546
+    ],
+    "label": "图2.3-1 · 翻开活页"
+   },
+   {
+    "lesson": "firstlaw",
+    "page": 57,
+    "bbox": [
+     116,
+     636,
+     238,
+     730
+    ],
+    "label": "图3.2-4 · 翻开活页"
+   },
+   {
+    "lesson": "bohratom",
+    "page": 92,
+    "bbox": [
+     202,
+     212,
+     536,
+     604
+    ],
+    "label": "图4.4-6 · 翻开活页"
+   },
+   {
+    "lesson": "crystalmelt",
+    "page": 36,
+    "bbox": [
+     76,
+     296,
+     196,
+     470
+    ],
+    "label": "实验 · 翻开活页"
    }
   ]
  },
@@ -4811,426 +4923,46 @@
    }
   ]
  },
- "yingyu-7s": {
-  "id": "yingyu-7s",
-  "title": "英语 七年级上册",
-  "base": "/books/yingyu-7s/",
-  "lessons": {
-   "u3school": {
-    "title": "My School（我的新学校）",
-    "fig": "Section B 1b",
-    "sec": "Unit 3 My School",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u6timo": {
-    "title": "One of Timo’s School Days（Timo 的一天）",
-    "fig": "Section B 1b",
-    "sec": "Unit 6 A Day in the Life",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u7birthday": {
-    "title": "Birthday Celebrations（怎么过生日）",
-    "fig": "Section B 1b",
-    "sec": "Unit 7 Happy Birthday!",
-    "cap": "Section B 1b · 翻开活页"
-   }
-  },
-  "spots": [
-   {
-    "lesson": "u3school",
-    "page": 48,
-    "bbox": [
-     84,
-     298,
-     124,
-     314
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u6timo",
-    "page": 72,
-    "bbox": [
-     165,
-     208,
-     440,
-     222
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u7birthday",
-    "page": 80,
-    "bbox": [
-     66,
-     276,
-     253,
-     305
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   }
-  ]
- },
- "yingyu-7x": {
-  "id": "yingyu-7x",
-  "title": "英语 七年级下册",
-  "base": "/books/yingyu-7x/",
-  "lessons": {
-   "u1elephant": {
-    "title": "My Favourite Animal: The Elephant（我最喜欢的动物：大象）",
-    "fig": "Section B 1b",
-    "sec": "Unit 1 Animal Friends",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u5world": {
-    "title": "What is happening around the world right now?（此刻的世界）",
-    "fig": "Section B 1b",
-    "sec": "Unit 5 Here and Now",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u7trip": {
-    "title": "A Day to Remember（难忘的一天）",
-    "fig": "Section B 1b",
-    "sec": "Unit 7 A Day to Remember",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u8duck": {
-    "title": "The Ugly Duckling（丑小鸭）",
-    "fig": "Section B 1b",
-    "sec": "Unit 8 Once upon a Time",
-    "cap": "Section B 1b · 翻开活页"
-   }
-  },
-  "spots": [
-   {
-    "lesson": "u1elephant",
-    "page": 14,
-    "bbox": [
-     70,
-     228,
-     250,
-     251
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u5world",
-    "page": 46,
-    "bbox": [
-     68,
-     287,
-     454,
-     319
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u7trip",
-    "page": 62,
-    "bbox": [
-     87,
-     273,
-     161,
-     287
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u8duck",
-    "page": 70,
-    "bbox": [
-     258,
-     282,
-     371,
-     301
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   }
-  ]
- },
- "yingyu-8s": {
-  "id": "yingyu-8s",
-  "title": "英语 八年级上册",
-  "base": "/books/yingyu-8s/",
-  "lessons": {
-   "u2home": {
-    "title": "Going Home for the Spring Festival（回家过年）",
-    "fig": "Section B 1b",
-    "sec": "Unit 2 Home Sweet Home",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u4bees": {
-    "title": "We Can’t Live Without Bees",
-    "fig": "Section B 1b",
-    "sec": "Unit 4 Amazing Plants and Animals",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u7future": {
-    "title": "Ready for Tomorrow?（明天会怎样）",
-    "fig": "Section B 1b",
-    "sec": "Unit 7 When Tomorrow Comes",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u8talk": {
-    "title": "How to Make a Better Conversation（怎样聊得更好）",
-    "fig": "Section B 1b",
-    "sec": "Unit 8 Let’s Communicate!",
-    "cap": "Section B 1b · 翻开活页"
-   }
-  },
-  "spots": [
-   {
-    "lesson": "u2home",
-    "page": 24,
-    "bbox": [
-     60,
-     151,
-     440,
-     177
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u4bees",
-    "page": 44,
-    "bbox": [
-     131,
-     155,
-     343,
-     185
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u7future",
-    "page": 74,
-    "bbox": [
-     165,
-     162,
-     350,
-     187
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u8talk",
-    "page": 84,
-    "bbox": [
-     144,
-     166,
-     362,
-     183
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   }
-  ]
- },
- "yingyu-8x": {
-  "id": "yingyu-8x",
-  "title": "英语 八年级下册",
-  "base": "/books/yingyu-8x/",
-  "lessons": {
-   "u2fire": {
-    "title": "A Cooking Accident（一次做饭事故）",
-    "fig": "Section B 1b",
-    "sec": "Unit 2 Stay Healthy",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u4peak5": {
-    "title": "Reaching New Heights（登上珠峰）",
-    "fig": "Section B 1b",
-    "sec": "Unit 4 The Wonders of Nature",
-    "cap": "Section B 1b · 翻开活页（新版）"
-   },
-   "u4peak": {
-    "title": "Reaching New Heights（登上珠峰）",
-    "fig": "Section B 1b",
-    "sec": "Unit 4 The Wonders of Nature",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u5tsunami": {
-    "title": "How One Girl Saved Many Lives（一个女孩救了许多人）",
-    "fig": "Section B 1b",
-    "sec": "Unit 5 Nature’s Temper",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u7garden": {
-    "title": "The Secret Garden（秘密花园）",
-    "fig": "Section B 1b",
-    "sec": "Unit 7 A Good Read",
-    "cap": "Section B 1b · 翻开活页"
-   }
-  },
-  "spots": [
-   {
-    "lesson": "u2fire",
-    "page": 24,
-    "bbox": [
-     193,
-     190,
-     323,
-     208
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u4peak5",
-    "page": 44,
-    "bbox": [
-     172,
-     308,
-     325,
-     330
-    ],
-    "label": "Section B 1b · 翻开活页（新版）",
-    "noFigure": true
-   },
-   {
-    "lesson": "u4peak",
-    "page": 44,
-    "bbox": [
-     172,
-     308,
-     325,
-     330
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u5tsunami",
-    "page": 54,
-    "bbox": [
-     162,
-     181,
-     357,
-     199
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u7garden",
-    "page": 74,
-    "bbox": [
-     106,
-     190,
-     413,
-     230
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   }
-  ]
- },
  "yingyu-9s": {
   "id": "yingyu-9s",
   "title": "英语 九年级上册",
   "base": "/books/yingyu-9s/",
   "lessons": {
-   "u2seeds": {
-    "title": "The Inspiring Seed Scientist",
-    "fig": "Section B 1b",
-    "sec": "Unit 2 Inspiring People",
-    "cap": "Section B 1b · 翻开活页"
+   "u6open": {
+    "title": "Beyond Earth · 单元首页",
+    "fig": "Unit 6",
+    "sec": "Unit 6 Beyond Earth",
+    "cap": "Unit 6"
    },
-   "u5paper": {
-    "title": "An Invention That Changed the World（造纸术）",
-    "fig": "Section B 1b",
-    "sec": "Unit 5 Power of Ideas",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u6space": {
-    "title": "How far can we go into space?（我们能飞多远）",
+   "starreach": {
+    "title": "Reaching for the Stars：从李白到旅行者 1 号",
     "fig": "Section B 1b",
     "sec": "Unit 6 Beyond Earth",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u7stage": {
-    "title": "Chopin: A Great Inspiration",
-    "fig": "Section B 1b",
-    "sec": "Unit 7 Feel the Rhythm",
-    "cap": "Section B 1b · 翻开活页"
-   },
-   "u8games": {
-    "title": "Beijing Olympics（演讲：两届奥运会）",
-    "fig": "Section B 1b",
-    "sec": "Unit 8 More than a Game",
-    "cap": "Section B 1b · 翻开活页"
+    "cap": "Section B 1b"
    }
   },
   "spots": [
    {
-    "lesson": "u2seeds",
-    "page": 24,
+    "lesson": "u6open",
+    "page": 59,
     "bbox": [
-     176,
-     160,
-     344,
-     183
+     40,
+     40,
+     480,
+     600
     ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
+    "label": "Unit 6 · 翻开活页"
    },
    {
-    "lesson": "u5paper",
-    "page": 54,
-    "bbox": [
-     60,
-     233,
-     458,
-     259
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u6space",
+    "lesson": "starreach",
     "page": 64,
     "bbox": [
-     71,
-     210,
-     186,
-     252
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u7stage",
-    "page": 74,
-    "bbox": [
      60,
-     162,
-     458,
-     198
+     195,
+     505,
+     360
     ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
-   },
-   {
-    "lesson": "u8games",
-    "page": 84,
-    "bbox": [
-     60,
-     258,
-     312,
-     284
-    ],
-    "label": "Section B 1b · 翻开活页",
-    "noFigure": true
+    "label": "Section B 1b · 翻开活页"
    }
   ]
  }

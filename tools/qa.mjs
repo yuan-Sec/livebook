@@ -18,9 +18,10 @@ import { requireTool } from './qa-deps.mjs';
 import { execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 const { chromium } = requireTool('playwright-core');
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const ids = args.filter((a) => !a.startsWith('--'));
 const SELFTEST = args.includes('--selftest');   // 故意弄坏几处，看质检能不能查出来
@@ -311,7 +312,7 @@ async function check(browser, id) {
   return R;
 }
 
-const browser = await chromium.launch({ executablePath: chromium.executablePath(), headless: true, args: ['--use-angle=metal', '--enable-gpu'] });
+const browser = await chromium.launch({ executablePath: process.env.LB_CHROME || chromium.executablePath(), headless: true, args: process.env.LB_CHROME ? ['--use-angle=d3d11', '--enable-gpu'] : ['--use-angle=metal', '--enable-gpu'] });
 const queue = [...ids], results = [];
 await Promise.all(Array.from({ length: Math.min(PAR, queue.length) }, async () => { while (queue.length) { const id = queue.shift(); results.push(await check(browser, id).catch((e) => ({ id, problems: ['质检脚本出错：' + String(e.message).split('\n')[0]] }))); } }));
 await browser.close();
