@@ -35,6 +35,35 @@ npm run dev        # http://127.0.0.1:5188
 
 一张活页一个文件，在 `src/lessons/`。做课先读 `docs/design/` 里的 `QUALITY.md` 和这一科的 `DESIGN-<科>.md`，英语阅读的做法在 `.claude/skills/english-reading/`。质检和发布用 `tools/qa.mjs`、`tools/deploy.sh`。
 
+### 教材 PDF（本地自备，请勿上传公开仓库）
+
+教材版权归人民教育出版社所有，平台页脚注明“仅供个人学习使用，未经授权不得另做他用”，因此仓库只收 `pdf/` 下的章节目录树，**不含教材 PDF，也不含渲染出的书页贴图**（相关路径已被 `.gitignore` 排除）。下载或导入后请仅在本机个人学习使用。
+
+**方式一：网页内导入 PDF（最简单，无需 Python 包）**
+
+`npm run dev` 启动后在页面里按提示选择本机的教材 PDF。文件只在浏览器里渲染并存入本机 IndexedDB，不上传服务器。导入时按下方表格里的“PDF 页数”核对版本。
+
+**方式二：一键从国家中小学智慧教育平台下载到本机**
+
+```bash
+# 查看全部 33 册 id、页数与本机是否已下载
+python tools/fetch_textbooks.py --list
+
+# 下载全部 33 册（约 0.74 GB），或按学科 / 按 id 下载
+python tools/fetch_textbooks.py
+python tools/fetch_textbooks.py --subject 物理
+python tools/fetch_textbooks.py wuli-hs1 huaxue-9s
+
+# 下载并在本地渲染书页贴图（需先 pip install pymupdf），生成后 npm run dev 直接显示真实课本页
+python tools/fetch_textbooks.py --render
+```
+
+Windows 也可以直接双击根目录的 `fetch-textbooks.bat`。下载脚本只用 Python 标准库，保存到 `pdf/<科目>/人教版/`，已下载且字节数一致的册会自动跳过。
+
+- **登录凭据（部分教材需要）**：目前约 23 册 PDF 可匿名从公开 CDN 下载；其余册在 CDN 私有桶上，未登录请求会返回 403。遇到提示需登录时，加 `--login` 运行，按提示在浏览器（已登录 https://basic.smartedu.cn）按 F12 在控制台执行脚本顶部给出的一小段代码，复制输出的 JSON 粘贴回终端即可。脚本按官网规则计算 `X-ND-AUTH` 签名下载；加 `--save-token` 可把凭据存到**系统用户目录** `~/.livebook_smartedu_token.json`（不在仓库内）以便下次复用。
+- 凭据等同于你的账号凭证，**切勿把 Token JSON 文件放进仓库目录或提交到 GitHub**。
+- 不使用 `--render` 时，也可以在 PDF 下载好后手动运行 `python tools/render_pages.py` 生成书页贴图（需安装 PyMuPDF）。若只想本地放 PDF 而不入库，可设置环境变量 `LIVEBOOK_PDF_DIR` 指向任意目录（结构与 `pdf/` 相同）。
+
 ### 许可
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。教材版权归出版社，仓库与网站不含课本书页。
