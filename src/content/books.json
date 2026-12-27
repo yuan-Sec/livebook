@@ -6000,6 +6000,30 @@
   "title": "英语 九年级上册",
   "base": "/books/yingyu-9s/",
   "lessons": {
+   "u1fasttrack": {
+    "title": "On the Fast Track（蒙内铁路快车道）",
+    "fig": "Section B 1b",
+    "sec": "Unit 1 The Changing World",
+    "cap": "Section B 1b"
+   },
+   "u2seeds": {
+    "title": "The Inspiring Seed Scientist",
+    "fig": "Section B 1b",
+    "sec": "Unit 2 Inspiring People",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u3learner": {
+    "title": "How to Become a Successful Learner（怎样成为成功学习者）",
+    "fig": "Section B 1b",
+    "sec": "Unit 3 Smart Learning",
+    "cap": "Section B 1b"
+   },
+   "u5paper": {
+    "title": "An Invention That Changed the World（造纸术）",
+    "fig": "Section B 1b",
+    "sec": "Unit 5 Power of Ideas",
+    "cap": "Section B 1b · 翻开活页"
+   },
    "u6open": {
     "title": "Beyond Earth · 单元首页",
     "fig": "Unit 6",
@@ -6011,9 +6035,75 @@
     "fig": "Section B 1b",
     "sec": "Unit 6 Beyond Earth",
     "cap": "Section B 1b"
+   },
+   "u6space": {
+    "title": "How far can we go into space?（我们能飞多远）",
+    "fig": "Section B 1b",
+    "sec": "Unit 6 Beyond Earth",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u7stage": {
+    "title": "Chopin: A Great Inspiration",
+    "fig": "Section B 1b",
+    "sec": "Unit 7 Feel the Rhythm",
+    "cap": "Section B 1b"
+   },
+   "u8games": {
+    "title": "Beijing Olympics（演讲：两届奥运会）",
+    "fig": "Section B 1b",
+    "sec": "Unit 8 More than a Game",
+    "cap": "Section B 1b · 翻开活页"
    }
   },
   "spots": [
+   {
+    "lesson": "u1fasttrack",
+    "page": 14,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u2seeds",
+    "page": 24,
+    "bbox": [
+     176,
+     160,
+     344,
+     183
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u3learner",
+    "page": 34,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u5paper",
+    "page": 54,
+    "bbox": [
+     60,
+     233,
+     458,
+     259
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
    {
     "lesson": "u6open",
     "page": 59,
@@ -6035,6 +6125,654 @@
      360
     ],
     "label": "Section B 1b · 翻开活页"
+   },
+   {
+    "lesson": "u6space",
+    "page": 64,
+    "bbox": [
+     71,
+     210,
+     186,
+     252
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u7stage",
+    "page": 74,
+    "bbox": [
+     60,
+     162,
+     458,
+     198
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u8games",
+    "page": 84,
+    "bbox": [
+     60,
+     258,
+     312,
+     284
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "yingyu-7s": {
+  "id": "yingyu-7s",
+  "title": "英语 七年级上册",
+  "base": "/books/yingyu-7s/",
+  "lessons": {
+   "u1youandme": {
+    "title": "Making New Friends（交新朋友）",
+    "fig": "Section B 1b",
+    "sec": "Unit 1 You and Me",
+    "cap": "Section B 1b"
+   },
+   "u2family": {
+    "title": "Meet My Family（介绍我的家人）",
+    "fig": "Section B 1b",
+    "sec": "Unit 2 We’re Family!",
+    "cap": "Section B 1b"
+   },
+   "u3school": {
+    "title": "My School（我的新学校）",
+    "fig": "Section B 1b",
+    "sec": "Unit 3 My School",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u4favouritesubject": {
+    "title": "What’s Your Favourite Subject?（最喜欢的学科）",
+    "fig": "Section B 1b",
+    "sec": "Unit 4 My Favourite Subject",
+    "cap": "Section B 1b"
+   },
+   "u5funclubs": {
+    "title": "We Want You! 社团招新",
+    "fig": "Section B 1b",
+    "sec": "Unit 5 Fun Clubs",
+    "cap": "Section B 1b"
+   },
+   "u6timo": {
+    "title": "One of Timo’s School Days（Timo 的一天）",
+    "fig": "Section B 1b",
+    "sec": "Unit 6 A Day in the Life",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u7birthday": {
+    "title": "Birthday Celebrations（怎么过生日）",
+    "fig": "Section B 1b",
+    "sec": "Unit 7 Happy Birthday!",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u8different": {
+    "title": "Family Ties in Names（姓名里的家庭联系）",
+    "fig": "Section B 1b",
+    "sec": "Unit 8 We’re Different!",
+    "cap": "Section B 1b"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "u1youandme",
+    "page": 32,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u2family",
+    "page": 40,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u3school",
+    "page": 48,
+    "bbox": [
+     84,
+     298,
+     124,
+     314
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u4favouritesubject",
+    "page": 56,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u5funclubs",
+    "page": 64,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u6timo",
+    "page": 72,
+    "bbox": [
+     165,
+     208,
+     440,
+     222
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u7birthday",
+    "page": 80,
+    "bbox": [
+     66,
+     276,
+     253,
+     305
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u8different",
+    "page": 84,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "yingyu-7x": {
+  "id": "yingyu-7x",
+  "title": "英语 七年级下册",
+  "base": "/books/yingyu-7x/",
+  "lessons": {
+   "u1elephant": {
+    "title": "My Favourite Animal: The Elephant（我最喜欢的动物：大象）",
+    "fig": "Section B 1b",
+    "sec": "Unit 1 Animal Friends",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u2rules": {
+    "title": "No Rules, No Order（没有规矩，不成方圆）",
+    "fig": "Section B 1b",
+    "sec": "Unit 2 No Rules, No Order",
+    "cap": "Section B 1b"
+   },
+   "u3keepfit": {
+    "title": "How Is Exercise Good for Us?（锻炼如何有益）",
+    "fig": "Section B 1b",
+    "sec": "Unit 3 Keep Fit",
+    "cap": "Section B 1b"
+   },
+   "u4eatwell": {
+    "title": "Improve Your Eating Habits（改善饮食习惯）",
+    "fig": "Section B 1b",
+    "sec": "Unit 4 Eat Well",
+    "cap": "Section B 1b"
+   },
+   "u5world": {
+    "title": "What is happening around the world right now?（此刻的世界）",
+    "fig": "Section B 1b",
+    "sec": "Unit 5 Here and Now",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u6rainshine": {
+    "title": "Climbing Mount Huangshan（雨中登黄山）",
+    "fig": "Section B 1b",
+    "sec": "Unit 6 Rain or Shine",
+    "cap": "Section B 1b"
+   },
+   "u7trip": {
+    "title": "A Day to Remember（难忘的一天）",
+    "fig": "Section B 1b",
+    "sec": "Unit 7 A Day to Remember",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u8duck": {
+    "title": "The Ugly Duckling（丑小鸭）",
+    "fig": "Section B 1b",
+    "sec": "Unit 8 Once upon a Time",
+    "cap": "Section B 1b · 翻开活页"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "u1elephant",
+    "page": 14,
+    "bbox": [
+     70,
+     228,
+     250,
+     251
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u2rules",
+    "page": 22,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u3keepfit",
+    "page": 30,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u4eatwell",
+    "page": 38,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u5world",
+    "page": 46,
+    "bbox": [
+     68,
+     287,
+     454,
+     319
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u6rainshine",
+    "page": 54,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u7trip",
+    "page": 62,
+    "bbox": [
+     87,
+     273,
+     161,
+     287
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u8duck",
+    "page": 70,
+    "bbox": [
+     258,
+     282,
+     371,
+     301
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "yingyu-8s": {
+  "id": "yingyu-8s",
+  "title": "英语 八年级上册",
+  "base": "/books/yingyu-8s/",
+  "lessons": {
+   "u1holiday": {
+    "title": "Vincent’s Holiday Diary（莫斯科假日日记）",
+    "fig": "Section B 1b",
+    "sec": "Unit 1 Happy Holiday",
+    "cap": "Section B 1b"
+   },
+   "u2home": {
+    "title": "Going Home for the Spring Festival（回家过年）",
+    "fig": "Section B 1b",
+    "sec": "Unit 2 Home Sweet Home",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u3similar": {
+    "title": "Should Friends Be Similar or Different?（朋友应相似还是不同）",
+    "fig": "Section B 1b",
+    "sec": "Unit 3 Same or Different?",
+    "cap": "Section B 1b"
+   },
+   "u4bees": {
+    "title": "We Can’t Live Without Bees",
+    "fig": "Section B 1b",
+    "sec": "Unit 4 Amazing Plants and Animals",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u5foodforthought": {
+    "title": "Food for Thought: Pumpkin Pie（南瓜派的回忆）",
+    "fig": "Section B 1b",
+    "sec": "Unit 5 What a Delicious Meal!",
+    "cap": "Section B 1b"
+   },
+   "u6resolutions": {
+    "title": "Making Resolutions（制定新年决心）",
+    "fig": "Section B 1b",
+    "sec": "Unit 6 Plan for Yourself",
+    "cap": "Section B 1b"
+   },
+   "u7future": {
+    "title": "Ready for Tomorrow?（明天会怎样）",
+    "fig": "Section B 1b",
+    "sec": "Unit 7 When Tomorrow Comes",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u8talk": {
+    "title": "How to Make a Better Conversation（怎样聊得更好）",
+    "fig": "Section B 1b",
+    "sec": "Unit 8 Let’s Communicate!",
+    "cap": "Section B 1b · 翻开活页"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "u1holiday",
+    "page": 14,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u2home",
+    "page": 24,
+    "bbox": [
+     60,
+     151,
+     440,
+     177
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u3similar",
+    "page": 34,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u4bees",
+    "page": 44,
+    "bbox": [
+     131,
+     155,
+     343,
+     185
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u5foodforthought",
+    "page": 54,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u6resolutions",
+    "page": 64,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u7future",
+    "page": 74,
+    "bbox": [
+     165,
+     162,
+     350,
+     187
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u8talk",
+    "page": 84,
+    "bbox": [
+     144,
+     166,
+     362,
+     183
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "yingyu-8x": {
+  "id": "yingyu-8x",
+  "title": "英语 八年级下册",
+  "base": "/books/yingyu-8x/",
+  "lessons": {
+   "u1hobbies": {
+    "title": "Hobbies That Are Good for You（有益身心的爱好）",
+    "fig": "Section B 1b",
+    "sec": "Unit 1 Time to Relax",
+    "cap": "Section B 1b"
+   },
+   "u2fire": {
+    "title": "A Cooking Accident（一次做饭事故）",
+    "fig": "Section B 1b",
+    "sec": "Unit 2 Stay Healthy",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u3winorlose": {
+    "title": "You Can’t Win Them All（不能场场都赢）",
+    "fig": "Section B 1b",
+    "sec": "Unit 3 Growing Up",
+    "cap": "Section B 1b"
+   },
+   "u4peak5": {
+    "title": "Reaching New Heights（登上珠峰）",
+    "fig": "Section B 1b",
+    "sec": "Unit 4 The Wonders of Nature",
+    "cap": "Section B 1b · 翻开活页（新版）"
+   },
+   "u5tsunami": {
+    "title": "How One Girl Saved Many Lives（一个女孩救了许多人）",
+    "fig": "Section B 1b",
+    "sec": "Unit 5 Nature’s Temper",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u6france": {
+    "title": "How’s Life in France?（法国生活小贴士）",
+    "fig": "Section B 1b",
+    "sec": "Unit 6 Crossing Cultures",
+    "cap": "Section B 1b"
+   },
+   "u7garden": {
+    "title": "The Secret Garden（秘密花园）",
+    "fig": "Section B 1b",
+    "sec": "Unit 7 A Good Read",
+    "cap": "Section B 1b · 翻开活页"
+   },
+   "u8rescue": {
+    "title": "Blue Sky Rescue（蓝天救援队演讲）",
+    "fig": "Section B 1b",
+    "sec": "Unit 8 Making a Difference",
+    "cap": "Section B 1b"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "u1hobbies",
+    "page": 14,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u2fire",
+    "page": 24,
+    "bbox": [
+     193,
+     190,
+     323,
+     208
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u3winorlose",
+    "page": 34,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u4peak5",
+    "page": 44,
+    "bbox": [
+     172,
+     308,
+     325,
+     330
+    ],
+    "label": "Section B 1b · 翻开活页（新版）",
+    "noFigure": true
+   },
+   {
+    "lesson": "u5tsunami",
+    "page": 54,
+    "bbox": [
+     162,
+     181,
+     357,
+     199
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u6france",
+    "page": 64,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u7garden",
+    "page": 74,
+    "bbox": [
+     106,
+     190,
+     413,
+     230
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "u8rescue",
+    "page": 84,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Section B 1b · 翻开活页",
+    "noFigure": true
    }
   ]
  }

@@ -7,13 +7,8 @@ export const FEATURES = {
   // 英语五本（七上到九上）这次一起上：20 篇阅读都按现行标准做完、审过（分支 english）
   hiddenBooks: [],
   // 还没准备好上线的单张活页：线上书页上不挂、网址也打不开（网址加 ?draft 或本地开发照常显示）。改好一张就从这里删掉一张。
-  // 高中物理：这些还没按 DESIGN-物理.md 返工（分支 senior-physics-v2），其余 36 张已返工可以上线。
+  // 物理：34 张旧版活页已完成自动复检（QA 打开/布局/鼠标与模型测试），按 docs/audit/physics-hidden-reactivation.md 重新上线。
   hiddenLessons: [
-    'squatsupport', 'newtontube', 'tangenttrack', 'waxmotion', 'inclineenergy', 'staticshielding', 'staticinduction', 'capacitorsharing',
-    'amperefactors', 'fourconductors', 'fruitbattery', 'singleslit', 'thinfilminterference', 'springphase', 'freespring', 'forcedvibration',
-    'coupledpendulums', 'ropewave', 'longitudinalwave', 'wavereflection', 'waverefraction', 'ripplediffraction', 'ropesuperposition', 'waveinterference',
-    'totalreflection', 'polarization', 'amperedirection', 'selfinductionon', 'lcoscillation', 'photoresistor', 'thermistor', 'capillarity',
-    'surfacetension', 'brownianmotion',
     // 英语：八下 Unit 4 登峰那一课的旧版（现行的是 u4peak5）；u4peak 另有会话在重做，做完再放
     'u4peak',
   ],

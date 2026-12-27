@@ -11,9 +11,10 @@ import { requireTool } from './qa-deps.mjs';
 // 测离线版：LB_URL=file:///…/dist-offline/physics/活页课本.html node tools/smoke.mjs ruler ohm
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 const { chromium } = requireTool('playwright-core');
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STAMP = '/tmp/lb/smoke/.passed';
 const args = process.argv.slice(2);
 const PAR = +(args.find((a) => a.startsWith('--par='))?.slice(6) || 6);

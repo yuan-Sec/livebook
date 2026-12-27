@@ -1,0 +1,81 @@
+#!/usr/bin/env node
+// 依据 tools/reading/lessons/*/meta.json 汇总已上线的英语阅读，更新 src/content/books.json。
+// 不生成课文、不冒充资料：只接入仓库中已有真实模块的阅读与定制阅读。
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const booksPath = path.join(root, 'src/content/books.json');
+const books = JSON.parse(fs.readFileSync(booksPath, 'utf8'));
+const mapping = {
+  'yingyu-7s': ['u3school', 'u6timo', 'u7birthday'],
+  'yingyu-7x': ['u1elephant', 'u5world', 'u7trip', 'u8duck'],
+  'yingyu-8s': ['u2home', 'u4bees', 'u7future', 'u8talk'],
+  'yingyu-8x': ['u2fire', 'u4peak5', 'u5tsunami', 'u7garden'],
+  'yingyu-9s': ['u2seeds', 'u5paper', 'u6space', 'u8games'],
+};
+const existing = {
+  'yingyu-7s': {
+    u1youandme: { lesson: { title: 'Making New Friends（交新朋友）', fig: 'Section B 1b', sec: 'Unit 1 You and Me', cap: 'Section B 1b' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u2family: { lesson: { title: 'Meet My Family（介绍我的家人）', fig: 'Section B 1b', sec: 'Unit 2 We’re Family!', cap: 'Section B 1b' }, spot: { page: 40, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u4favouritesubject: { lesson: { title: 'What’s Your Favourite Subject?（最喜欢的学科）', fig: 'Section B 1b', sec: 'Unit 4 My Favourite Subject', cap: 'Section B 1b' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u5funclubs: { lesson: { title: 'We Want You! 社团招新', fig: 'Section B 1b', sec: 'Unit 5 Fun Clubs', cap: 'Section B 1b' }, spot: { page: 64, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u8different: { lesson: { title: 'Family Ties in Names（姓名里的家庭联系）', fig: 'Section B 1b', sec: 'Unit 8 We’re Different!', cap: 'Section B 1b' }, spot: { page: 84, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+  'yingyu-7x': {
+    u2rules: { lesson: { title: 'No Rules, No Order（没有规矩，不成方圆）', fig: 'Section B 1b', sec: 'Unit 2 No Rules, No Order', cap: 'Section B 1b' }, spot: { page: 22, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u3keepfit: { lesson: { title: 'How Is Exercise Good for Us?（锻炼如何有益）', fig: 'Section B 1b', sec: 'Unit 3 Keep Fit', cap: 'Section B 1b' }, spot: { page: 30, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u4eatwell: { lesson: { title: 'Improve Your Eating Habits（改善饮食习惯）', fig: 'Section B 1b', sec: 'Unit 4 Eat Well', cap: 'Section B 1b' }, spot: { page: 38, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u6rainshine: { lesson: { title: 'Climbing Mount Huangshan（雨中登黄山）', fig: 'Section B 1b', sec: 'Unit 6 Rain or Shine', cap: 'Section B 1b' }, spot: { page: 54, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+  'yingyu-8s': {
+    u1holiday: { lesson: { title: 'Vincent’s Holiday Diary（莫斯科假日日记）', fig: 'Section B 1b', sec: 'Unit 1 Happy Holiday', cap: 'Section B 1b' }, spot: { page: 14, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u3similar: { lesson: { title: 'Should Friends Be Similar or Different?（朋友应相似还是不同）', fig: 'Section B 1b', sec: 'Unit 3 Same or Different?', cap: 'Section B 1b' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u5foodforthought: { lesson: { title: 'Food for Thought: Pumpkin Pie（南瓜派的回忆）', fig: 'Section B 1b', sec: 'Unit 5 What a Delicious Meal!', cap: 'Section B 1b' }, spot: { page: 54, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u6resolutions: { lesson: { title: 'Making Resolutions（制定新年决心）', fig: 'Section B 1b', sec: 'Unit 6 Plan for Yourself', cap: 'Section B 1b' }, spot: { page: 64, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+  'yingyu-8x': {
+    u1hobbies: { lesson: { title: 'Hobbies That Are Good for You（有益身心的爱好）', fig: 'Section B 1b', sec: 'Unit 1 Time to Relax', cap: 'Section B 1b' }, spot: { page: 14, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u3winorlose: { lesson: { title: 'You Can’t Win Them All（不能场场都赢）', fig: 'Section B 1b', sec: 'Unit 3 Growing Up', cap: 'Section B 1b' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u6france: { lesson: { title: 'How’s Life in France?（法国生活小贴士）', fig: 'Section B 1b', sec: 'Unit 6 Crossing Cultures', cap: 'Section B 1b' }, spot: { page: 64, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u8rescue: { lesson: { title: 'Blue Sky Rescue（蓝天救援队演讲）', fig: 'Section B 1b', sec: 'Unit 8 Making a Difference', cap: 'Section B 1b' }, spot: { page: 84, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+  'yingyu-9s': {
+    u1fasttrack: { lesson: { title: 'On the Fast Track（蒙内铁路快车道）', fig: 'Section B 1b', sec: 'Unit 1 The Changing World', cap: 'Section B 1b' }, spot: { page: 14, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u3learner: { lesson: { title: 'How to Become a Successful Learner（怎样成为成功学习者）', fig: 'Section B 1b', sec: 'Unit 3 Smart Learning', cap: 'Section B 1b' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Section B 1b · 翻开活页', noFigure: true } },
+    u6open: { lesson: { title: 'Beyond Earth · 单元首页', fig: 'Unit 6', sec: 'Unit 6 Beyond Earth', cap: 'Unit 6' }, spot: { page: 59, bbox: [40, 40, 480, 600], label: 'Unit 6 · 翻开活页' } },
+    starreach: { lesson: { title: 'Reaching for the Stars：从李白到旅行者 1 号', fig: 'Section B 1b', sec: 'Unit 6 Beyond Earth', cap: 'Section B 1b' }, spot: { page: 64, bbox: [60, 195, 505, 360], label: 'Section B 1b · 翻开活页' } },
+    u7stage: { lesson: { title: 'Chopin: A Great Inspiration', fig: 'Section B 1b', sec: 'Unit 7 Feel the Rhythm', cap: 'Section B 1b' }, spot: { page: 74, bbox: [60, 162, 458, 198], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+};
+for (const [bookId, ids] of Object.entries(mapping)) {
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'public/books', bookId, 'book.json'), 'utf8'));
+  const old = books[bookId] || { lessons: {}, spots: [] };
+  const cfg = { id: bookId, title: manifest.title, base: `/books/${bookId}/`, lessons: {}, spots: [] };
+  for (const [id, item] of Object.entries(existing[bookId] || {})) {
+    if (!fs.existsSync(path.join(root, 'src/lessons', id + '.js'))) throw new Error(`缺少定制模块：${id}`);
+    cfg.lessons[id] = item.lesson;
+    cfg.spots.push({ lesson: id, ...item.spot });
+  }
+  for (const id of ids) {
+    const meta = JSON.parse(fs.readFileSync(path.join(root, 'tools/reading/lessons', id, 'meta.json'), 'utf8'));
+    if (meta.book && meta.book !== bookId) throw new Error(`${id} 属于 ${meta.book}，不是 ${bookId}`);
+    if (!fs.existsSync(path.join(root, 'src/lessons', id + '.js'))) throw new Error(`缺少模块：${id}`);
+    const bbox = Array.isArray(meta.bbox) ? meta.bbox.map(Number) : String(meta.bbox).split(/\s+/).map(Number);
+    cfg.lessons[id] = { title: meta.title, fig: meta.fig, sec: meta.unit, cap: meta.label };
+    cfg.spots.push({ lesson: id, page: meta.page, bbox, label: meta.label, noFigure: true });
+  }
+  for (const [id, lesson] of Object.entries(old.lessons || {})) if (!cfg.lessons[id]) {
+    cfg.lessons[id] = lesson;
+    const spot = (old.spots || []).find((item) => item.lesson === id);
+    if (spot) cfg.spots.push(spot);
+  }
+  cfg.spots.sort((a, b) => a.page - b.page);
+  cfg.lessons = Object.fromEntries(cfg.spots.map((spot) => [spot.lesson, cfg.lessons[spot.lesson]]));
+  if (cfg.spots.some((spot) => spot.page >= manifest.pageCount)) throw new Error(`${bookId} 热点超出 PDF 页数`);
+  books[bookId] = cfg;
+  console.log(`${bookId}: ${cfg.spots.length} 个上架模块`);
+}
+fs.writeFileSync(booksPath, JSON.stringify(books, null, 1) + '\n', 'utf8');
+console.log('已更新 src/content/books.json');
