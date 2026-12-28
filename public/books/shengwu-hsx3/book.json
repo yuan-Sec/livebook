@@ -1,0 +1,33 @@
+{
+  "id": "shengwu-hsx3",
+  "title": "生物 选择性必修3 生物技术与工程",
+  "publisher": "人民教育出版社",
+  "pageCount": 130,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第1章 发酵工程",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第2章 细胞工程",
+      "page": 39,
+      "sections": []
+    },
+    {
+      "title": "第3章 基因工程",
+      "page": 75,
+      "sections": []
+    },
+    {
+      "title": "第4章 生物技术的安全性与伦理问题",
+      "page": 107,
+      "sections": []
+    }
+  ]
+}

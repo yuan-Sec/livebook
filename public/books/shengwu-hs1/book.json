@@ -1,0 +1,43 @@
+{
+  "id": "shengwu-hs1",
+  "title": "生物 必修1 分子与细胞",
+  "publisher": "人民教育出版社",
+  "pageCount": 146,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第1章 走近细胞",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第2章 组成细胞的分子",
+      "page": 23,
+      "sections": []
+    },
+    {
+      "title": "第3章 细胞的基本结构",
+      "page": 47,
+      "sections": []
+    },
+    {
+      "title": "第4章 细胞的物质输入和输出",
+      "page": 69,
+      "sections": []
+    },
+    {
+      "title": "第5章 细胞的能量供应和利用",
+      "page": 83,
+      "sections": []
+    },
+    {
+      "title": "第6章 细胞的生命历程",
+      "page": 117,
+      "sections": []
+    }
+  ]
+}

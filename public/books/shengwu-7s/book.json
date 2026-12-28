@@ -1,0 +1,48 @@
+{
+  "id": "shengwu-7s",
+  "title": "生物 七年级上册",
+  "publisher": "人民教育出版社",
+  "pageCount": 146,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第一章 认识生物",
+      "page": 10,
+      "sections": []
+    },
+    {
+      "title": "第二章 认识细胞",
+      "page": 20,
+      "sections": []
+    },
+    {
+      "title": "第三章 从细胞到生物体",
+      "page": 41,
+      "sections": []
+    },
+    {
+      "title": "第一章 藻类与植物的类群",
+      "page": 66,
+      "sections": []
+    },
+    {
+      "title": "第二章 动物的类群",
+      "page": 81,
+      "sections": []
+    },
+    {
+      "title": "第三章 微生物",
+      "page": 106,
+      "sections": []
+    },
+    {
+      "title": "第四章 生物分类的方法",
+      "page": 130,
+      "sections": []
+    }
+  ]
+}

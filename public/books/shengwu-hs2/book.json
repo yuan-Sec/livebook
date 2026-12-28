@@ -1,0 +1,43 @@
+{
+  "id": "shengwu-hs2",
+  "title": "生物 必修2 遗传与进化",
+  "publisher": "人民教育出版社",
+  "pageCount": 138,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第1章 遗传因子的发现",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第2章 基因和染色体的关系",
+      "page": 25,
+      "sections": []
+    },
+    {
+      "title": "第3章 基因的本质",
+      "page": 49,
+      "sections": []
+    },
+    {
+      "title": "第4章 基因的表达",
+      "page": 71,
+      "sections": []
+    },
+    {
+      "title": "第5章 基因突变及其他变异",
+      "page": 87,
+      "sections": []
+    },
+    {
+      "title": "第6章 生物的进化",
+      "page": 107,
+      "sections": []
+    }
+  ]
+}

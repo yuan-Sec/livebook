@@ -1,0 +1,33 @@
+{
+  "id": "shengwu-8s",
+  "title": "生物 八年级上册",
+  "publisher": "人民教育出版社",
+  "pageCount": 130,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 7,
+  "chapters": [
+    {
+      "title": "第六章 人体生命活动的调节",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第七章 健康地生活",
+      "page": 40,
+      "sections": []
+    },
+    {
+      "title": "第一章 生态系统",
+      "page": 83,
+      "sections": []
+    },
+    {
+      "title": "第二章 生态安全",
+      "page": 107,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "shengwu-hsx1",
+  "title": "生物 选择性必修1 稳态与调节",
+  "publisher": "人民教育出版社",
+  "pageCount": 123,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第1章 人体的内环境与稳态",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第2章 神经调节",
+      "page": 23,
+      "sections": []
+    },
+    {
+      "title": "第3章 体液调节",
+      "page": 51,
+      "sections": []
+    },
+    {
+      "title": "第4章 免疫调节",
+      "page": 73,
+      "sections": []
+    },
+    {
+      "title": "第5章 植物生命活动的调节",
+      "page": 97,
+      "sections": []
+    }
+  ]
+}

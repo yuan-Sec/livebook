@@ -1,0 +1,33 @@
+{
+  "id": "shengwu-hsx2",
+  "title": "生物 选择性必修2 生物与环境",
+  "publisher": "人民教育出版社",
+  "pageCount": 126,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "第1章 种群及其动态",
+      "page": 9,
+      "sections": []
+    },
+    {
+      "title": "第2章 群落及其演替",
+      "page": 29,
+      "sections": []
+    },
+    {
+      "title": "第3章 生态系统及其稳定性",
+      "page": 55,
+      "sections": []
+    },
+    {
+      "title": "第4章 人与环境",
+      "page": 89,
+      "sections": []
+    }
+  ]
+}
