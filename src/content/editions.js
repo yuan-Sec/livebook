@@ -12,6 +12,7 @@ export const EDITIONS = {
   'yingyu-8s': { name: '义务教育教科书·英语 八年级 上册', press: PEP, rev: REV, year: '2025 年新版', pages: 150, isbn: '', url: '', login: false },
   'yingyu-9s': { name: '义务教育教科书·英语 九年级 上册', press: PEP, rev: REV, year: '2025 年新版', pages: 142, isbn: '', url: SMARTEDU('7055a895-2dbd-8b3d-4988-6c357fe5dae1'), login: false },
   'yingyu-hs1': { name: '普通高中教科书·英语 必修 第一册', press: PEP, rev: '依据《普通高中英语课程标准（2017 年版）》编写', year: '2019 年版', short: '2019 年版', pages: 138, isbn: '', url: SMARTEDU('8e62f140-1990-411e-8831-59a69bb53c1d'), login: false },
+  'yingyu-hs2': { name: '普通高中教科书·英语 必修 第二册', press: PEP, rev: '依据《普通高中英语课程标准（2017 年版）》编写', year: '2019 年版', short: '2019 年版', pages: 126, isbn: '', url: SMARTEDU('144425f4-87a0-4a3a-82b7-ea7be112856c'), login: false },
   'wuli-hsx3': { name: '普通高中教科书·物理 选择性必修第三册', press: PEP, rev: '依据《普通高中物理课程标准（2017 年版）》编写', year: '2019 年版（2019 年经国家教材委员会专家委员会审核通过）', short: '2019 年版', pages: 143, isbn: '', url: SMARTEDU('2109c25c-2e52-4da3-8ab3-18cbe632ec11'), login: false },
   'wuli-hsx2': { name: '普通高中教科书·物理 选择性必修第二册', press: PEP, rev: '依据《普通高中物理课程标准（2017 年版）》编写', year: '2019 年版（2019 年经国家教材委员会专家委员会审核通过）', short: '2019 年版', pages: 122, isbn: '', url: SMARTEDU('2ee7d7fa-1920-4d37-a179-91d5fd59b8c1'), login: false },
   'wuli-hsx1': { name: '普通高中教科书·物理 选择性必修第一册', press: PEP, rev: '依据《普通高中物理课程标准（2017 年版）》编写', year: '2019 年版（2019 年经国家教材委员会专家委员会审核通过）', short: '2019 年版', pages: 130, isbn: '', url: SMARTEDU('346c3c04-1663-472c-849e-ff876dcf293f'), login: false },

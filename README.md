@@ -21,13 +21,13 @@
 英语，是用单词和语法搭出的世界<br>
 语文、历史、音乐和美术，绘成了一幅可以走进去的历史长卷[《山河人间》](https://livebook.derekfuture.club/scroll)（本地 `npm run dev` 启动后也可访问 `http://127.0.0.1:5188/scroll/`，需系统里有 `python3` 命令）
 
-**40 册人教版教材目录基准 · 书架挂载 403 个可交互活页（本地开发全量可见）· 物理九册 237 张活页全覆盖 · 英语已接入 6 册（含高中必修第一册）· 一幅跨越古今的长卷**
+**40 册人教版教材目录基准 · 书架挂载 408 个可交互活页（本地开发全量可见）· 物理九册 237 张活页全覆盖 · 英语已接入 7 册（含高中必修第一、二册）· 一幅跨越古今的长卷**
 
 ---
 
 ## 内容与覆盖现状（本仓库实测）
 
-- **支持教材 PDF 清单 40 册**（`tools/pdf_paths.py` 与 `tools/fetch_textbooks.py` 支持全部 40 册）；**3D 书架（`src/content/books.json`）目前收录 34 册**（未在书架单列的是高中英语必修第二册、必修第三册与选择性必修第一～四册共 6 册：教材 PDF 已支持下载与本地渲染，活页按册陆续补齐；新版英语九年级下册尚未在平台上线，暂不在清单内）。
+- **支持教材 PDF 清单 40 册**（`tools/pdf_paths.py` 与 `tools/fetch_textbooks.py` 支持全部 40 册）；**3D 书架（`src/content/books.json`）目前收录 35 册**（未在书架单列的是高中英语必修第三册与选择性必修第一～四册共 5 册：教材 PDF 已支持下载与本地渲染，活页按册陆续补齐；新版英语九年级下册尚未在平台上线，暂不在清单内）。
 - **实际挂载到书架的活页以 `src/lessons/<id>.js` 存在为准**（与 `src/content/index.js` 的加载逻辑一致）。`books.json` 里的部分键只是 PLAN 生成的计划占位，没有对应 `.js` 就不会挂到书上。本地开发（`npm run dev`）下，书架各册实际挂载如下：
 
 | 学科 | 书架实际挂载活页（本地开发可见） | 说明 |
@@ -36,8 +36,8 @@
 | 化学 | 75 | 九上 20、九下 17、高中 38 |
 | 地理 | 32 | 初中 11、高中 21 |
 | 数学 | 12 | 七上 2、七下 1、八上 1、八下 3、九上 5 |
-| 英语 | **47** | 初中 5 册 41 张（七上 8、七下 8、八上 8、八下 8、九上 9）；高中必修第一册 6 张（Welcome Unit + Unit 1–5）；英语阅读做法见 `.claude/skills/english-reading/` 与 `tools/reading/` |
-| **合计** | **403** | 全部 34 册书架条目均有对应的 `src/lessons/<id>.js` 文件 |
+| 英语 | **52** | 初中 5 册 41 张（七上 8、七下 8、八上 8、八下 8、九上 9）；高中必修第一册 6 张（Welcome Unit + Unit 1–5）、必修第二册 5 张（Unit 1–5）；英语阅读做法见 `.claude/skills/english-reading/` 与 `tools/reading/` |
+| **合计** | **408** | 全部 35 册书架条目均有对应的 `src/lessons/<id>.js` 文件 |
 
 - **线上可见数与本地一致**：`src/features.js` 的 `hiddenLessons` 目前只剩 1 条旧版英语 `u4peak`（已不在书架挂载清单里）；此前被隐藏的 34 张旧物理活页已完成自动复检并全部恢复上线（见 [docs/audit/physics-hidden-reactivation.md](docs/audit/physics-hidden-reactivation.md)）。
 
@@ -69,9 +69,10 @@
 | 英语 八年级上册 | `yingyu-8s` | 8 / 8 | 8 | 完成 |
 | 英语 八年级下册 | `yingyu-8x` | 8 / 8 | 8 | 完成（U4 使用现行版 `u4peak5`） |
 | 英语 九年级上册 | `yingyu-9s` | 7 / 8（缺 Unit 4 Our Memory） | 9 | 待补 U4（官方页图接口需人工验证） |
-| 英语 必修第一册 | `yingyu-hs1` | Welcome Unit + 5 / 5 | 6 | 本轮新增完成（Reading and Thinking） |
-| 英语 必修第二册、必修第三册、选择性必修第一～四册 | `yingyu-hs2` 等 | — | 0 | 未开始（PDF 可匿名下载，按册陆续补齐） |
-| **合计** | 6 册已接入 | 39 / 40 + 6 / 6 | **47** | — |
+| 英语 必修第一册 | `yingyu-hs1` | Welcome Unit + 5 / 5 | 6 | 已完成（Reading and Thinking） |
+| 英语 必修第二册 | `yingyu-hs2` | 5 / 5 | 5 | 本轮新增完成（Reading and Thinking） |
+| 英语 必修第三册、选择性必修第一～四册 | `yingyu-hs3` 等 | — | 0 | 未开始（PDF 已可匿名下载，按册陆续补齐） |
+| **合计** | 7 册已接入 | 39 / 40 + 11 / 11 | **52** | — |
 
 ---
 
@@ -93,7 +94,7 @@ npm install
 npm run dev
 ```
 
-打开 <http://127.0.0.1:5188>（`vite.config.js` 默认绑定 `127.0.0.1:5188`）。**没有教材 PDF 也能直接跑**：书架、3D 书与 403 个已挂载活页都能正常交互，课本内页和结论裁图处会回退为占位页 / 原文文字块（见下方“教材 PDF”一节补真书页的方法）。
+打开 <http://127.0.0.1:5188>（`vite.config.js` 默认绑定 `127.0.0.1:5188`）。**没有教材 PDF 也能直接跑**：书架、3D 书与 408 个已挂载活页都能正常交互，课本内页和结论裁图处会回退为占位页 / 原文文字块（见下方“教材 PDF”一节补真书页的方法）。
 
 ### 打包预览与离线单文件版
 
@@ -111,7 +112,7 @@ npm run preview
 一张活页一个文件，在 `src/lessons/<id>.js`。做课先读 [docs/design/QUALITY.md](docs/design/QUALITY.md) 和这一科的 `docs/design/DESIGN-<科>.md`（物理高中阶段还可用 `src/lessons/kit/em2.js` 等模型库），英语阅读的做法在 `.claude/skills/english-reading/`。
 
 - **新增/修改 `books.json` 条目**：`books.json` 由 `python tools/gen_content.py` 从 `docs/plans/PLAN-*.md` 表格生成（新行 id 全局唯一，插图框写进 `tools/bbox-overrides.json`）。注意只要 PLAN 有行就会写进 `books.json`，但**必须真正存在 `src/lessons/<id>.js`** 才会在书架挂载。改完 PLAN 后重新运行 `python tools/gen_content.py`。
-- **单元测试（无需浏览器，实测 500/500 通过）**：
+- **单元测试（无需浏览器，实测 501/501 通过）**：
   ```bash
   node --test "tests/*.test.js"
   ```
@@ -152,7 +153,7 @@ python tools/fetch_textbooks.py wuli-hs1 huaxue-9s
 python tools/fetch_textbooks.py --render
 ```
 
-Windows 也可以直接双击根目录的 `fetch-textbooks.bat`。下载脚本只用 Python 标准库，保存到 `pdf/<科目>/人教版/`（完整 40 册约 0.93 GB），已下载且字节数一致的册会自动跳过。清单包含高中英语 7 册（必修第一～三册、选择性必修第一～四册）；高中英语已按单元在 `render_pages.py` 中登记（必修第一册已登记，其余 6 册随活页制作逐册登记）。
+Windows 也可以直接双击根目录的 `fetch-textbooks.bat`。下载脚本只用 Python 标准库，保存到 `pdf/<科目>/人教版/`（完整 40 册约 0.93 GB），已下载且字节数一致的册会自动跳过。清单包含高中英语 7 册（必修第一～三册、选择性必修第一～四册）；高中英语已按单元在 `render_pages.py` 中登记（必修第一、二册已登记，其余 5 册随活页制作逐册登记）。
 
 - **登录凭据（10 册需要）**：实测 40 册中有 **30 册** PDF 可匿名从公开 CDN 下载（含高中英语全部 7 册）；其余 **10 册**（`wuli-8x`、`huaxue-9x`、`dili-8x`、`shuxue-7x`、`shuxue-8x` 与初中英语 5 册）在 CDN 私有桶上，未登录请求会返回 403。遇到提示需登录时，加 `--login` 运行，按提示在浏览器（已登录 https://basic.smartedu.cn）按 F12 在控制台执行脚本顶部给出的一小段代码，复制输出的 JSON 粘贴回终端即可。脚本按官网规则计算 `X-ND-AUTH` 签名下载；加 `--save-token` 可把凭据存到**系统用户目录** `~/.livebook_smartedu_token.json`（不在仓库内）以便下次复用。
 - 凭据等同于你的账号凭证，**切勿把 Token JSON 文件放进仓库目录或提交到 GitHub**。

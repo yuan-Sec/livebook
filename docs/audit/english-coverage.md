@@ -55,10 +55,22 @@
 
 验证：`node --test tests/englishMini.test.js` 5/5 通过；全库 500/500 通过；`node tools/qa.mjs h1welcome h1u1freshman h1u2peru h1u3legends h1u4quake h1u5writing u1youandme --flow --shots` 7/7 通过。
 
+## 阶段三（2026-12-28）：高中英语必修第二册接入
+
+- 平台条目：`普通高中教科书·英语必修 第二册`（id `144425f4-87a0-4a3a-82b7-ea7be112856c`，126 页，约 24.6 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，每单元 Listening and Speaking / Reading and Thinking / Reading for Writing 三节）、`src/content/editions.js`、`public/books/yingyu-hs2/book.json`；本地渲染 126 页书页图（未入库）。
+- 活页：Unit 1「From Problems to Solutions」、Unit 2「A Day in the Clouds」、Unit 3「Stronger Together」、Unit 4「What’s in a Name?」、Unit 5「The Virtual Choir」共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHs2.js`。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 必修第二册 | yingyu-hs2 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 6/6 通过；`node tools/qa.mjs h2u1heritage h2u2antelope h2u3internet h2u4uk h2u5choir --flow --shots` 5/5 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 6 册按册推进：必修第二册 → 必修第三册 → 选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记 render_pages/editions/books.json 并制作 Reading and Thinking 精读）。
+2. 高中英语剩余 5 册按册推进：必修第三册 → 选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
 3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

@@ -1,0 +1,103 @@
+{
+  "id": "yingyu-hs2",
+  "title": "英语 必修第二册",
+  "publisher": "人民教育出版社",
+  "pageCount": 126,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 6,
+  "chapters": [
+    {
+      "title": "Unit 1 Cultural Heritage",
+      "page": 7,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 8
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 10
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 Wildlife Protection",
+      "page": 19,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 20
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 22
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 The Internet",
+      "page": 31,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 32
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 34
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 History and Traditions",
+      "page": 43,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 44
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 46
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 Music",
+      "page": 55,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 56
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 58
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 62
+        }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,7 @@ const mapping = {
   'yingyu-8x': ['u2fire', 'u4peak5', 'u5tsunami', 'u7garden'],
   'yingyu-9s': ['u2seeds', 'u5paper', 'u6space', 'u8games'],
   'yingyu-hs1': [],
+  'yingyu-hs2': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -56,6 +57,13 @@ const existing = {
     h1u3legends: { lesson: { title: 'Living Legends of Sports（体坛传奇）', fig: 'Reading and Thinking', sec: 'Unit 3 Sports and Fitness', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h1u4quake: { lesson: { title: 'The Night the Earth Didn’t Sleep（地球不眠之夜）', fig: 'Reading and Thinking', sec: 'Unit 4 Natural Disasters', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h1u5writing: { lesson: { title: 'The Chinese Writing System（汉字：连接古今）', fig: 'Reading and Thinking', sec: 'Unit 5 Languages Around the World', cap: 'Reading and Thinking' }, spot: { page: 68, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hs2': {
+    h2u1heritage: { lesson: { title: 'From Problems to Solutions（从问题到解决）', fig: 'Reading and Thinking', sec: 'Unit 1 Cultural Heritage', cap: 'Reading and Thinking' }, spot: { page: 10, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h2u2antelope: { lesson: { title: 'A Day in the Clouds（云间一日）', fig: 'Reading and Thinking', sec: 'Unit 2 Wildlife Protection', cap: 'Reading and Thinking' }, spot: { page: 22, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h2u3internet: { lesson: { title: 'Stronger Together（互联网改变我们的生活）', fig: 'Reading and Thinking', sec: 'Unit 3 The Internet', cap: 'Reading and Thinking' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h2u4uk: { lesson: { title: 'What’s in a Name?（名字里有什么）', fig: 'Reading and Thinking', sec: 'Unit 4 History and Traditions', cap: 'Reading and Thinking' }, spot: { page: 46, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h2u5choir: { lesson: { title: 'The Virtual Choir（虚拟合唱团）', fig: 'Reading and Thinking', sec: 'Unit 5 Music', cap: 'Reading and Thinking' }, spot: { page: 58, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

@@ -374,6 +374,19 @@ BOOKS = {
                   ("Unit 4 Natural Disasters", 47, [("Listening and Speaking", 48), ("Reading and Thinking", 50), ("Reading for Writing", 54)]),
                   ("Unit 5 Languages Around the World", 59, [("Listening and Speaking", 60), ("Reading and Thinking", 62), ("Reading for Writing", 66)])],
     },
+    "yingyu-hs2": {
+        "title": "英语 必修第二册",
+        "publisher": "人民教育出版社",
+        "pdf": pdf_path("yingyu-hs2"),
+        "page_offset": 6,
+        # 每单元 12 页：单元首页 + Listening and Speaking 2 页 + Reading and Thinking 2 页 + Discovering Useful Structures 1 页
+        # + Listening and Talking 1 页 + Reading for Writing 2 页 + Assessing/Project/Video 3 页。
+        "units": [("Unit 1 Cultural Heritage", 1, [("Listening and Speaking", 2), ("Reading and Thinking", 4), ("Reading for Writing", 8)]),
+                  ("Unit 2 Wildlife Protection", 13, [("Listening and Speaking", 14), ("Reading and Thinking", 16), ("Reading for Writing", 20)]),
+                  ("Unit 3 The Internet", 25, [("Listening and Speaking", 26), ("Reading and Thinking", 28), ("Reading for Writing", 32)]),
+                  ("Unit 4 History and Traditions", 37, [("Listening and Speaking", 38), ("Reading and Thinking", 40), ("Reading for Writing", 44)]),
+                  ("Unit 5 Music", 49, [("Listening and Speaking", 50), ("Reading and Thinking", 52), ("Reading for Writing", 56)])],
+    },
 }
 
 HI_HEIGHT = 2048
