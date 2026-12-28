@@ -8811,5 +8811,83 @@
     "noFigure": true
    }
   ]
+ },
+ "dili-xb3": {
+  "lessons": {
+   "ecoservice": {
+    "title": "自然环境的服务功能",
+    "fig": "第一章",
+    "sec": "第一章第一节 自然环境的服务功能"
+   },
+   "resourcesecurity": {
+    "title": "资源安全与国家安全",
+    "fig": "第二章",
+    "sec": "第二章 资源安全与国家安全"
+   },
+   "environmentsecurity": {
+    "title": "环境安全与国家安全",
+    "fig": "第三章",
+    "sec": "第三章 环境安全与国家安全"
+   },
+   "greenstrategy": {
+    "title": "保障国家安全的资源环境战略与行动",
+    "fig": "第四章",
+    "sec": "第四章 保障国家安全的资源、环境战略与行动"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "ecoservice",
+    "page": 6,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "自然环境服务 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "resourcesecurity",
+    "page": 26,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "资源安全 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "environmentsecurity",
+    "page": 62,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "环境安全 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "greenstrategy",
+    "page": 98,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "资源环境战略 · 翻开活页",
+    "noFigure": true
+   }
+  ],
+  "id": "dili-xb3",
+  "title": "地理 选择性必修3",
+  "publisher": "人民教育出版社",
+  "base": "/books/dili-xb3/"
  }
 }

@@ -75,6 +75,7 @@ const bookPaths = new Map([
   ['dili-bx2', '/geography/pep/compulsory-2'],
   ['dili-xb1', '/geography/pep/selective-compulsory-1'],
   ['dili-xb2', '/geography/pep/selective-compulsory-2'],
+  ['dili-xb3', '/geography/pep/selective-compulsory-3'],
   ['shuxue-7s', '/math/pep/grade-7-vol-1'],
   ['shuxue-8s', '/math/pep/grade-8-vol-1'],
   ['shuxue-8x', '/math/pep/grade-8-vol-2'],
