@@ -5169,6 +5169,21 @@
     "title": "第三周期元素性质的递变",
     "fig": "探究",
     "sec": "元素周期律"
+   },
+   "ironprops": {
+    "title": "铁及其化合物的性质（实验活动2）",
+    "fig": "实验活动",
+    "sec": "实验活动2 铁及其化合物的性质"
+   },
+   "tyndall": {
+    "title": "丁达尔效应与分散系",
+    "fig": "实验1-1",
+    "sec": "第一章第一节 物质的分类及转化"
+   },
+   "flame": {
+    "title": "焰色试验",
+    "fig": "实验2-6",
+    "sec": "第二章第一节 钠及其化合物"
    }
   },
   "spots": [
@@ -5303,6 +5318,42 @@
      336
     ],
     "label": "探究 · 翻开活页"
+   },
+   {
+    "lesson": "ironprops",
+    "page": 93,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "tyndall",
+    "page": 13,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验1-1 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "flame",
+    "page": 44,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验2-6 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -5375,6 +5426,16 @@
     "title": "乙醇的催化氧化",
     "fig": "图7-20",
     "sec": "乙醇与乙酸"
+   },
+   "svalence": {
+    "title": "不同价态含硫物质的转化（实验活动5）",
+    "fig": "实验活动",
+    "sec": "实验活动5 不同价态含硫物质的转化"
+   },
+   "naethanol": {
+    "title": "钠与乙醇的反应",
+    "fig": "实验7-4",
+    "sec": "第七章第三节 乙醇与乙酸"
    }
   },
   "spots": [
@@ -5520,6 +5581,29 @@
      760
     ],
     "label": "图7-20 · 翻开活页"
+   },
+   {
+    "lesson": "svalence",
+    "page": 34,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "naethanol",
+    "page": 82,
+    "bbox": [
+     50,
+     112,
+     285,
+     238
+    ],
+    "label": "实验7-4 · 翻开活页"
    }
   ]
  },
@@ -5577,6 +5661,21 @@
     "title": "简易量热计示意图",
     "fig": "图1-3",
     "sec": "反应热"
+   },
+   "electroplate": {
+    "title": "简单的电镀实验（实验活动4）",
+    "fig": "实验活动",
+    "sec": "实验活动4 简单的电镀实验"
+   },
+   "fuelcell": {
+    "title": "制作简单的燃料电池（实验活动5）",
+    "fig": "实验活动",
+    "sec": "实验活动5 制作简单的燃料电池"
+   },
+   "hydrolysis": {
+    "title": "盐类水解的应用（实验活动3）",
+    "fig": "实验活动",
+    "sec": "实验活动3 盐类水解的应用"
    }
   },
   "spots": [
@@ -5689,6 +5788,42 @@
      385
     ],
     "label": "图1-3 · 翻开活页"
+   },
+   {
+    "lesson": "electroplate",
+    "page": 126,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "fuelcell",
+    "page": 127,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hydrolysis",
+    "page": 98,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -5701,6 +5836,41 @@
     "title": "研究与实践 制作分子的空间结构模型",
     "fig": "问题",
     "sec": "分子的空间结构"
+   },
+   "orbital": {
+    "title": "原子轨道：s、p、d的形状与方向",
+    "fig": "结构模型",
+    "sec": "第一章第一节 原子结构"
+   },
+   "crystalcell": {
+    "title": "典型晶体晶胞：NaCl、CsCl、金刚石",
+    "fig": "结构模型",
+    "sec": "第三章第一至三节 晶体结构与性质"
+   },
+   "complexcolor": {
+    "title": "简单配合物的形成：铜氨配离子",
+    "fig": "实验活动",
+    "sec": "第三章第四节 配合物与超分子"
+   },
+   "feSCN": {
+    "title": "Fe³⁺与SCN⁻配合显色及银氨配离子",
+    "fig": "实验3-4",
+    "sec": "第三章第四节 配合物与超分子"
+   },
+   "sulfurcrystal": {
+    "title": "获得硫的晶体",
+    "fig": "实验",
+    "sec": "第三章第一节 物质的聚集状态与晶体的常识"
+   },
+   "alumcrystal": {
+    "title": "明矾晶体的制备（研究与实践）",
+    "fig": "实验",
+    "sec": "第三章第三节 金属晶体与离子晶体"
+   },
+   "polarity": {
+    "title": "分子的极性与键的极性",
+    "fig": "实验",
+    "sec": "第二章第三节 分子结构与物质的性质"
    }
   },
   "spots": [
@@ -5714,6 +5884,90 @@
      760
     ],
     "label": "问题 · 翻开活页"
+   },
+   {
+    "lesson": "orbital",
+    "page": 8,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "结构模型 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "crystalcell",
+    "page": 70,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "结构模型 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "complexcolor",
+    "page": 106,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "feSCN",
+    "page": 99,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验3-4 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "sulfurcrystal",
+    "page": 73,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "alumcrystal",
+    "page": 95,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "polarity",
+    "page": 54,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -5731,6 +5985,81 @@
     "title": "乙醇的消去反应",
     "fig": "图3-9",
     "sec": "醇 酚"
+   },
+   "functional": {
+    "title": "常见官能团的检验（实验活动2）",
+    "fig": "实验活动",
+    "sec": "实验活动2 有机化合物中常见官能团的检验"
+   },
+   "sugarprops": {
+    "title": "糖类的性质（实验活动3）",
+    "fig": "实验活动",
+    "sec": "实验活动3 糖类的性质"
+   },
+   "acetylene": {
+    "title": "乙炔的化学性质",
+    "fig": "探究",
+    "sec": "第二章第二节 烯烃 炔烃"
+   },
+   "phenol": {
+    "title": "苯酚的性质：弱酸性、取代与显色",
+    "fig": "实验",
+    "sec": "第三章第二节 醇 酚"
+   },
+   "bromoethane": {
+    "title": "溴乙烷的水解、消去与Br⁻检验",
+    "fig": "实验3-1",
+    "sec": "第三章第一节 卤代烃"
+   },
+   "proteinprops": {
+    "title": "蛋白质的盐析、变性与颜色反应",
+    "fig": "实验4-3",
+    "sec": "第四章第二节 蛋白质"
+   },
+   "recrystallize": {
+    "title": "苯甲酸的重结晶提纯",
+    "fig": "实验",
+    "sec": "第一章第二节 研究有机化合物的一般方法"
+   },
+   "benzenetest": {
+    "title": "苯与甲苯的化学性质对比",
+    "fig": "实验",
+    "sec": "第二章第三节 芳香烃"
+   },
+   "aldehydecuoh2": {
+    "title": "乙醛与新制Cu(OH)₂反应",
+    "fig": "实验",
+    "sec": "第三章第三节 醛 酮"
+   },
+   "carboxylacidity": {
+    "title": "羧酸的酸性比较",
+    "fig": "实验",
+    "sec": "第三章第四节 羧酸"
+   },
+   "bromobutane": {
+    "title": "1-溴丁烷的消去与水解",
+    "fig": "探究",
+    "sec": "第三章第一节 卤代烃"
+   },
+   "ethanolredox": {
+    "title": "乙醇被酸性重铬酸钾氧化",
+    "fig": "实验3-3",
+    "sec": "第三章第二节 醇 酚"
+   },
+   "esterhydrolysis": {
+    "title": "乙酸乙酯的水解",
+    "fig": "探究",
+    "sec": "第三章第四节 羧酸 羧酸衍生物"
+   },
+   "sugarreducing": {
+    "title": "蔗糖和麦芽糖的还原性",
+    "fig": "探究",
+    "sec": "第四章第一节 糖类"
+   },
+   "glucoseprops": {
+    "title": "葡萄糖、淀粉的性质与检验",
+    "fig": "实验活动",
+    "sec": "实验活动3 糖类的性质"
    }
   },
   "spots": [
@@ -5755,6 +6084,186 @@
      761
     ],
     "label": "图3-9 · 翻开活页"
+   },
+   {
+    "lesson": "functional",
+    "page": 103,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "sugarprops",
+    "page": 134,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "acetylene",
+    "page": 41,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "探究 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "phenol",
+    "page": 69,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "bromoethane",
+    "page": 59,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验3-1 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "proteinprops",
+    "page": 119,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验4-3 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "recrystallize",
+    "page": 18,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "benzenetest",
+    "page": 47,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "aldehydecuoh2",
+    "page": 73,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "carboxylacidity",
+    "page": 79,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "bromobutane",
+    "page": 60,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "探究 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "ethanolredox",
+    "page": 66,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验3-3 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "esterhydrolysis",
+    "page": 81,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "探究 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "sugarreducing",
+    "page": 110,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "探究 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "glucoseprops",
+    "page": 134,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验活动3 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
