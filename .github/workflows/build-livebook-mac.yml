@@ -61,6 +61,5 @@ jobs:
         with:
           name: livebook-mac
           path: |
-            LiveBook-1.0.0-mac-*.zip
             LiveBook-1.0.0-mac-*.dmg
           retention-days: 3
