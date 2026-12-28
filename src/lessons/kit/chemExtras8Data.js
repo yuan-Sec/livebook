@@ -1,0 +1,73 @@
+// 高中化学剩余中高价值实验批次数据：统一实验卡交互，结论由 chemModels8 提供。
+import { aluminumReaction, thermalReaction, hydrolysisSalt, ironHydrolysis, sacrificialProtection } from './chemModels8.js';
+const head = (g, t) => { g.fillStyle = '#26424c'; g.font = 'bold 30px "Microsoft YaHei",sans-serif'; g.textAlign = 'left'; g.fillText(t, 45, 56); };
+const panel = (g, x, y, w, h, color, title, text) => { g.fillStyle = color; g.globalAlpha = .78; g.fillRect(x, y, w, h); g.globalAlpha = 1; g.fillStyle = '#263b44'; g.font = 'bold 27px "Microsoft YaHei"'; g.textAlign = 'center'; g.fillText(title, x + w / 2, y + 42); g.font = '23px "Microsoft YaHei"'; g.fillText(text, x + w / 2, y + 86); };
+const footer = (g, text) => { g.fillStyle = '#546873'; g.font = '22px "Microsoft YaHei"'; g.textAlign = 'center'; g.fillText(text, 450, 552); };
+const blend = (g, W, H, title, c1, p1, c2, p2, bottomTitle, bottomText, foot) => { head(g, title); panel(g, 70, 130, 350, 155, c1, p1[0], p1[1]); panel(g, 480, 130, 350, 155, c2, p2[0], p2[1]); panel(g, 70, 330, 760, 170, '#e8e0ca', bottomTitle, bottomText); footer(g, foot); };
+export const CHEM_EXTRAS8 = {
+  aluminum: {
+    id: 'aluminum', title: '铝与盐酸、NaOH溶液的反应', bench: '分别把铝片放入盐酸、NaOH溶液，并比较未打磨与打磨过的铝片在NaOH溶液中的现象。',
+    need: '认识铝表面氧化膜的作用，说明Al和Al₂O₃既能与酸又能与碱反应', start: '先观察铝片与盐酸的反应。',
+    modelNote: '气体均记为H₂；真实实验点燃前应检验纯度，NaOH溶液有腐蚀性，注意防护。',
+    initial: () => ({ mode: 'acid', seen: new Set(['acid']) }),
+    actions: [{ key: 'acid', label: '铝+盐酸' }, { key: 'roughBase', label: '打磨铝+NaOH' }, { key: 'rawBase', label: '未打磨铝+NaOH' }],
+    reduce: (s, key) => { const r = aluminumReaction(key); return { state: { mode: key, seen: new Set([...s.seen, key]) }, label: key === 'acid' ? '铝片放入盐酸' : key === 'roughBase' ? '打磨铝片放入NaOH' : '未打磨铝片放入NaOH', result: `${r.immediate ? '立即' : '开始不'}产生气泡；${r.phenomenon}`, status: `${r.immediate ? '立即冒气泡' : '先无明显气泡'}：${r.note}` }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = aluminumReaction(s.mode); return [`放出气体：${r.gas}`, r.phenomenon, r.note]; },
+    render: (g, W, H, s) => { const r = aluminumReaction(s.mode); blend(g, W, H, '铝与酸、碱的反应', r.immediate ? '#c6d8bb' : '#d8c6ba', r.immediate ? ['立即冒泡', '氧化膜已除去'] : ['先无气泡', '氧化膜先反应'], '#b8d6e8', ['放出气体：H₂', '铝与溶液中的H⁺/OH⁻反应'], 'Al和Al₂O₃均能与酸、碱反应', r.phenomenon, '铝制餐具不宜长时间存放酸性或碱性食物'); },
+    predict: { q: '未打磨的铝片放入NaOH溶液，一开始为什么没有明显气泡？', options: ['表面氧化膜先与NaOH反应', '铝不与NaOH反应', 'NaOH溶液温度太低'], answer: 0, hint: 'Al₂O₃先溶解，之后铝才反应' },
+    conclusion: { quote: 'Al和Al₂O₃均能与酸、碱反应，因此铝制餐具不宜用来蒸煮或长时间存放酸性或碱性食物。', why: '铝表面致密的Al₂O₃膜先与酸或碱反应，膜溶解后铝才与H⁺或OH⁻反应放出H₂。打磨过的铝片放入NaOH溶液立即产生气泡；未打磨的铝片开始无明显气泡，随后氧化膜溶解后也产生H₂。Al₂O₃是两性氧化物。', src: '人教版高中化学必修第一册 第三章第二节 金属材料 · 实验3-4、实验3-5（教材第82页）' },
+  },
+  endotherm: {
+    id: 'endotherm', title: '吸热反应：Ba(OH)₂·8H₂O与NH₄Cl', bench: '混合Ba(OH)₂·8H₂O和NH₄Cl并搅拌，同时对比放热反应，判断吸、放热与温度变化。',
+    need: '观察吸热反应的现象并从化学键能量角度解释放热与吸热', start: '先混合Ba(OH)₂·8H₂O与NH₄Cl。',
+    modelNote: '实验需在通风处进行，闻到刺激性NH₃后及时盖玻璃片；温度为现象示意，不表示定量热效应。',
+    initial: () => ({ kind: 'barium', seen: new Set(['barium']) }),
+    actions: [{ key: 'barium', label: 'Ba(OH)₂·8H₂O + NH₄Cl' }, { key: 'exo', label: '对比：Mg + 盐酸' }],
+    reduce: (s, key) => { const r = thermalReaction(key); return { state: { kind: key, seen: new Set([...s.seen, key]) }, label: key === 'barium' ? '混合吸热反应' : '观察放热反应', result: `${r.direction}反应：温度${r.temp}；${r.phenomenon}`, status: `${r.direction}反应，温度${r.temp}。${r.note}` }; },
+    done: s => s.seen.size >= 2,
+    status: s => { const r = thermalReaction(s.kind); return [`当前：${r.direction}反应，温度${r.temp}`, r.phenomenon, r.note]; },
+    render: (g, W, H, s) => { const r = thermalReaction(s.kind); blend(g, W, H, '吸热反应与放热反应', r.direction === '吸热' ? '#b8d6e8' : '#e2c29f', [`${r.direction}反应`, `温度${r.temp}`], '#d8c6ba', ['实验现象', r.phenomenon], s.kind === 'barium' ? 'Ba(OH)₂·8H₂O + 2NH₄Cl' : '活泼金属与酸反应', r.note, '反应热效应由断裂化学键吸收与形成化学键释放的能量差决定'); },
+    predict: { q: 'Ba(OH)₂·8H₂O与NH₄Cl反应时，烧杯与木片间的水结冰，说明该反应？', options: ['吸收热量', '放出热量', '没有能量变化'], answer: 0, hint: '温度降低使水结冰' },
+    conclusion: { quote: '把吸收热量的化学反应称为吸热反应，如氢氧化钡与氯化铵的反应。', why: 'Ba(OH)₂·8H₂O与NH₄Cl反应吸收热量，使烧杯和木片间的水结冰、烧杯粘在木片上，并放出有刺激性气味的NH₃。化学反应中旧键断裂吸收能量，新键形成释放能量；若吸收的能量大于释放的能量，整体表现为吸热反应。', src: '人教版高中化学必修第二册 第六章第一节 化学反应与能量变化 · 实验6-2（教材第33页）' },
+  },
+  saltph: {
+    id: 'saltph', title: '盐溶液的酸碱性', bench: '依次选择NaCl、Na₂CO₃、NH₄Cl、KNO₃、CH₃COONa、(NH₄)₂SO₄，判断盐类型与溶液酸碱性。',
+    need: '归纳强酸强碱盐、强酸弱碱盐、强碱弱酸盐的酸碱性规律', start: '先观察NaCl溶液。',
+    modelNote: '酸碱性与盐类水解规律为教学示意，实际可用pH试纸或pH计测量；表中盐溶液浓度应相同。',
+    initial: () => ({ salt: 'NaCl', seen: new Set(['NaCl']) }),
+    actions: [{ key: 'NaCl', label: 'NaCl' }, { key: 'Na2CO3', label: 'Na₂CO₃' }, { key: 'NH4Cl', label: 'NH₄Cl' }, { key: 'KNO3', label: 'KNO₃' }, { key: 'CH3COONa', label: 'CH₃COONa' }, { key: '(NH4)2SO4', label: '(NH₄)₂SO₄' }],
+    reduce: (s, key) => { const r = hydrolysisSalt(key); return { state: { salt: key, seen: new Set([...s.seen, key]) }, label: `测试${key}溶液`, result: `${r.type}，${r.acidity}，${r.ph}`, status: `${key}：${r.type}，溶液呈${r.acidity}（${r.ph}）。${r.note}` }; },
+    done: s => s.seen.size >= 6,
+    status: s => { const r = hydrolysisSalt(s.salt); return [`当前：${s.salt}，${r.type}，${r.ph}`, `溶液呈${r.acidity}`, r.note]; },
+    render: (g, W, H, s) => { const r = hydrolysisSalt(s.salt); const c = r.acidity === '酸性' ? '#e6b6b0' : r.acidity === '碱性' ? '#b8c9e6' : '#c6d8bb'; blend(g, W, H, '盐溶液的酸碱性', c, [s.salt, r.ph], '#d8c6ba', ['盐的类型', r.type], `溶液呈${r.acidity}`, r.note, '强酸强碱盐中性；强酸弱碱盐酸性；强碱弱酸盐碱性'); },
+    predict: { q: 'NH₄Cl溶液呈什么性？它属于哪类盐？', options: ['酸性，强酸弱碱盐', '碱性，强碱弱酸盐', '中性，强酸强碱盐'], answer: 0, hint: 'NH₄⁺与OH⁻结合生成弱碱NH₃·H₂O' },
+    conclusion: { quote: '强酸强碱盐的溶液呈中性，强酸弱碱盐的溶液呈酸性，强碱弱酸盐的溶液呈碱性。', why: '盐溶液的酸碱性取决于盐电离出的离子能否与水中的H⁺或OH⁻结合生成弱电解质。NaCl、KNO₃是强酸强碱盐，不发生水解，溶液呈中性；NH₄Cl、(NH₄)₂SO₄含弱碱阳离子NH₄⁺，水解使c(H⁺)>c(OH⁻)，呈酸性；Na₂CO₃、CH₃COONa含弱酸阴离子，水解使c(OH⁻)>c(H⁺)，呈碱性。', src: '人教版高中化学选择性必修1 第三章第三节 盐类的水解 · 探究 盐溶液的酸碱性（教材第71～72页）' },
+  },
+  fehydrolysis: {
+    id: 'fehydrolysis', title: '反应条件对Fe³⁺水解平衡的影响', bench: '分别对Fe₂(SO₄)₃溶液加热、加水稀释、加入浓硫酸，判断水解平衡移动方向与pH变化。',
+    need: '用平衡移动原理解释温度、浓度和酸度对Fe³⁺水解的影响', start: '先判断Fe₂(SO₄)₃溶液初始显酸性。',
+    modelNote: 'pH变化为方向性结论，不给出具体数值；加酸虽抑制水解，但溶液中c(H⁺)仍增大。',
+    initial: () => ({ condition: null, seen: new Set() }),
+    actions: [{ key: 'heat', label: '加热' }, { key: 'dilute', label: '加水稀释' }, { key: 'acid', label: '加浓硫酸' }],
+    reduce: (s, key) => { const r = ironHydrolysis(key); return { state: { condition: key, seen: new Set([...s.seen, key]) }, label: key === 'heat' ? '加热' : key === 'dilute' ? '加水稀释' : '加入浓硫酸', result: `水解${r.hydrolysis}，pH${r.ph}，颜色${r.color}`, status: `${key === 'heat' ? '加热' : key === 'dilute' ? '稀释' : '加酸'}：水解程度${r.hydrolysis}，pH${r.ph}。${r.note}` }; },
+    done: s => s.seen.size >= 3,
+    status: s => { if (!s.condition) return [ironHydrolysis('heat').initial, ironHydrolysis('heat').equation]; const r = ironHydrolysis(s.condition); return [`当前：水解${r.hydrolysis}，pH${r.ph}`, r.equation, r.note]; },
+    render: (g, W, H, s) => { const r = s.condition ? ironHydrolysis(s.condition) : null; blend(g, W, H, 'Fe³⁺水解平衡的移动', r ? (r.hydrolysis === '增强' ? '#d9c5b0' : '#c6d8bb') : '#d9c7b4', [r ? `水解${r.hydrolysis}` : 'Fe₂(SO₄)₃溶液', r ? `pH${r.ph}` : '初始呈酸性'], '#b8d6e8', ['Fe³⁺水解', 'Fe³⁺+3H₂O⇌Fe(OH)₃+3H⁺'], s.condition ? `变化：${s.condition === 'heat' ? '升温' : s.condition === 'dilute' ? '加水稀释' : '加H₂SO₄'}` : '选择实验条件', r ? r.note : '水解是吸热反应，平衡受温度和浓度影响', '加热、稀释促进水解；加酸抑制水解'); },
+    predict: { q: '加热Fe₂(SO₄)₃溶液，Fe³⁺水解平衡如何移动？', options: ['向水解方向移动，水解程度增大', '向逆反应方向移动，水解程度减小', '平衡不移动'], answer: 0, hint: '盐类水解是吸热反应' },
+    conclusion: { quote: '盐类的水解是吸热反应，因此加热可促使平衡向水解反应的方向移动，盐的水解程度增大；加水稀释可促使平衡向水解反应的方向移动，盐的水解程度增大；在盐溶液中加入适量酸或碱，都会引起盐类水解平衡的移动和水解程度的改变。', why: 'Fe³⁺+3H₂O⇌Fe(OH)₃+3H⁺，Fe₂(SO₄)₃溶液因水解呈酸性。升温促进水解，水解程度增大、c(H⁺)增大、pH减小；加水稀释使水解程度增大，但c(H⁺)减小、pH增大；加入浓硫酸使c(H⁺)增大，平衡逆向移动，抑制水解，但溶液pH仍减小。', src: '人教版高中化学选择性必修1 第三章第三节 盐类的水解 · 探究 反应条件对Fe₂(SO₄)₃水解平衡的影响（教材第75～76页）' },
+  },
+  anode: {
+    id: 'anode', title: '牺牲阳极法：谁被保护？', bench: '比较Fe-Zn与Fe-Cu两种原电池装置，观察电流表、电极腐蚀及K₃[Fe(CN)₆]检验Fe²⁺的结果。',
+    need: '判断较活泼金属作负极被腐蚀、较不活泼金属作正极被保护的原电池保护原理', start: '先连接Fe-Zn原电池装置。',
+    modelNote: '检验Fe²⁺用K₃[Fe(CN)₆]溶液，生成特征蓝色沉淀；模型不表示腐蚀速率与时间。',
+    initial: () => ({ kind: 'fezn', seen: new Set(['fezn']) }),
+    actions: [{ key: 'fezn', label: 'Fe-Zn（Zn保护Fe）' }, { key: 'fecu', label: 'Fe-Cu（谁被腐蚀）' }],
+    reduce: (s, key) => { const r = sacrificialProtection(key); return { state: { kind: key, seen: new Set([...s.seen, key]) }, label: key === 'fezn' ? 'Fe-Zn装置' : 'Fe-Cu装置', result: `电流表偏转：${r.corroding}被腐蚀；Fe²⁺检验${r.blueTest ? '出现特征蓝色' : '无明显蓝色'}`, status: `${r.result}。${r.note}` }; },
+    done: s => s.seen.size >= 2,
+    status: s => { const r = sacrificialProtection(s.kind); return [`电流表偏转：${r.current ? '是' : '否'}；被腐蚀：${r.corroding}`, r.result, r.note]; },
+    render: (g, W, H, s) => { const r = sacrificialProtection(s.kind); blend(g, W, H, '牺牲阳极法与Fe²⁺检验', r.blueTest ? '#d4b6ad' : '#b8d6e8', [r.corroding, r.corroding === 'Zn' ? '作负极被腐蚀' : '作负极被腐蚀'], '#c6d8bb', [r.protectedMetal ? `${r.protectedMetal}被保护` : 'Fe未被保护', r.protectedMetal ? '作正极（阴极）' : 'Cu作正极'], s.kind === 'fezn' ? 'Fe-Zn：牺牲Zn，保护Fe' : 'Fe-Cu：Fe更活泼，Fe被腐蚀', r.result, 'K₃[Fe(CN)₆]遇Fe²⁺生成特征蓝色沉淀'); },
+    predict: { q: '用Zn块保护海水中的钢铁设备，Zn块和钢铁设备分别作什么电极？', options: ['Zn作负极被腐蚀，钢铁作正极被保护', 'Zn作正极被保护，钢铁作负极被腐蚀', '两者都作正极，都不腐蚀'], answer: 0, hint: '较活泼金属作原电池负极' },
+    conclusion: { quote: '牺牲阳极法通常是在被保护的钢铁设备上安装若干镁合金或锌块。镁、锌比铁活泼，它们就成为原电池的负极，不断遭受腐蚀，而作为正极的钢铁设备就被保护起来。', why: 'Fe-Zn装置中，Zn比Fe活泼，作原电池负极（阳极）失电子被腐蚀，Fe作正极（阴极）受保护；Fe电极区无Fe²⁺，滴入K₃[Fe(CN)₆]无明显蓝色。Fe-Cu装置中Fe比Cu活泼，Fe作负极被腐蚀生成Fe²⁺，Fe²⁺与K₃[Fe(CN)₆]生成特征蓝色KFe[Fe(CN)₆]，说明Fe未得到保护。', src: '人教版高中化学选择性必修1 第四章第三节 金属的腐蚀与防护 · 实验4-4 牺牲阳极法（教材第114～115页）' },
+  },
+};
