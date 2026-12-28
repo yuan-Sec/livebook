@@ -1,5 +1,7 @@
 name: build-livebook-mac
 on:
+  push:
+    branches: [package-mac-workflow]
   workflow_dispatch:
 permissions:
   contents: read
