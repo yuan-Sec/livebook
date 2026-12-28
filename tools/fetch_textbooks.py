@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""从国家中小学智慧教育平台下载项目支持的 33 册人教版教材 PDF 到本机（仅个人学习使用）。
+"""从国家中小学智慧教育平台下载项目支持的 40 册人教版教材 PDF 到本机（仅个人学习使用）。
 
 PDF 版权归人民教育出版社所有，平台页脚注明“仅供个人学习使用，未经授权不得另做他用”。
 本脚本只把文件下载到本机 pdf/<科目>/人教版/（或 LIVEBOOK_PDF_DIR 指定的目录），
 这些路径已被 .gitignore 排除，请勿把 PDF 或渲染出的书页图上传到 GitHub 等公开仓库。
 
 用法（下载本身只用 Python 标准库，无需 pip 安装依赖）：
-  python tools/fetch_textbooks.py --list                 # 列出 33 册与本机状态
-  python tools/fetch_textbooks.py                        # 下载全部 33 册（已下载且字节数一致的自动跳过）
+  python tools/fetch_textbooks.py --list                 # 列出 40 册与本机状态
+  python tools/fetch_textbooks.py                        # 下载全部 40 册（已下载且字节数一致的自动跳过）
   python tools/fetch_textbooks.py wuli-hs1 huaxue-9s     # 只下载指定 book_id
   python tools/fetch_textbooks.py --subject 物理          # 按学科下载（物理/化学/地理/数学/英语）
   python tools/fetch_textbooks.py --render               # 下载后本地渲染书页贴图（需 pip install pymupdf）
@@ -87,6 +87,13 @@ TEXTBOOKS = {
     "yingyu-8s": ("453025ca-58bd-442e-8543-5ef5222d50c6", 150, 22550362),
     "yingyu-8x": ("467816b8-e76c-43fc-afc7-91638f97dba8", 154, 18531088),
     "yingyu-9s": ("7055a895-2dbd-8b3d-4988-6c357fe5dae1", 142, 22859697),
+    "yingyu-hs1": ("8e62f140-1990-411e-8831-59a69bb53c1d", 138, 29051530),
+    "yingyu-hs2": ("144425f4-87a0-4a3a-82b7-ea7be112856c", 126, 25780388),
+    "yingyu-hs3": ("bf54b36f-4c75-4c91-8b9c-53ce15e4f903", 130, 28618503),
+    "yingyu-hsx1": ("ec1adf40-7bf0-48a4-9902-89162f59277d", 130, 27428031),
+    "yingyu-hsx2": ("0d537335-d02c-4774-85e2-7554c86fea7e", 134, 22824212),
+    "yingyu-hsx3": ("671e59b0-608f-49c6-8f23-e076decf27e2", 130, 31230350),
+    "yingyu-hsx4": ("5f0829b2-fc05-479b-a51e-47f871598eba", 130, 26738725),
 }
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -293,7 +300,7 @@ def select_books(args):
         elif item in ("物理", "化学", "地理", "数学", "英语"):
             chosen |= {b for b in ids if BOOK_FILES[b][0] == item}
         else:
-            raise SystemExit(f"未知教材 id 或学科：{item}（用 --list 查看全部 33 个 id）")
+            raise SystemExit(f"未知教材 id 或学科：{item}（用 --list 查看全部 40 个 id）")
     if args.books and not args.subject:
         # 位置参数给定时只取位置参数指定的册/学科，而不是并集
         chosen = set()
@@ -306,8 +313,8 @@ def select_books(args):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="从国家中小学智慧教育平台下载 33 册人教版教材 PDF 到本机（仅供个人学习）")
-    ap.add_argument("books", nargs="*", help="book_id（如 wuli-hs1）或学科名（如 物理）；不填默认全部 33 册")
+    ap = argparse.ArgumentParser(description="从国家中小学智慧教育平台下载 40 册人教版教材 PDF 到本机（仅供个人学习）")
+    ap.add_argument("books", nargs="*", help="book_id（如 wuli-hs1）或学科名（如 物理）；不填默认全部 40 册")
     ap.add_argument("--subject", action="append", help="按学科筛选下载（可重复）")
     ap.add_argument("--list", action="store_true", help="列出全部 33 册与本机下载状态后退出")
     ap.add_argument("--jobs", type=int, default=3, help="并发下载数，默认 3")

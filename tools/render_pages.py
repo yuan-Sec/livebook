@@ -359,6 +359,21 @@ BOOKS = {
         "units": [("Unit 1 The Changing World", 1), ("Unit 2 Inspiring People", 11), ("Unit 3 Smart Learning", 21), ("Unit 4 Our Memory", 31),
                   ("Unit 5 Power of Ideas", 41), ("Unit 6 Beyond Earth", 51), ("Unit 7 Feel the Rhythm", 61), ("Unit 8 More than a Game", 71)],
     },
+    "yingyu-hs1": {
+        "title": "英语 必修第一册",
+        "publisher": "人民教育出版社",
+        "pdf": pdf_path("yingyu-hs1"),
+        "page_offset": 6,
+        # 高中英语按单元编排（Welcome Unit 6 页：Welcome 1 页 + Reading and Thinking 2 页 + Reading for Writing 2 页 + 练习 1 页；
+        # 其余单元 12 页：单元首页 + Listening and Speaking 2 页 + Reading and Thinking 2 页 + Discovering Useful Structures 1 页
+        # + Listening and Talking 1 页 + Reading for Writing 2 页 + Assessing/Project/Video 3 页）。unit 页为印刷页码，章节页码自动加偏移。
+        "units": [("Welcome Unit", 1, [("Welcome", 1), ("Reading and Thinking", 4), ("Reading for Writing", 8)]),
+                  ("Unit 1 Teenage Life", 11, [("Listening and Speaking", 12), ("Reading and Thinking", 14), ("Reading for Writing", 18)]),
+                  ("Unit 2 Travelling Around", 23, [("Listening and Speaking", 24), ("Reading and Thinking", 26), ("Reading for Writing", 30)]),
+                  ("Unit 3 Sports and Fitness", 35, [("Listening and Speaking", 36), ("Reading and Thinking", 38), ("Reading for Writing", 42)]),
+                  ("Unit 4 Natural Disasters", 47, [("Listening and Speaking", 48), ("Reading and Thinking", 50), ("Reading for Writing", 54)]),
+                  ("Unit 5 Languages Around the World", 59, [("Listening and Speaking", 60), ("Reading and Thinking", 62), ("Reading for Writing", 66)])],
+    },
 }
 
 HI_HEIGHT = 2048
@@ -450,9 +465,13 @@ def main(book_id):
         print(f"\r渲染 {i + 1}/{doc.page_count}", end="", flush=True)
     print()
 
-    if "units" in cfg:          # 英语：按单元，每单元 Section A、Section B、Project
+    if "units" in cfg:          # 英语：按单元；默认每单元 Section A、Section B、Project，可写成 (标题, 单元页, [(小节名, 小节页), ...]) 自定
         off = cfg["page_offset"]
-        chapters = [{"title": t, "page": p + off, "sections": [{"title": "Section A", "page": p + 1 + off}, {"title": "Section B", "page": p + 5 + off}, {"title": "Project", "page": p + 9 + off}]} for t, p in cfg["units"]]
+        chapters = []
+        for unit in cfg["units"]:
+            t, p = unit[0], unit[1]
+            secs = unit[2] if len(unit) > 2 else [("Section A", p + 1), ("Section B", p + 5), ("Project", p + 9)]
+            chapters.append({"title": t, "page": p + off, "sections": [{"title": st, "page": sp + off} for st, sp in secs]})
     else:
         chapters = apply_verified(build_toc(doc, cfg["toc"], cfg["first_body_index"]), cfg["code"], cfg["page_offset"])
     if "exclude_chapters" in cfg:

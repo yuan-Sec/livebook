@@ -39,10 +39,26 @@
 - `node tools/qa.mjs` 21 个通用阅读模块 `--flow` 全部完成；`starreach` 基础 QA 通过，`--flow` 因定制场景无通用 `debug.qa` 会跳入质检脚本空对象错误，课程本身可打开与交互。
 - 为 `starreach`/`u7stage` 英语场景补齐 `public/english/**` 110 个运行资源，修复此工作副本因按需下载漏资源导致的 GLB 404。
 
+## 阶段二（2026-12-28）：高中英语必修第一册接入
+
+按“一门课一门课来”的顺序，先接入高中英语必修第一册（`yingyu-hs1`）：
+
+- 平台条目：`普通高中教科书·英语必修 第一册`（id `8e62f140-1990-411e-8831-59a69bb53c1d`，138 页，约 27.7 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/pdf_paths.py`、`tools/fetch_textbooks.py`、`tools/render_pages.py`、`src/content/editions.js`、`public/books/yingyu-hs1/book.json`；同时把高中英语 7 册（必修一～三、选必一～四）全部加入 PDF 下载清单（40 册，约 0.93 GB）。
+- 活页：Welcome Unit「First Impressions」+ Unit 1–5「The Freshman Challenge / Explore Peru / Living Legends of Sports / The Night the Earth Didn’t Sleep / The Chinese Writing System」共 6 篇，全部按官方 PDF 原文逐段核对，用轻量精读引擎（`kit/englishMiniReader.js`），数据在 `kit/englishMiniHs1.js`。
+- 精读引擎补充：`fig` 可由条目配置（高中为 Reading and Thinking）；新增 `debug.qa` 自动流程（点生词 → 答对全部理解题 → 掀开结论），所有精读页（含初中 19 篇）都能跑完整 QA。
+- 页图：本地渲染 138 页（`public/books/yingyu-hs1/`，被 `.gitignore` 排除，未入库）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 必修第一册 | yingyu-hs1 | Welcome Unit + 5 / 5 | 6 | Reading and Thinking 板块 |
+
+验证：`node --test tests/englishMini.test.js` 5/5 通过；全库 500/500 通过；`node tools/qa.mjs h1welcome h1u1freshman h1u2peru h1u3legends h1u4quake h1u5writing u1youandme --flow --shots` 7/7 通过。
+
 ## 下一步
 
-1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）；再制作九年级下册与高中英语 7 册。
-2. 接入九年级下册前先核验新版正式出版状态。
-3. 建立高中英语 7 册 manifest、页码与单元结构，逐册制作互动阅读；当前尚未用假页数冒充完成。
+1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
+2. 高中英语剩余 6 册按册推进：必修第二册 → 必修第三册 → 选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记 render_pages/editions/books.json 并制作 Reading and Thinking 精读）。
+3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

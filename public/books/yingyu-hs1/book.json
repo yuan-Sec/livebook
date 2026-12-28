@@ -1,0 +1,121 @@
+{
+  "id": "yingyu-hs1",
+  "title": "英语 必修第一册",
+  "publisher": "人民教育出版社",
+  "pageCount": 138,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 6,
+  "chapters": [
+    {
+      "title": "Welcome Unit",
+      "page": 7,
+      "sections": [
+        {
+          "title": "Welcome",
+          "page": 7
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 10
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "title": "Unit 1 Teenage Life",
+      "page": 17,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 18
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 20
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 Travelling Around",
+      "page": 29,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 30
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 32
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 Sports and Fitness",
+      "page": 41,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 42
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 44
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 48
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 Natural Disasters",
+      "page": 53,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 54
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 56
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 Languages Around the World",
+      "page": 65,
+      "sections": [
+        {
+          "title": "Listening and Speaking",
+          "page": 66
+        },
+        {
+          "title": "Reading and Thinking",
+          "page": 68
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 72
+        }
+      ]
+    }
+  ]
+}

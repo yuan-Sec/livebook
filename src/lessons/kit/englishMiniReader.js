@@ -8,7 +8,7 @@ const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export function makeEnglishReading(entry) {
   return {
     id: entry.id,
-    fig: 'Section B 1b',
+    fig: entry.fig || 'Section B 1b',
     title: entry.title,
     stampText: '阅读理解',
     predict: entry.predict,
@@ -16,6 +16,9 @@ export function makeEnglishReading(entry) {
     conclusion: entry.conclusion,
 
     create({ tag }) {
+      let U = null;
+      let doneRef = null;
+      const quizButtons = [];
       const group = new THREE.Group();
       const canvas = document.createElement('canvas');
       canvas.width = 900; canvas.height = 1160;
@@ -40,9 +43,11 @@ export function makeEnglishReading(entry) {
         size: { w: 0.52, d: 0.16, h: 0.66 },
         view: { elev: 5, azim: 0, lookY: 0.5, margin: 1.2 },
         mount(ui) {
+          U = ui;
           const visited = new Set();
           const lowerGlossary = new Map(entry.glossary.map((item) => [item.word.toLowerCase(), item]));
           const done = new Array(entry.quiz.length).fill(false);
+          doneRef = done;
           const progress = (text) => ui.need?.(`${text}：理解题 ${done.filter(Boolean).length}/${done.length}，已查词 ${visited.size}/${entry.glossary.length}`);
           let speaking = false;
           const readBtn = h('button', { class: 'go', onclick: () => {
@@ -90,6 +95,8 @@ export function makeEnglishReading(entry) {
           entry.quiz.forEach((question, qi) => {
             const options = h('div', { class: 'btn-row', style: 'flex-wrap:wrap' });
             const feedback = h('p', { class: 'note' });
+            const btns = [];
+            quizButtons[qi] = btns;
             question.options.forEach((option, oi) => {
               const button = h('button', { class: 'go ghost', onclick: () => {
                 if (done[qi]) return;
@@ -100,6 +107,7 @@ export function makeEnglishReading(entry) {
                   progress('理解正确');
                 } else { feedback.textContent = '再回课文中找一找相关句子，然后重试。'; ui.status('这一项还不正确，回到课文定位证据。'); }
               } }, option);
+              btns[oi] = button;
               options.append(button);
             });
             quizBox.append(h('div', { class: 'ctl', style: 'margin:8px 0;padding:8px;border-top:1px solid #ddd1b6' }, h('b', {}, `${qi + 1}. ${question.q}`), options, feedback));
@@ -108,6 +116,24 @@ export function makeEnglishReading(entry) {
           ui.data.append(h('p', { class: 'note' }, '读后理解'), quizBox, h('p', { class: 'note' }, '生词卡（点课文中的词加入）'), tb);
           ui.status('先通读全文，再点生词并完成理解题。');
           progress('任务进度');
+        },
+        debug: {
+          get state() { return { quizDone: doneRef ? doneRef.filter(Boolean).length : 0, total: entry.quiz.length }; },
+          qa: [
+            { name: '点课文生词查看释义', wait: 0.4, run() {
+              const words = [...U.controls.querySelectorAll('.english-mini-article button')];
+              if (!words.length) throw Error('课文里没有可点的生词');
+              words.slice(0, Math.min(3, words.length)).forEach((b) => b.click());
+            } },
+            { name: '答对全部理解题', wait: 0.5, run() {
+              entry.quiz.forEach((q, i) => { const btns = quizButtons[i]; if (!btns || !btns[q.answer]) throw Error(`找不到第 ${i + 1} 题选项`); btns[q.answer].click(); });
+              if (!doneRef || !doneRef.every(Boolean)) throw Error(`还有理解题没答对（${doneRef ? doneRef.filter(Boolean).length : 0}/${entry.quiz.length}）`);
+            } },
+            { name: '掀开课本结论', wait: 0.2, run() {
+              U.go(2); U.el.querySelector('.flap-front').click();
+              if (!U.el.querySelector('.flap.open')) throw Error('结论未解锁或未打开');
+            } },
+          ],
         },
         update() {},
         dispose() { if ('speechSynthesis' in window) speechSynthesis.cancel(); },

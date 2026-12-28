@@ -6775,5 +6775,122 @@
     "noFigure": true
    }
   ]
+ },
+ "yingyu-hs1": {
+  "id": "yingyu-hs1",
+  "title": "英语 必修第一册",
+  "base": "/books/yingyu-hs1/",
+  "lessons": {
+   "h1welcome": {
+    "title": "First Impressions（韩静的高中第一天）",
+    "fig": "Reading and Thinking",
+    "sec": "Welcome Unit",
+    "cap": "Reading and Thinking"
+   },
+   "h1u1freshman": {
+    "title": "The Freshman Challenge（新生的挑战）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 1 Teenage Life",
+    "cap": "Reading and Thinking"
+   },
+   "h1u2peru": {
+    "title": "Explore Peru（探索秘鲁）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 2 Travelling Around",
+    "cap": "Reading and Thinking"
+   },
+   "h1u3legends": {
+    "title": "Living Legends of Sports（体坛传奇）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 3 Sports and Fitness",
+    "cap": "Reading and Thinking"
+   },
+   "h1u4quake": {
+    "title": "The Night the Earth Didn’t Sleep（地球不眠之夜）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 4 Natural Disasters",
+    "cap": "Reading and Thinking"
+   },
+   "h1u5writing": {
+    "title": "The Chinese Writing System（汉字：连接古今）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 5 Languages Around the World",
+    "cap": "Reading and Thinking"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "h1welcome",
+    "page": 10,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "h1u1freshman",
+    "page": 20,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "h1u2peru",
+    "page": 32,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "h1u3legends",
+    "page": 44,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "h1u4quake",
+    "page": 56,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "h1u5writing",
+    "page": 68,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   }
+  ]
  }
 }

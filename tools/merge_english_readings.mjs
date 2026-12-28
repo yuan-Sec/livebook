@@ -14,6 +14,7 @@ const mapping = {
   'yingyu-8s': ['u2home', 'u4bees', 'u7future', 'u8talk'],
   'yingyu-8x': ['u2fire', 'u4peak5', 'u5tsunami', 'u7garden'],
   'yingyu-9s': ['u2seeds', 'u5paper', 'u6space', 'u8games'],
+  'yingyu-hs1': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -47,6 +48,14 @@ const existing = {
     u6open: { lesson: { title: 'Beyond Earth · 单元首页', fig: 'Unit 6', sec: 'Unit 6 Beyond Earth', cap: 'Unit 6' }, spot: { page: 59, bbox: [40, 40, 480, 600], label: 'Unit 6 · 翻开活页' } },
     starreach: { lesson: { title: 'Reaching for the Stars：从李白到旅行者 1 号', fig: 'Section B 1b', sec: 'Unit 6 Beyond Earth', cap: 'Section B 1b' }, spot: { page: 64, bbox: [60, 195, 505, 360], label: 'Section B 1b · 翻开活页' } },
     u7stage: { lesson: { title: 'Chopin: A Great Inspiration', fig: 'Section B 1b', sec: 'Unit 7 Feel the Rhythm', cap: 'Section B 1b' }, spot: { page: 74, bbox: [60, 162, 458, 198], label: 'Section B 1b · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hs1': {
+    h1welcome: { lesson: { title: 'First Impressions（韩静的高中第一天）', fig: 'Reading and Thinking', sec: 'Welcome Unit', cap: 'Reading and Thinking' }, spot: { page: 10, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h1u1freshman: { lesson: { title: 'The Freshman Challenge（新生的挑战）', fig: 'Reading and Thinking', sec: 'Unit 1 Teenage Life', cap: 'Reading and Thinking' }, spot: { page: 20, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h1u2peru: { lesson: { title: 'Explore Peru（探索秘鲁）', fig: 'Reading and Thinking', sec: 'Unit 2 Travelling Around', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h1u3legends: { lesson: { title: 'Living Legends of Sports（体坛传奇）', fig: 'Reading and Thinking', sec: 'Unit 3 Sports and Fitness', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h1u4quake: { lesson: { title: 'The Night the Earth Didn’t Sleep（地球不眠之夜）', fig: 'Reading and Thinking', sec: 'Unit 4 Natural Disasters', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h1u5writing: { lesson: { title: 'The Chinese Writing System（汉字：连接古今）', fig: 'Reading and Thinking', sec: 'Unit 5 Languages Around the World', cap: 'Reading and Thinking' }, spot: { page: 68, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {
