@@ -1,0 +1,48 @@
+{
+  "id": "shengwu-7x",
+  "title": "生物 七年级下册",
+  "publisher": "人民教育出版社",
+  "pageCount": 143,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 6,
+  "chapters": [
+    {
+      "title": "第一章 被子植物的一生",
+      "page": 6,
+      "sections": []
+    },
+    {
+      "title": "第二章 植物体内的物质与能量变化",
+      "page": 26,
+      "sections": []
+    },
+    {
+      "title": "第三章 人的生殖和发育",
+      "page": 62,
+      "sections": []
+    },
+    {
+      "title": "第四章 人体的营养",
+      "page": 74,
+      "sections": []
+    },
+    {
+      "title": "第五章 人体的呼吸",
+      "page": 96,
+      "sections": []
+    },
+    {
+      "title": "第六章 人体内物质的运输",
+      "page": 107,
+      "sections": []
+    },
+    {
+      "title": "第七章 人体内废物的排出",
+      "page": 128,
+      "sections": []
+    }
+  ]
+}

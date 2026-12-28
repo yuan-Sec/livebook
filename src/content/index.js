@@ -80,6 +80,8 @@ const bookPaths = new Map([
   ['shuxue-8s', '/math/pep/grade-8-vol-1'],
   ['shuxue-8x', '/math/pep/grade-8-vol-2'],
   ['shengwu-7s', '/biology/pep/grade-7-vol-1'],
+  ['shengwu-7x', '/biology/pep/grade-7-vol-2'],
+  ['shengwu-8x', '/biology/pep/grade-8-vol-2'],
   ['shengwu-8s', '/biology/pep/grade-8-vol-1'],
   ['shengwu-hs1', '/biology/pep/compulsory-1'],
   ['shengwu-hs2', '/biology/pep/compulsory-2'],
