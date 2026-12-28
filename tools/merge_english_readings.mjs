@@ -16,6 +16,7 @@ const mapping = {
   'yingyu-9s': ['u2seeds', 'u5paper', 'u6space', 'u8games'],
   'yingyu-hs1': [],
   'yingyu-hs2': [],
+  'yingyu-hs3': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -64,6 +65,13 @@ const existing = {
     h2u3internet: { lesson: { title: 'Stronger Together（互联网改变我们的生活）', fig: 'Reading and Thinking', sec: 'Unit 3 The Internet', cap: 'Reading and Thinking' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h2u4uk: { lesson: { title: 'What’s in a Name?（名字里有什么）', fig: 'Reading and Thinking', sec: 'Unit 4 History and Traditions', cap: 'Reading and Thinking' }, spot: { page: 46, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h2u5choir: { lesson: { title: 'The Virtual Choir（虚拟合唱团）', fig: 'Reading and Thinking', sec: 'Unit 5 Music', cap: 'Reading and Thinking' }, spot: { page: 58, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hs3': {
+    h3u1festivals: { lesson: { title: 'Why Do We Celebrate Festivals?（我们为什么庆祝节日？）', fig: 'Reading and Thinking', sec: 'Unit 1 Festivals and Celebrations', cap: 'Reading and Thinking' }, spot: { page: 10, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h3u2linqiaozhi: { lesson: { title: 'Mother of Ten Thousand Babies（万婴之母林巧稚）', fig: 'Reading and Thinking', sec: 'Unit 2 Morals and Virtues', cap: 'Reading and Thinking' }, spot: { page: 22, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h3u3cultures: { lesson: { title: 'Li Lan’s Travel Journal（旧金山多元文化之旅）', fig: 'Reading and Thinking', sec: 'Unit 3 Diverse Cultures', cap: 'Reading and Thinking' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h3u4space: { lesson: { title: 'Space: The Final Frontier（太空：最后的边疆）', fig: 'Reading and Thinking', sec: 'Unit 4 Space Exploration', cap: 'Reading and Thinking' }, spot: { page: 46, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    h3u5money: { lesson: { title: 'The Million Pound Bank Note, Act 1, Scene 3（百万英镑 第一幕第三场）', fig: 'Reading and Thinking', sec: 'Unit 5 The Value of Money', cap: 'Reading and Thinking' }, spot: { page: 58, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

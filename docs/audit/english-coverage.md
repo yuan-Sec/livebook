@@ -67,10 +67,23 @@
 
 验证：`tests/englishMini.test.js` 6/6 通过；`node tools/qa.mjs h2u1heritage h2u2antelope h2u3internet h2u4uk h2u5choir --flow --shots` 5/5 通过。
 
+## 阶段四（2026-12-28）：高中英语必修第三册接入
+
+- 平台条目：`普通高中教科书·英语必修 第三册`（id `bf54b36f-4c75-4c91-8b9c-53ce15e4f903`，130 页，约 27.3 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，印刷页 1/13/25/37/49，每单元 LS +1 / RT +3 / RW +7）、`src/content/editions.js`、`public/books/yingyu-hs3/book.json`；本地渲染 130 页书页图（未入库）。
+- 活页：Unit 1「Why Do We Celebrate Festivals?」、Unit 2「Mother of Ten Thousand Babies」（林巧稚）、Unit 3「Li Lan’s Travel Journal」（旧金山多元文化）、Unit 4「Space: The Final Frontier」（原文四处删句按 A–D 补回）、Unit 5「The Million Pound Bank Note, Act 1, Scene 3」共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHs3.js`。
+- 书架：`merge_english_readings.mjs` 增加 `yingyu-hs3`，`books.json` 变为 36 册 / 413 个活页（英语 57 张）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 必修第三册 | yingyu-hs3 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 7/7 通过；`node tools/qa.mjs h3u1festivals h3u2linqiaozhi h3u3cultures h3u4space h3u5money --flow --shots --par=3` 5/5 通过；全库 502/502 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 5 册按册推进：必修第三册 → 选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
+2. 高中英语剩余 4 册按册推进：选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
 3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

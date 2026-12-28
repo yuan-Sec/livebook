@@ -387,6 +387,18 @@ BOOKS = {
                   ("Unit 4 History and Traditions", 37, [("Listening and Speaking", 38), ("Reading and Thinking", 40), ("Reading for Writing", 44)]),
                   ("Unit 5 Music", 49, [("Listening and Speaking", 50), ("Reading and Thinking", 52), ("Reading for Writing", 56)])],
     },
+    "yingyu-hs3": {
+        "title": "英语 必修第三册",
+        "publisher": "人民教育出版社",
+        "pdf": pdf_path("yingyu-hs3"),
+        "page_offset": 6,
+        # 无 Welcome Unit，五个单元各 12 页，印刷页 1/13/25/37/49。
+        "units": [("Unit 1 Festivals and Celebrations", 1, [("Listening and Speaking", 2), ("Reading and Thinking", 4), ("Reading for Writing", 8)]),
+                  ("Unit 2 Morals and Virtues", 13, [("Listening and Speaking", 14), ("Reading and Thinking", 16), ("Reading for Writing", 20)]),
+                  ("Unit 3 Diverse Cultures", 25, [("Listening and Speaking", 26), ("Reading and Thinking", 28), ("Reading for Writing", 32)]),
+                  ("Unit 4 Space Exploration", 37, [("Listening and Speaking", 38), ("Reading and Thinking", 40), ("Reading for Writing", 44)]),
+                  ("Unit 5 The Value of Money", 49, [("Listening and Speaking", 50), ("Reading and Thinking", 52), ("Reading for Writing", 56)])],
+    },
 }
 
 HI_HEIGHT = 2048
