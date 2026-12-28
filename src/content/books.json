@@ -7097,6 +7097,26 @@
     "title": "展开图",
     "fig": "图6.1-9",
     "sec": "立体图形与平面图形"
+   },
+   "mrat": {
+    "title": "有理数：正负、数轴与绝对值",
+    "fig": "第一章",
+    "sec": "第一章"
+   },
+   "malgebra": {
+    "title": "代数式：用字母表示数量关系",
+    "fig": "第三章",
+    "sec": "第三章"
+   },
+   "mpoly": {
+    "title": "整式的加减：同类项与去括号",
+    "fig": "第四章",
+    "sec": "第四章"
+   },
+   "mlineq": {
+    "title": "一元一次方程：等式性质与解法",
+    "fig": "第五章",
+    "sec": "第五章"
    }
   },
   "spots": [
@@ -7121,6 +7141,54 @@
      669
     ],
     "label": "图6.1-9 · 翻开活页"
+   },
+   {
+    "lesson": "mrat",
+    "page": 8,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第一章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "malgebra",
+    "page": 75,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第三章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mpoly",
+    "page": 95,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第四章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mlineq",
+    "page": 116,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第五章 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -7133,6 +7201,36 @@
     "title": "牧民饮马",
     "fig": "图2",
     "sec": "综合与实践 最短路径问题"
+   },
+   "mtriangle": {
+    "title": "三角形：边角关系与稳定性",
+    "fig": "第十三章",
+    "sec": "第十三章"
+   },
+   "mcongruent": {
+    "title": "全等三角形：判定与角平分线",
+    "fig": "第十四章",
+    "sec": "第十四章"
+   },
+   "maxis": {
+    "title": "轴对称与等腰三角形",
+    "fig": "第十五章",
+    "sec": "第十五章"
+   },
+   "mpolyops": {
+    "title": "整式的乘法与乘法公式",
+    "fig": "第十六章",
+    "sec": "第十六章"
+   },
+   "mfactor": {
+    "title": "因式分解：提公因式与公式法",
+    "fig": "第十七章",
+    "sec": "第十七章"
+   },
+   "mfraction": {
+    "title": "分式：运算与分式方程",
+    "fig": "第十八章",
+    "sec": "第十八章"
    }
   },
   "spots": [
@@ -7146,6 +7244,78 @@
      602
     ],
     "label": "图2 · 翻开活页"
+   },
+   {
+    "lesson": "mtriangle",
+    "page": 8,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十三章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mcongruent",
+    "page": 45,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十四章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "maxis",
+    "page": 68,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十五章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mpolyops",
+    "page": 104,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十六章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mfactor",
+    "page": 130,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十七章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mfraction",
+    "page": 144,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十八章 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -7168,6 +7338,26 @@
     "title": "复习题 长方体石凳上的最短路径",
     "fig": "问题",
     "sec": "第二十章 勾股定理 复习题"
+   },
+   "mradical": {
+    "title": "二次根式：性质与运算",
+    "fig": "第十九章",
+    "sec": "第十九章"
+   },
+   "mquad": {
+    "title": "四边形：平行四边形与特殊平行四边形",
+    "fig": "第二十一章",
+    "sec": "第二十一章"
+   },
+   "mfunc": {
+    "title": "函数：概念与表示方法",
+    "fig": "第二十二章",
+    "sec": "第二十二章"
+   },
+   "mstats": {
+    "title": "数据的分析：集中趋势与离散程度",
+    "fig": "第二十四章",
+    "sec": "第二十四章"
    }
   },
   "spots": [
@@ -7203,6 +7393,54 @@
      446
     ],
     "label": "问题 · 翻开活页"
+   },
+   {
+    "lesson": "mradical",
+    "page": 8,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十九章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mquad",
+    "page": 52,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二十一章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mfunc",
+    "page": 96,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二十二章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mstats",
+    "page": 155,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二十四章 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -7235,6 +7473,16 @@
     "title": "圆锥的侧面展开图",
     "fig": "图29.3-6",
     "sec": "弧长和扇形面积"
+   },
+   "mrotation": {
+    "title": "图形的旋转与中心对称",
+    "fig": "第二十八章",
+    "sec": "第二十八章"
+   },
+   "mtangent": {
+    "title": "直线与圆：位置关系、切线与正多边形",
+    "fig": "第三十章",
+    "sec": "第三十章"
    }
   },
   "spots": [
@@ -7292,6 +7540,30 @@
      245
     ],
     "label": "图29.3-6 · 翻开活页"
+   },
+   {
+    "lesson": "mrotation",
+    "page": 98,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二十八章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mtangent",
+    "page": 154,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第三十章 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -7304,6 +7576,31 @@
     "title": "不等式的性质3",
     "fig": "问题",
     "sec": "不等式的性质"
+   },
+   "mparallel": {
+    "title": "相交线与平行线",
+    "fig": "第七章",
+    "sec": "第七章"
+   },
+   "mreal": {
+    "title": "实数：平方根、立方根与实数",
+    "fig": "第八章",
+    "sec": "第八章"
+   },
+   "mcoord": {
+    "title": "平面直角坐标系",
+    "fig": "第九章",
+    "sec": "第九章"
+   },
+   "msystem": {
+    "title": "二元一次方程组：消元与应用",
+    "fig": "第十章",
+    "sec": "第十章"
+   },
+   "msurvey": {
+    "title": "数据的收集、整理与描述",
+    "fig": "第十二章",
+    "sec": "第十二章"
    }
   },
   "spots": [
@@ -7317,6 +7614,66 @@
      364
     ],
     "label": "问题 · 翻开活页"
+   },
+   {
+    "lesson": "mparallel",
+    "page": 8,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第七章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mreal",
+    "page": 46,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第八章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mcoord",
+    "page": 70,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第九章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "msystem",
+    "page": 94,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "msurvey",
+    "page": 157,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十二章 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
