@@ -9,6 +9,7 @@ import { ENGLISH_MINI_HS2 } from '../src/lessons/kit/englishMiniHs2.js';
 import { ENGLISH_MINI_HS3 } from '../src/lessons/kit/englishMiniHs3.js';
 import { ENGLISH_MINI_HSX1 } from '../src/lessons/kit/englishMiniHsx1.js';
 import { ENGLISH_MINI_HSX2 } from '../src/lessons/kit/englishMiniHsx2.js';
+import { ENGLISH_MINI_HSX3 } from '../src/lessons/kit/englishMiniHsx3.js';
 
 test('七上补齐五个单元的官方阅读原文与题目数据完整', () => {
   const entries = Object.values(ENGLISH_MINI_7S);
@@ -121,6 +122,20 @@ test('高中选择性必修二五个单元官方阅读原文及题目数据完�
   const entries = Object.values(ENGLISH_MINI_HSX2);
   assert.equal(entries.length, 5);
   assert.deepEqual(entries.map((entry) => entry.id).sort(), ['hx2u1snow', 'hx2u2xielei', 'hx2u3cuisine', 'hx2u4canada', 'hx2u5burns']);
+  for (const entry of entries) {
+    assert.ok(entry.passage.join(' ').split(/\s+/).length >= 150, entry.id);
+    assert.ok(entry.glossary.length >= 8, entry.id);
+    assert.ok(entry.quiz.length >= 2, entry.id);
+    for (const quiz of entry.quiz) assert.ok(Number.isInteger(quiz.answer) && quiz.answer >= 0 && quiz.answer < quiz.options.length);
+    assert.ok(entry.conclusion.quote && entry.conclusion.src);
+    assert.equal(entry.fig, 'Reading and Thinking');
+  }
+});
+
+test('高中选择性必修三五个单元官方阅读原文及题目数据完整', () => {
+  const entries = Object.values(ENGLISH_MINI_HSX3);
+  assert.equal(entries.length, 5);
+  assert.deepEqual(entries.map((entry) => entry.id).sort(), ['hx3u1painting', 'hx3u2habits', 'hx3u3climate', 'hx3u4failure', 'hx3u5poems']);
   for (const entry of entries) {
     assert.ok(entry.passage.join(' ').split(/\s+/).length >= 150, entry.id);
     assert.ok(entry.glossary.length >= 8, entry.id);

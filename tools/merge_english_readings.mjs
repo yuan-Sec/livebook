@@ -19,6 +19,7 @@ const mapping = {
   'yingyu-hs3': [],
   'yingyu-hsx1': [],
   'yingyu-hsx2': [],
+  'yingyu-hsx3': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -88,6 +89,13 @@ const existing = {
     hx2u3cuisine: { lesson: { title: 'Culture and Cuisine（文化与美食）', fig: 'Reading and Thinking', sec: 'Unit 3 Food and Culture', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx2u4canada: { lesson: { title: 'Seeing the True North via Rail: Vancouver and the Heart of Canada（乘火车看真正的北方）', fig: 'Reading and Thinking', sec: 'Unit 4 Journey Across a Vast Land', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx2u5burns: { lesson: { title: 'First Aid for Burns（烧烫伤的急救）', fig: 'Reading and Thinking', sec: 'Unit 5 First Aid', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hsx3': {
+    hx3u1painting: { lesson: { title: 'A Short History of Western Painting（西方绘画简史）', fig: 'Reading and Thinking', sec: 'Unit 1 Art', cap: 'Reading and Thinking' }, spot: { page: 8, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx3u2habits: { lesson: { title: 'Habits for a Healthy Lifestyle（健康生活方式的习惯）', fig: 'Reading and Thinking', sec: 'Unit 2 Healthy Lifestyle', cap: 'Reading and Thinking' }, spot: { page: 20, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx3u3climate: { lesson: { title: 'Climate Change Requires the World’s Attention（气候变化需要全世界的关注）', fig: 'Reading and Thinking', sec: 'Unit 3 Environmental Protection', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx3u4failure: { lesson: { title: 'A Successful Failure（一次成功的失败）', fig: 'Reading and Thinking', sec: 'Unit 4 Adversity and Courage', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx3u5poems: { lesson: { title: 'A Few Simple Forms of English Poems（几种简单的英语诗歌形式）', fig: 'Reading and Thinking', sec: 'Unit 5 Poems', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

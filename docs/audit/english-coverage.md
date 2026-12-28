@@ -107,10 +107,23 @@
 
 验证：`tests/englishMini.test.js` 9/9 通过；`node tools/qa.mjs hx2u1snow hx2u2xielei hx2u3cuisine hx2u4canada hx2u5burns --flow --shots --par=3` 5/5 通过；全库 504/504 通过。
 
+## 阶段七（2026-12-28）：高中英语选择性必修第三册接入
+
+- 平台条目：`普通高中教科书·英语选择性必修 第三册`（id `671e59b0-608f-49c6-8f23-e076decf27e2`，130 页，约 31.2 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，印刷页 1/13/25/37/49；Reading and Thinking 在第 2 页 +1，Using Language +5、Reading for Writing +7）、`src/content/editions.js`、`public/books/yingyu-hsx3/book.json`；本地渲染 130 页书页图（未入库）。
+- 活页：Unit 1「A Short History of Western Painting」、Unit 2「Habits for a Healthy Lifestyle」、Unit 3「Climate Change Requires the World's Attention」、Unit 4「A Successful Failure」（沙克尔顿“坚忍号”南极远征）、Unit 5「A Few Simple Forms of English Poems」（按 5 种诗歌形式分节）共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHsx3.js`。
+- 书架：`merge_english_readings.mjs` 增加 `yingyu-hsx3`，`books.json` 变为 39 册 / 428 个活页（英语 72 张）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 选择性必修第三册 | yingyu-hsx3 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 10/10 通过；`node tools/qa.mjs hx3u1painting hx3u2habits hx3u3climate hx3u4failure hx3u5poems --flow --shots --par=3` 5/5 通过；全库 505/505 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 2 册按册推进：选择性必修第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
+2. 高中英语剩余 1 册：选择性必修第四册（PDF 已下载到本机，登记并制作 Reading and Thinking 精读）。
 3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

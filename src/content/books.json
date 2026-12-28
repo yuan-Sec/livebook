@@ -7288,5 +7288,104 @@
     "noFigure": true
    }
   ]
+ },
+ "yingyu-hsx3": {
+  "id": "yingyu-hsx3",
+  "title": "英语 选择性必修第三册",
+  "base": "/books/yingyu-hsx3/",
+  "lessons": {
+   "hx3u1painting": {
+    "title": "A Short History of Western Painting（西方绘画简史）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 1 Art",
+    "cap": "Reading and Thinking"
+   },
+   "hx3u2habits": {
+    "title": "Habits for a Healthy Lifestyle（健康生活方式的习惯）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 2 Healthy Lifestyle",
+    "cap": "Reading and Thinking"
+   },
+   "hx3u3climate": {
+    "title": "Climate Change Requires the World’s Attention（气候变化需要全世界的关注）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 3 Environmental Protection",
+    "cap": "Reading and Thinking"
+   },
+   "hx3u4failure": {
+    "title": "A Successful Failure（一次成功的失败）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 4 Adversity and Courage",
+    "cap": "Reading and Thinking"
+   },
+   "hx3u5poems": {
+    "title": "A Few Simple Forms of English Poems（几种简单的英语诗歌形式）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 5 Poems",
+    "cap": "Reading and Thinking"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "hx3u1painting",
+    "page": 8,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx3u2habits",
+    "page": 20,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx3u3climate",
+    "page": 32,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx3u4failure",
+    "page": 44,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx3u5poems",
+    "page": 56,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   }
+  ]
  }
 }
