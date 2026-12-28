@@ -7189,5 +7189,104 @@
     "noFigure": true
    }
   ]
+ },
+ "yingyu-hsx2": {
+  "id": "yingyu-hsx2",
+  "title": "英语 选择性必修第二册",
+  "base": "/books/yingyu-hsx2/",
+  "lessons": {
+   "hx2u1snow": {
+    "title": "John Snow Defeats “King Cholera”（约翰·斯诺战胜“霍乱王”）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 1 Science and Scientists",
+    "cap": "Reading and Thinking"
+   },
+   "hx2u2xielei": {
+    "title": "Business Student Building Bridges（架起文化桥梁的商科留学生）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 2 Bridging Cultures",
+    "cap": "Reading and Thinking"
+   },
+   "hx2u3cuisine": {
+    "title": "Culture and Cuisine（文化与美食）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 3 Food and Culture",
+    "cap": "Reading and Thinking"
+   },
+   "hx2u4canada": {
+    "title": "Seeing the True North via Rail: Vancouver and the Heart of Canada（乘火车看真正的北方）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 4 Journey Across a Vast Land",
+    "cap": "Reading and Thinking"
+   },
+   "hx2u5burns": {
+    "title": "First Aid for Burns（烧烫伤的急救）",
+    "fig": "Reading and Thinking",
+    "sec": "Unit 5 First Aid",
+    "cap": "Reading and Thinking"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "hx2u1snow",
+    "page": 8,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx2u2xielei",
+    "page": 20,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx2u3cuisine",
+    "page": 32,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx2u4canada",
+    "page": 44,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "hx2u5burns",
+    "page": 56,
+    "bbox": [
+     45,
+     110,
+     480,
+     670
+    ],
+    "label": "Reading and Thinking · 翻开活页",
+    "noFigure": true
+   }
+  ]
  }
 }

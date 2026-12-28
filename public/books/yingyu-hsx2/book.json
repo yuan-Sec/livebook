@@ -1,0 +1,103 @@
+{
+  "id": "yingyu-hsx2",
+  "title": "英语 选择性必修第二册",
+  "publisher": "人民教育出版社",
+  "pageCount": 134,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 6,
+  "chapters": [
+    {
+      "title": "Unit 1 Science and Scientists",
+      "page": 7,
+      "sections": [
+        {
+          "title": "Reading and Thinking",
+          "page": 8
+        },
+        {
+          "title": "Using Language",
+          "page": 12
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 Bridging Cultures",
+      "page": 19,
+      "sections": [
+        {
+          "title": "Reading and Thinking",
+          "page": 20
+        },
+        {
+          "title": "Using Language",
+          "page": 24
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 Food and Culture",
+      "page": 31,
+      "sections": [
+        {
+          "title": "Reading and Thinking",
+          "page": 32
+        },
+        {
+          "title": "Using Language",
+          "page": 36
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 Journey Across a Vast Land",
+      "page": 43,
+      "sections": [
+        {
+          "title": "Reading and Thinking",
+          "page": 44
+        },
+        {
+          "title": "Using Language",
+          "page": 48
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 First Aid",
+      "page": 55,
+      "sections": [
+        {
+          "title": "Reading and Thinking",
+          "page": 56
+        },
+        {
+          "title": "Using Language",
+          "page": 60
+        },
+        {
+          "title": "Reading for Writing",
+          "page": 62
+        }
+      ]
+    }
+  ]
+}

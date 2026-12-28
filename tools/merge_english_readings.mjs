@@ -18,6 +18,7 @@ const mapping = {
   'yingyu-hs2': [],
   'yingyu-hs3': [],
   'yingyu-hsx1': [],
+  'yingyu-hsx2': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -80,6 +81,13 @@ const existing = {
     hx1u3sarek: { lesson: { title: 'Sarek National Park — Europe’s Hidden Natural Treasure（萨勒克国家公园）', fig: 'Reading and Thinking', sec: 'Unit 3 Fascinating Parks', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx1u4body: { lesson: { title: 'Listening to How Bodies Talk（读懂肢体语言）', fig: 'Reading and Thinking', sec: 'Unit 4 Body Language', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx1u5yuan: { lesson: { title: 'A Pioneer for All People（造福万民的先驱——袁隆平）', fig: 'Reading and Thinking', sec: 'Unit 5 Working the Land', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hsx2': {
+    hx2u1snow: { lesson: { title: 'John Snow Defeats “King Cholera”（约翰·斯诺战胜“霍乱王”）', fig: 'Reading and Thinking', sec: 'Unit 1 Science and Scientists', cap: 'Reading and Thinking' }, spot: { page: 8, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx2u2xielei: { lesson: { title: 'Business Student Building Bridges（架起文化桥梁的商科留学生）', fig: 'Reading and Thinking', sec: 'Unit 2 Bridging Cultures', cap: 'Reading and Thinking' }, spot: { page: 20, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx2u3cuisine: { lesson: { title: 'Culture and Cuisine（文化与美食）', fig: 'Reading and Thinking', sec: 'Unit 3 Food and Culture', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx2u4canada: { lesson: { title: 'Seeing the True North via Rail: Vancouver and the Heart of Canada（乘火车看真正的北方）', fig: 'Reading and Thinking', sec: 'Unit 4 Journey Across a Vast Land', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx2u5burns: { lesson: { title: 'First Aid for Burns（烧烫伤的急救）', fig: 'Reading and Thinking', sec: 'Unit 5 First Aid', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

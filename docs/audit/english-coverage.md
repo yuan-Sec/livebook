@@ -93,10 +93,24 @@
 
 验证：`tests/englishMini.test.js` 8/8 通过；`node tools/qa.mjs hx1u1tu hx1u2smart hx1u3sarek hx1u4body hx1u5yuan --flow --shots --par=3` 5/5 通过；全库 503/503 通过。
 
+## 阶段六（2026-12-28）：高中英语选择性必修第二册接入
+
+- 平台条目：`普通高中教科书·英语选择性必修 第二册`（id `0d537335-d02c-4774-85e2-7554c86fea7e`，134 页，约 21.8 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，印刷页 1/13/25/37/49；Reading and Thinking 在第 2 页 +1，Using Language +5、Reading for Writing +7）、`src/content/editions.js`、`public/books/yingyu-hsx2/book.json`；本地渲染 134 页书页图（未入库）。
+- 活页：Unit 1「John Snow Defeats “King Cholera”」、Unit 2「Business Student Building Bridges」（谢蕾留学）、Unit 3「Culture and Cuisine」、Unit 4「Seeing the True North via Rail: Vancouver and the Heart of Canada」、Unit 5「First Aid for Burns」（医院宣传单体，按 Causes / Types / Characteristics / First-aid treatment 分块整理）共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHsx2.js`。
+- 说明：本册 PDF 第 38 页（印刷页 32）页眉误标 WORKBOOK，内容实为 Unit 3 的 Reading for Writing（healthy diet 一文），不影响本册 Reading and Thinking 取页；Unit 4 的 Reading and Thinking 正文在印刷页 38–39 结束（多伦多），其续篇（多伦多→蒙特利尔）在印刷页 44 的 Reading for Writing 板块，未纳入本篇。
+- 书架：`merge_english_readings.mjs` 增加 `yingyu-hsx2`，`books.json` 变为 38 册 / 423 个活页（英语 67 张）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 选择性必修第二册 | yingyu-hsx2 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 9/9 通过；`node tools/qa.mjs hx2u1snow hx2u2xielei hx2u3cuisine hx2u4canada hx2u5burns --flow --shots --par=3` 5/5 通过；全库 504/504 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 3 册按册推进：选择性必修第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
+2. 高中英语剩余 2 册按册推进：选择性必修第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
 3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成
