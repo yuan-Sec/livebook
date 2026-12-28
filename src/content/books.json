@@ -9246,5 +9246,361 @@
   "title": "地理 选择性必修3",
   "publisher": "人民教育出版社",
   "base": "/books/dili-xb3/"
+ },
+ "shuxue-hs1": {
+  "id": "shuxue-hs1",
+  "title": "数学 必修第一册",
+  "publisher": "人民教育出版社",
+  "base": "/books/shuxue-hs1/",
+  "lessons": {
+   "mset": {
+    "title": "集合与常用逻辑用语",
+    "fig": "第一章",
+    "sec": "第一章"
+   },
+   "minequal": {
+    "title": "一元二次函数、方程和不等式",
+    "fig": "第二章",
+    "sec": "第二章"
+   },
+   "mfunction": {
+    "title": "函数的概念与性质",
+    "fig": "第三章",
+    "sec": "第三章"
+   },
+   "mexp": {
+    "title": "指数函数与对数函数",
+    "fig": "第四章",
+    "sec": "第四章"
+   },
+   "mtrig": {
+    "title": "三角函数",
+    "fig": "第五章",
+    "sec": "第五章"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "mset",
+    "page": 16,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第一章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "minequal",
+    "page": 51,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mfunction",
+    "page": 74,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第三章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mexp",
+    "page": 118,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第四章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mtrig",
+    "page": 182,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第五章 · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "shuxue-hs2": {
+  "id": "shuxue-hs2",
+  "title": "数学 必修第二册",
+  "publisher": "人民教育出版社",
+  "base": "/books/shuxue-hs2/",
+  "lessons": {
+   "mvector": {
+    "title": "平面向量及其应用",
+    "fig": "第六章",
+    "sec": "第六章"
+   },
+   "mcomplex": {
+    "title": "复数",
+    "fig": "第七章",
+    "sec": "第七章"
+   },
+   "msolidgeom": {
+    "title": "立体几何初步",
+    "fig": "第八章",
+    "sec": "第八章"
+   },
+   "msample": {
+    "title": "统计",
+    "fig": "第九章",
+    "sec": "第九章"
+   },
+   "mprob": {
+    "title": "概率",
+    "fig": "第十章",
+    "sec": "第十章"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "mvector",
+    "page": 16,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第六章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mcomplex",
+    "page": 82,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第七章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "msolidgeom",
+    "page": 111,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第八章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "msample",
+    "page": 187,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第九章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mprob",
+    "page": 242,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第十章 · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "shuxue-hsx1": {
+  "id": "shuxue-hsx1",
+  "title": "数学 选择性必修第一册",
+  "publisher": "人民教育出版社",
+  "base": "/books/shuxue-hsx1/",
+  "lessons": {
+   "mspacevec": {
+    "title": "空间向量与立体几何",
+    "fig": "第一章",
+    "sec": "第一章"
+   },
+   "mlinecircle": {
+    "title": "直线和圆的方程",
+    "fig": "第二章",
+    "sec": "第二章"
+   },
+   "mconic": {
+    "title": "圆锥曲线的方程",
+    "fig": "第三章",
+    "sec": "第三章"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "mspacevec",
+    "page": 16,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第一章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mlinecircle",
+    "page": 65,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第二章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mconic",
+    "page": 119,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第三章 · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "shuxue-hsx2": {
+  "id": "shuxue-hsx2",
+  "title": "数学 选择性必修第二册",
+  "publisher": "人民教育出版社",
+  "base": "/books/shuxue-hsx2/",
+  "lessons": {
+   "msequence": {
+    "title": "数列",
+    "fig": "第四章",
+    "sec": "第四章"
+   },
+   "mderivative": {
+    "title": "一元函数的导数及其应用",
+    "fig": "第五章",
+    "sec": "第五章"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "msequence",
+    "page": 16,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第四章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mderivative",
+    "page": 73,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第五章 · 翻开活页",
+    "noFigure": true
+   }
+  ]
+ },
+ "shuxue-hsx3": {
+  "id": "shuxue-hsx3",
+  "title": "数学 选择性必修第三册",
+  "publisher": "人民教育出版社",
+  "base": "/books/shuxue-hsx3/",
+  "lessons": {
+   "mcounting": {
+    "title": "计数原理",
+    "fig": "第六章",
+    "sec": "第六章"
+   },
+   "mrandomvar": {
+    "title": "随机变量及其分布",
+    "fig": "第七章",
+    "sec": "第七章"
+   },
+   "mcorrelation": {
+    "title": "成对数据的统计分析",
+    "fig": "第八章",
+    "sec": "第八章"
+   }
+  },
+  "spots": [
+   {
+    "lesson": "mcounting",
+    "page": 16,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第六章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mrandomvar",
+    "page": 58,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第七章 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mcorrelation",
+    "page": 107,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "第八章 · 翻开活页",
+    "noFigure": true
+   }
+  ]
  }
 }

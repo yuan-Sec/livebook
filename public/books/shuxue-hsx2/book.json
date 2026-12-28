@@ -1,0 +1,53 @@
+{
+  "id": "shuxue-hsx2",
+  "title": "数学 选择性必修第二册",
+  "publisher": "人民教育出版社",
+  "pageCount": 114,
+  "pageSize": [
+    595.275,
+    841.89
+  ],
+  "pageOffset": 15,
+  "chapters": [
+    {
+      "title": "第四章 数列",
+      "page": 16,
+      "sections": [
+        {
+          "title": "4.1 数列的概念",
+          "page": 17
+        },
+        {
+          "title": "4.2 等差数列",
+          "page": 27
+        },
+        {
+          "title": "4.3 等比数列",
+          "page": 42
+        },
+        {
+          "title": "4.4*数学归纳法",
+          "page": 59
+        }
+      ]
+    },
+    {
+      "title": "第五章 一元函数的导数及其应用",
+      "page": 73,
+      "sections": [
+        {
+          "title": "5.1 导数的概念及其意义",
+          "page": 74
+        },
+        {
+          "title": "5.2 导数的运算",
+          "page": 87
+        },
+        {
+          "title": "5.3 导数在研究函数中的应用",
+          "page": 99
+        }
+      ]
+    }
+  ]
+}
