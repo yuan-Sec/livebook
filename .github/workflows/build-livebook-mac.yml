@@ -1,0 +1,64 @@
+name: build-livebook-mac
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build web site
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run build
+      - name: Package macOS apps x64 + arm64
+        run: |
+          set -euo pipefail
+          rm -rf .mac-stage release/mac
+          mkdir -p .mac-stage/site
+          cp desktop/main.js desktop/package.json desktop/icon.icns .mac-stage/
+          cp -R dist/. .mac-stage/site/
+          for arch in x64 arm64; do
+            npx --yes @electron/packager@latest .mac-stage \
+              --platform=darwin --arch=$arch --out=release/mac --overwrite \
+              --electron-version=33.2.0 --icon=desktop/icon.icns \
+              --name=LiveBook --app-bundle-id=com.yuansec.livebook --app-version=1.0.0 --build-version=100
+          done
+          find release/mac -maxdepth 2 -type d -name "*.app"
+      - name: Sign, smoke test, zip and build DMG
+        run: |
+          set -euo pipefail
+          if [ "$(uname -m)" = "arm64" ]; then native=arm64; else native=x64; fi
+          echo "native=$native"
+          for arch in x64 arm64; do
+            app=$(find release/mac -maxdepth 3 -type d -name "LiveBook.app" -path "*darwin-$arch*" | head -n 1)
+            test -d "$app"
+            echo "app[$arch]=$app"
+            codesign --force --deep --sign - "$app"
+            codesign --verify --deep --strict --verbose=2 "$app"
+            ditto -c -k --keepParent "$app" "LiveBook-1.0.0-mac-$arch.zip"
+            if [ "$arch" = "$native" ]; then
+              LIVEBOOK_SMOKE=1 "$app/Contents/MacOS/LiveBook" --no-sandbox --disable-gpu > /tmp/smoke.log 2>&1 || true
+              tail -30 /tmp/smoke.log
+              grep -q 'OK=true' /tmp/smoke.log
+            fi
+            rm -rf "dmg-src-$arch"
+            mkdir -p "dmg-src-$arch"
+            cp -R "$app" "dmg-src-$arch/"
+            ln -s /Applications "dmg-src-$arch/Applications"
+            hdiutil create -volname "LiveBook" -srcfolder "dmg-src-$arch" -ov -format UDZO -fs HFS+ "LiveBook-1.0.0-mac-$arch.dmg"
+            hdiutil verify "LiveBook-1.0.0-mac-$arch.dmg"
+          done
+          ls -lh LiveBook-1.0.0-mac-*.zip LiveBook-1.0.0-mac-*.dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: livebook-mac
+          path: |
+            LiveBook-1.0.0-mac-*.zip
+            LiveBook-1.0.0-mac-*.dmg
+          retention-days: 3

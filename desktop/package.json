@@ -1,0 +1,9 @@
+{
+  "name": "livebook",
+  "productName": "LiveBook",
+  "version": "1.0.0",
+  "description": "LiveBook 活页课本（离线桌面版）",
+  "main": "main.js",
+  "author": "yuan-Sec",
+  "license": "CC-BY-NC-SA-4.0"
+}
