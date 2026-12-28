@@ -80,10 +80,23 @@
 
 验证：`tests/englishMini.test.js` 7/7 通过；`node tools/qa.mjs h3u1festivals h3u2linqiaozhi h3u3cultures h3u4space h3u5money --flow --shots --par=3` 5/5 通过；全库 502/502 通过。
 
+## 阶段五（2026-12-28）：高中英语选择性必修第一册接入
+
+- 平台条目：`普通高中教科书·英语选择性必修 第一册`（id `ec1adf40-7bf0-48a4-9902-89162f59277d`，130 页，约 26.2 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，印刷页 1/13/25/37/49；本册 Reading and Thinking 在第 2 页，即 +1；Using Language +5、Reading for Writing +7）、`src/content/editions.js`、`public/books/yingyu-hsx1/book.json`；本地渲染 130 页书页图（未入库）。
+- 活页：Unit 1「Tu Youyou Awarded Nobel Prize」、Unit 2「Smart Homes to Make Life Easier」、Unit 3「Sarek National Park — Europe’s Hidden Natural Treasure」（原文四个小标题在结语中对应说明）、Unit 4「Listening to How Bodies Talk」、Unit 5「A Pioneer for All People」（袁隆平）共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHsx1.js`。
+- 书架：`merge_english_readings.mjs` 增加 `yingyu-hsx1`，`books.json` 变为 37 册 / 418 个活页（英语 62 张）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 选择性必修第一册 | yingyu-hsx1 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 8/8 通过；`node tools/qa.mjs hx1u1tu hx1u2smart hx1u3sarek hx1u4body hx1u5yuan --flow --shots --par=3` 5/5 通过；全库 503/503 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 4 册按册推进：选择性必修第一册 → 第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
+2. 高中英语剩余 3 册按册推进：选择性必修第二册 → 第三册 → 第四册（PDF 已下载到本机，逐册登记并制作 Reading and Thinking 精读）。
 3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

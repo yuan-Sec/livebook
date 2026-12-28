@@ -17,6 +17,7 @@ const mapping = {
   'yingyu-hs1': [],
   'yingyu-hs2': [],
   'yingyu-hs3': [],
+  'yingyu-hsx1': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -72,6 +73,13 @@ const existing = {
     h3u3cultures: { lesson: { title: 'Li Lan’s Travel Journal（旧金山多元文化之旅）', fig: 'Reading and Thinking', sec: 'Unit 3 Diverse Cultures', cap: 'Reading and Thinking' }, spot: { page: 34, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h3u4space: { lesson: { title: 'Space: The Final Frontier（太空：最后的边疆）', fig: 'Reading and Thinking', sec: 'Unit 4 Space Exploration', cap: 'Reading and Thinking' }, spot: { page: 46, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     h3u5money: { lesson: { title: 'The Million Pound Bank Note, Act 1, Scene 3（百万英镑 第一幕第三场）', fig: 'Reading and Thinking', sec: 'Unit 5 The Value of Money', cap: 'Reading and Thinking' }, spot: { page: 58, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hsx1': {
+    hx1u1tu: { lesson: { title: 'Tu Youyou Awarded Nobel Prize（屠呦呦获诺贝尔奖）', fig: 'Reading and Thinking', sec: 'Unit 1 People of Achievement', cap: 'Reading and Thinking' }, spot: { page: 8, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx1u2smart: { lesson: { title: 'Smart Homes to Make Life Easier（让生活更轻松的智能家居）', fig: 'Reading and Thinking', sec: 'Unit 2 Looking into the Future', cap: 'Reading and Thinking' }, spot: { page: 20, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx1u3sarek: { lesson: { title: 'Sarek National Park — Europe’s Hidden Natural Treasure（萨勒克国家公园）', fig: 'Reading and Thinking', sec: 'Unit 3 Fascinating Parks', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx1u4body: { lesson: { title: 'Listening to How Bodies Talk（读懂肢体语言）', fig: 'Reading and Thinking', sec: 'Unit 4 Body Language', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx1u5yuan: { lesson: { title: 'A Pioneer for All People（造福万民的先驱——袁隆平）', fig: 'Reading and Thinking', sec: 'Unit 5 Working the Land', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

@@ -399,6 +399,18 @@ BOOKS = {
                   ("Unit 4 Space Exploration", 37, [("Listening and Speaking", 38), ("Reading and Thinking", 40), ("Reading for Writing", 44)]),
                   ("Unit 5 The Value of Money", 49, [("Listening and Speaking", 50), ("Reading and Thinking", 52), ("Reading for Writing", 56)])],
     },
+    "yingyu-hsx1": {
+        "title": "英语 选择性必修第一册",
+        "publisher": "人民教育出版社",
+        "pdf": pdf_path("yingyu-hsx1"),
+        "page_offset": 6,
+        # 五个单元各 12 页，印刷页 1/13/25/37/49；Reading and Thinking 在第 2 页（+1）。
+        "units": [("Unit 1 People of Achievement", 1, [("Reading and Thinking", 2), ("Using Language", 6), ("Reading for Writing", 8)]),
+                  ("Unit 2 Looking into the Future", 13, [("Reading and Thinking", 14), ("Using Language", 18), ("Reading for Writing", 20)]),
+                  ("Unit 3 Fascinating Parks", 25, [("Reading and Thinking", 26), ("Using Language", 30), ("Reading for Writing", 32)]),
+                  ("Unit 4 Body Language", 37, [("Reading and Thinking", 38), ("Using Language", 42), ("Reading for Writing", 44)]),
+                  ("Unit 5 Working the Land", 49, [("Reading and Thinking", 50), ("Using Language", 54), ("Reading for Writing", 56)])],
+    },
 }
 
 HI_HEIGHT = 2048
