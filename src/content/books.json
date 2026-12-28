@@ -5458,6 +5458,21 @@
     "title": "吸热反应：Ba(OH)₂·8H₂O与NH₄Cl",
     "fig": "实验6-2",
     "sec": "第六章第一节 化学反应与能量变化"
+   },
+   "so2dissolve": {
+    "title": "SO₂溶于水",
+    "fig": "实验5-1、图5-2",
+    "sec": "第五章第一节 硫及其化合物"
+   },
+   "so4test": {
+    "title": "SO₄²⁻的检验：排除CO₃²⁻干扰",
+    "fig": "实验5-4",
+    "sec": "第五章第一节 硫及其化合物"
+   },
+   "ammonium": {
+    "title": "铵盐的性质与NH₄⁺检验",
+    "fig": "实验5-7",
+    "sec": "第五章第二节 氨和铵盐"
    }
   },
   "spots": [
@@ -5638,6 +5653,42 @@
     ],
     "label": "实验6-2 · 翻开活页",
     "noFigure": true
+   },
+   {
+    "lesson": "so2dissolve",
+    "page": 7,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验5-1 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "so4test",
+    "page": 10,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验5-4 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "ammonium",
+    "page": 18,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验5-7 · 翻开活页",
+    "noFigure": true
    }
   ]
  },
@@ -5725,6 +5776,16 @@
     "title": "牺牲阳极法：谁被保护？",
     "fig": "实验4-4",
     "sec": "第四章第三节 金属的腐蚀与防护"
+   },
+   "acidcompare": {
+    "title": "醋酸与碳酸的酸性比较",
+    "fig": "实验3-2",
+    "sec": "第三章第一节 电离平衡"
+   },
+   "mgdissolve": {
+    "title": "Mg(OH)₂的溶解与沉淀转化",
+    "fig": "实验3-3、3-5",
+    "sec": "第三章第四节 沉淀溶解平衡"
    }
   },
   "spots": [
@@ -5908,6 +5969,30 @@
      690
     ],
     "label": "实验4-4 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "acidcompare",
+    "page": 65,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验3-2 · 翻开活页",
+    "noFigure": true
+   },
+   {
+    "lesson": "mgdissolve",
+    "page": 86,
+    "bbox": [
+     50,
+     110,
+     470,
+     690
+    ],
+    "label": "实验3-3、3-5 · 翻开活页",
     "noFigure": true
    }
   ]

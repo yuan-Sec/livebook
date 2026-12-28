@@ -1,0 +1,73 @@
+// 高中化学中价值实验批次九数据：统一实验卡交互，结论由 chemModels9 提供。
+import { so2Dissolve, sulfateTest, ammoniumTest, acidCompare, mgDissolve } from './chemModels9.js';
+const head = (g, t) => { g.fillStyle = '#26424c'; g.font = 'bold 30px "Microsoft YaHei",sans-serif'; g.textAlign = 'left'; g.fillText(t, 45, 56); };
+const panel = (g, x, y, w, h, color, title, text) => { g.fillStyle = color; g.globalAlpha = .78; g.fillRect(x, y, w, h); g.globalAlpha = 1; g.fillStyle = '#263b44'; g.font = 'bold 27px "Microsoft YaHei"'; g.textAlign = 'center'; g.fillText(title, x + w / 2, y + 42); g.font = '23px "Microsoft YaHei"'; g.fillText(text, x + w / 2, y + 86); };
+const footer = (g, text) => { g.fillStyle = '#546873'; g.font = '22px "Microsoft YaHei"'; g.textAlign = 'center'; g.fillText(text, 450, 552); };
+const blend = (g, W, H, title, c1, p1, c2, p2, bottomTitle, bottomText, foot) => { head(g, title); panel(g, 70, 130, 350, 155, c1, p1[0], p1[1]); panel(g, 480, 130, 350, 155, c2, p2[0], p2[1]); panel(g, 70, 330, 760, 170, '#e8e0ca', bottomTitle, bottomText); footer(g, foot); };
+export const CHEM_EXTRAS9 = {
+  so2dissolve: {
+    id: 'so2dissolve', title: 'SO₂溶于水', bench: '观察充满SO₂的试管倒立于水中的液面变化，再用pH试纸检测溶液酸性并分析可逆反应。',
+    need: '认识SO₂易溶于水、与水反应生成酸性亚硫酸，并理解可逆反应', start: '先把充满SO₂的试管倒立水中并打开橡胶塞。',
+    modelNote: '液面高度为现象示意，不按1:40体积比精确绘制；SO₂有毒，实验应在通风处进行。',
+    initial: () => ({ step: 'invert', seen: new Set(['invert']) }),
+    actions: [{ key: 'invert', label: '倒立试管，打开塞' }, { key: 'ph', label: '测pH试纸' }, { key: 'reversible', label: '分析可逆反应' }],
+    reduce: (s, key) => { const r = so2Dissolve(key); const result = key === 'invert' ? `${r.level}` : key === 'ph' ? `${r.ph}，溶液呈${r.acidity}` : `反应：${r.formula}`; return { state: { step: key, seen: new Set([...s.seen, key]) }, label: '观察SO₂溶于水', result, status: result + '。' + r.note }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = so2Dissolve(s.step); return [`当前步骤：${s.step}`, r.note, 'SO₂+H₂O⇌H₂SO₃，亚硫酸溶液显酸性']; },
+    render: (g, W, H, s) => { const r = so2Dissolve(s.step); blend(g, W, H, 'SO₂溶于水', '#b8d6e8', [s.step === 'invert' ? '液面上升' : s.step === 'ph' ? '试纸变红' : '可逆反应', s.step === 'invert' ? '1体积水约溶40体积SO₂' : s.step === 'ph' ? 'pH<7' : 'SO₂+H₂O⇌H₂SO₃'], '#d8c6ba', ['酸性氧化物', 'SO₂与水生成H₂SO₃'], s.step === 'invert' ? '试管倒立水中，打开塞' : s.step === 'ph' ? '用pH试纸测溶液酸碱度' : '正、逆反应同时进行', r.note, 'SO₂易溶于水，水溶液显酸性'); },
+    predict: { q: '充满SO₂的试管倒立水中打开塞后，液面会怎样变化？', options: ['迅速上升', '下降', '基本不变'], answer: 0, hint: 'SO₂极易溶于水，1体积水约溶解40体积' },
+    conclusion: { quote: '二氧化硫是一种酸性氧化物，溶于水时可与水反应生成亚硫酸（H₂SO₃），亚硫酸不稳定，同时又容易分解，生成二氧化硫和水。', why: 'SO₂易溶于水，通常1体积水约溶解40体积SO₂；试管倒立水中打开塞后液面迅速上升。生成物H₂SO₃使溶液显酸性，pH试纸变红。SO₂+H₂O⇌H₂SO₃在同一条件下正、逆反应都能进行，是可逆反应；亚硫酸不稳定，受热或见光容易分解。', src: '人教版高中化学必修第二册 第五章第一节 硫及其化合物 · 实验5-1（教材第3页）' },
+  },
+  so4test: {
+    id: 'so4test', title: 'SO₄²⁻的检验：排除CO₃²⁻干扰', bench: '分别向稀硫酸、Na₂SO₄溶液、Na₂CO₃溶液滴加BaCl₂，再加入稀盐酸，比较沉淀是否溶解。',
+    need: '掌握BaSO₄难溶于稀盐酸，区分BaCO₃与BaSO₄白色沉淀', start: '先检验稀硫酸中的SO₄²⁻。',
+    modelNote: 'BaCl₂等可溶性钡盐有毒，实验须注意防护和废液处理；检验时需排除CO₃²⁻等干扰。',
+    initial: () => ({ sample: 'h2so4', seen: new Set(['h2so4']) }),
+    actions: [{ key: 'h2so4', label: '稀硫酸' }, { key: 'na2so4', label: 'Na₂SO₄溶液' }, { key: 'na2co3', label: 'Na₂CO₃溶液' }],
+    reduce: (s, key) => { const r = sulfateTest(key); return { state: { sample: key, seen: new Set([...s.seen, key]) }, label: `检验${r.name}`, result: `加BaCl₂：${r.first}；再加稀盐酸：${r.afterAcid}`, status: `${r.name}：${r.first}，加稀盐酸后${r.afterAcid}。${r.note}` }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = sulfateTest(s.sample); return [`当前：${r.name}`, `加BaCl₂：${r.first}`, `加稀盐酸：${r.afterAcid}`]; },
+    render: (g, W, H, s) => { const r = sulfateTest(s.sample); blend(g, W, H, 'SO₄²⁻的检验', '#e6e2d7', ['加BaCl₂', r.first], r.sulfate ? '#b8d6e8' : '#e2c29f', ['再加稀盐酸', r.afterAcid], r.sulfate ? '白色沉淀不溶：含SO₄²⁻' : '白色沉淀溶解并放气：BaCO₃', r.note, 'BaSO₄不溶于稀盐酸；BaCO₃溶于稀盐酸并产生CO₂'); },
+    predict: { q: '向Na₂CO₃溶液滴加BaCl₂产生白色沉淀，再加稀盐酸后沉淀会？', options: ['溶解并产生气泡', '不溶解也不冒泡', '变黄色'], answer: 0, hint: '白色沉淀是BaCO₃，能与稀盐酸反应' },
+    conclusion: { quote: '在溶液中，SO₄²⁻可与Ba²⁺反应，生成难溶于稀盐酸的白色BaSO₄沉淀。', why: '稀硫酸和Na₂SO₄溶液中均含SO₄²⁻，滴加BaCl₂生成白色BaSO₄沉淀：Ba²⁺+SO₄²⁻=BaSO₄↓；再加稀盐酸，BaSO₄不溶解。Na₂CO₃溶液与BaCl₂生成白色BaCO₃沉淀，加稀盐酸后沉淀溶解并产生CO₂：BaCO₃+2H⁺=Ba²⁺+H₂O+CO₂↑。所以检验SO₄²⁻时需排除CO₃²⁻等干扰，通常先加稀盐酸酸化，再滴加BaCl₂溶液。', src: '人教版高中化学必修第二册 第五章第一节 硫及其化合物 · 实验5-4（教材第6页）' },
+  },
+  ammonium: {
+    id: 'ammonium', title: '铵盐的性质与NH₄⁺检验', bench: '分别向NH₄Cl、NH₄NO₃、(NH₄)₂SO₄溶液加入NaOH并加热，用湿润红色石蕊试纸检验气体。',
+    need: '掌握铵盐与强碱加热放出NH₃、湿润红色石蕊试纸变蓝的检验方法', start: '先检验NH₄Cl溶液。',
+    modelNote: '加热放出NH₃有刺激性气味，实验须通风并在试管口放置湿润红色石蕊试纸；不直接闻气体。',
+    initial: () => ({ salt: 'NH4Cl', seen: new Set(['NH4Cl']) }),
+    actions: [{ key: 'NH4Cl', label: 'NH₄Cl' }, { key: 'NH4NO3', label: 'NH₄NO₃' }, { key: '(NH4)2SO4', label: '(NH₄)₂SO₄' }],
+    reduce: (s, key) => { const r = ammoniumTest(key); return { state: { salt: key, seen: new Set([...s.seen, key]) }, label: `检验${key}`, result: `放出${r.gas}；${r.litmus}`, status: `${key}：${r.note}` }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = ammoniumTest(s.salt); return [`当前：${s.salt}`, `生成气体：${r.gas}`, r.litmus]; },
+    render: (g, W, H, s) => { const r = ammoniumTest(s.salt); blend(g, W, H, '铵盐与NH₄⁺检验', '#d8c6ba', [s.salt, '+ NaOH 加热'], '#b8d6e8', ['放出气体：NH₃', '刺激性气味'], '湿润红色石蕊试纸变蓝', 'NH₄⁺+OH⁻△=NH₃↑+H₂O', r.note); },
+    predict: { q: '铵盐与NaOH溶液共热，试管口湿润红色石蕊试纸会？', options: ['变蓝', '变红', '不变色'], answer: 0, hint: '生成NH₃，溶于水显碱性' },
+    conclusion: { quote: '绝大多数铵盐易溶于水，受热易分解，与碱反应会放出氨。', why: 'NH₄Cl、NH₄NO₃、(NH₄)₂SO₄都含NH₄⁺，与NaOH溶液共热时发生反应NH₄⁺+OH⁻△=NH₃↑+H₂O，放出有刺激性气味的NH₃。NH₃溶于水显碱性，能使湿润的红色石蕊试纸变蓝，因此实验室常用铵盐与强碱共热、湿润红色石蕊试纸变蓝来检验NH₄⁺。铵盐受热也易分解，如NH₄Cl△=NH₃↑+HCl↑。', src: '人教版高中化学必修第二册 第五章第二节 氨和铵盐 · 实验5-7（教材第14页）' },
+  },
+  acidcompare: {
+    id: 'acidcompare', title: '醋酸与碳酸的酸性比较', bench: '向Na₂CO₃溶液滴加CH₃COOH，检验生成的气体，并根据现象比较Ka。',
+    need: '通过强酸制弱酸判断CH₃COOH与H₂CO₃的酸性强弱', start: '先向Na₂CO₃溶液滴加醋酸。',
+    modelNote: '教材实验3-2比较的是醋酸与碳酸；本卡按教材原文，不虚构硼酸实验。醋酸有刺激性气味，注意通风。',
+    initial: () => ({ step: 'add', seen: new Set(['add']) }),
+    actions: [{ key: 'add', label: '滴加醋酸' }, { key: 'gas', label: '检验气体' }, { key: 'compare', label: '比较Ka' }],
+    reduce: (s, key) => { const r = acidCompare(key); const result = key === 'add' ? '产生无色气泡CO₂' : key === 'gas' ? r.test : `${r.order}；${r.ka}`; return { state: { step: key, seen: new Set([...s.seen, key]) }, label: '观察醋酸与碳酸反应', result, status: result + '。' + r.note }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = acidCompare(s.step); return [`当前步骤：${s.step}`, r.note, '强酸制弱酸：CH₃COOH酸性强于H₂CO₃']; },
+    render: (g, W, H, s) => { blend(g, W, H, '醋酸与碳酸的酸性比较', '#e2c29f', ['CH₃COOH + Na₂CO₃', s.step === 'add' ? '产生气泡' : s.step === 'gas' ? '石灰水变浑浊' : '强酸制弱酸'], '#b8d6e8', ['2CH₃COOH + CO₃²⁻', '→ 2CH₃COO⁻ + CO₂↑ + H₂O'], s.step === 'compare' ? 'CH₃COOH > H₂CO₃' : '二氧化碳检验', s.step === 'compare' ? 'Ka(CH₃COOH) > Ka1(H₂CO₃)' : acidCompare(s.step).note, '醋酸酸性强于碳酸：强酸制弱酸'); },
+    predict: { q: '向Na₂CO₃溶液滴加醋酸产生气泡，能否说明醋酸酸性强于碳酸？', options: ['能，强酸制弱酸', '不能，醋酸比碳酸弱', '不能说明任何问题'], answer: 0, hint: 'CO₂是碳酸的酸酐，生成CO₂说明碳酸被制出' },
+    conclusion: { quote: '当Ka1≫Ka2时，计算多元弱酸中的c(H⁺)，或比较多元弱酸酸性的相对强弱时，通常只考虑第一步电离。', why: '向Na₂CO₃溶液滴加醋酸，立即产生无色气泡，气体通入澄清石灰水变浑浊，证明生成CO₂：2CH₃COOH+Na₂CO₃=2CH₃COONa+H₂O+CO₂↑。根据“强酸制弱酸”，CH₃COOH的酸性强于H₂CO₃。25℃时Ka(CH₃COOH)=1.75×10⁻⁵，大于H₂CO₃的Ka1=4.5×10⁻⁷。教材实验3-2只比较醋酸与碳酸，未涉及硼酸。', src: '人教版高中化学选择性必修1 第三章第一节 电离平衡 · 实验3-2（教材第61页）' },
+  },
+  mgdissolve: {
+    id: 'mgdissolve', title: 'Mg(OH)₂的溶解与沉淀转化', bench: '比较Mg(OH)₂在蒸馏水、稀盐酸中的现象，并把Mg(OH)₂沉淀转化为红褐色Fe(OH)₃。',
+    need: '应用沉淀溶解平衡解释酸溶解Mg(OH)₂及Mg(OH)₂向Fe(OH)₃的转化', start: '先观察Mg(OH)₂在蒸馏水中的现象。',
+    modelNote: '图中沉淀量、颜色变化为现象示意，不表示溶解或转化速率；Fe(OH)₃为红褐色难溶沉淀。',
+    initial: () => ({ step: 'water', seen: new Set(['water']) }),
+    actions: [{ key: 'water', label: '加蒸馏水' }, { key: 'hcl', label: '加稀盐酸' }, { key: 'convert', label: '转化为Fe(OH)₃' }],
+    reduce: (s, key) => { const r = mgDissolve(key); const result = key === 'convert' ? `颜色变化：${r.color}；${r.phenomenon}` : `${r.phenomenon}`; return { state: { step: key, seen: new Set([...s.seen, key]) }, label: key === 'water' ? 'Mg(OH)₂加蒸馏水' : key === 'hcl' ? 'Mg(OH)₂加盐酸' : 'Mg(OH)₂转化为Fe(OH)₃', result, status: `${r.phenomenon}。${r.note}` }; },
+    done: s => s.seen.size >= 3,
+    status: s => { const r = mgDissolve(s.step); return [`当前步骤：${s.step}`, r.phenomenon, r.note]; },
+    render: (g, W, H, s) => { const r = mgDissolve(s.step); const color = s.step === 'hcl' ? '#c6d8bb' : s.step === 'convert' ? '#d9b5a4' : '#e6e2d7'; blend(g, W, H, 'Mg(OH)₂的溶解与转化', color, ['Mg(OH)₂白色固体', r.phenomenon], '#b8d6e8', [s.step === 'convert' ? '红褐色Fe(OH)₃' : '现象判断', s.step === 'hcl' ? '加酸促进溶解' : s.step === 'convert' ? 'Ksp(Fe(OH)₃)更小' : '水中小于溶解平衡'], s.step === 'water' ? '蒸馏水：基本不溶' : s.step === 'hcl' ? 'Mg(OH)₂ + 2H⁺ → Mg²⁺ + 2H₂O' : '3Mg(OH)₂ + 2Fe³⁺ → 2Fe(OH)₃ + 3Mg²⁺', r.note, '沉淀溶解平衡：Q<Ksp时沉淀溶解；沉淀向更难溶方向转化'); },
+    predict: { q: '向Mg(OH)₂白色沉淀中滴加FeCl₃溶液并静置，沉淀颜色会？', options: ['逐渐变为红褐色', '逐渐变为蓝色', '始终为白色'], answer: 0, hint: 'Fe(OH)₃是红褐色且更难溶' },
+    conclusion: { quote: '根据平衡移动原理，对于在水中难溶的电解质，如果能设法不断地移去平衡体系中的相应离子，使平衡向沉淀溶解的方向移动，就可以使沉淀溶解。', why: 'Mg(OH)₂在蒸馏水中基本不溶解；加入稀盐酸时，H⁺与OH⁻反应生成水，使Mg(OH)₂的溶解平衡正向移动，白色固体逐渐溶解：Mg(OH)₂+2HCl=MgCl₂+2H₂O。向MgCl₂溶液滴加NaOH生成白色Mg(OH)₂沉淀，再滴加FeCl₃溶液，Fe³⁺结合OH⁻生成更难溶的红褐色Fe(OH)₃，使Mg(OH)₂逐渐转化为Fe(OH)₃：3Mg(OH)₂(s)+2Fe³⁺(aq)⇌2Fe(OH)₃(s)+3Mg²⁺(aq)。', src: '人教版高中化学选择性必修1 第三章第四节 沉淀溶解平衡 · 实验3-3、实验3-5（教材第82～84页）' },
+  },
+};
