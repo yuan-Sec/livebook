@@ -120,10 +120,22 @@
 
 验证：`tests/englishMini.test.js` 10/10 通过；`node tools/qa.mjs hx3u1painting hx3u2habits hx3u3climate hx3u4failure hx3u5poems --flow --shots --par=3` 5/5 通过；全库 505/505 通过。
 
+## 阶段八（2026-12-28）：高中英语选择性必修第四册接入（高中 7 册全部完成）
+
+- 平台条目：`普通高中教科书·英语选择性必修 第四册`（id `5f0829b2-fc05-479b-a51e-47f871598eba`，130 页，约 26.7 MB，公开 CDN 可匿名下载）。
+- 登记：`tools/render_pages.py`（5 个单元，page_offset 6，印刷页 1/13/25/37/49；Reading and Thinking 在第 2 页 +1，Using Language +5、Reading for Writing +7）、`src/content/editions.js`、`public/books/yingyu-hsx4/book.json`；本地渲染 130 页书页图（未入库）。
+- 活页：Unit 1「Satisfaction Guaranteed (Adapted)」（阿西莫夫科幻小说，Claire 与机器人 Tony）、Unit 2「Iconic Attractions」（四篇日期博客：25 Sep / 1 Oct / 3 Oct / 6 Oct，澳大利亚食物与原住民文化、迪吉里杜管）、Unit 3「Reaching Out Across the Sea」（海上丝绸之路、郑和下西洋、21 世纪海上丝绸之路与北极科考）、Unit 4「Volunteering in the Bush」（Jo 在巴布亚新几内亚的志愿教师博客，8 March / 17 April）、Unit 5「Working Out What You Want to Do」（职业倾向测试与 RIASEC 六种工作性格）共 5 篇，官方 PDF 原文逐段核对，数据在 `kit/englishMiniHsx4.js`。
+- 书架：`merge_english_readings.mjs` 增加 `yingyu-hsx4`，`books.json` 变为 **40 册 / 433 个活页**（英语 77 张，其中高中 7 册 36 张 Reading and Thinking 全部完成）。
+
+| 册 | book_id | 单元覆盖 | 挂载模块 | 说明 |
+|---|---|---|---|---|
+| 英语 选择性必修第四册 | yingyu-hsx4 | 5 / 5 | 5 | Reading and Thinking 板块 |
+
+验证：`tests/englishMini.test.js` 11/11 通过；`node tools/qa.mjs hx4u1satisfaction hx4u2iconic hx4u3sea hx4u4bush hx4u5career --flow --shots --par=3` 5/5 通过；全库 506/506 通过。
+
 ## 下一步
 
 1. 补齐九上 U4 Our Memory（官方页图接口触发滑动验证，待恢复后用官方页面或音频核实，不绕过验证码）。
-2. 高中英语剩余 1 册：选择性必修第四册（PDF 已下载到本机，登记并制作 Reading and Thinking 精读）。
-3. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
+2. 九年级下册：平台目前没有人教版新版条目，待正式上线后再核验接入。
 
 > AI生成

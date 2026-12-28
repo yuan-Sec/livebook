@@ -20,6 +20,7 @@ const mapping = {
   'yingyu-hsx1': [],
   'yingyu-hsx2': [],
   'yingyu-hsx3': [],
+  'yingyu-hsx4': [],
 };
 const existing = {
   'yingyu-7s': {
@@ -96,6 +97,13 @@ const existing = {
     hx3u3climate: { lesson: { title: 'Climate Change Requires the World’s Attention（气候变化需要全世界的关注）', fig: 'Reading and Thinking', sec: 'Unit 3 Environmental Protection', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx3u4failure: { lesson: { title: 'A Successful Failure（一次成功的失败）', fig: 'Reading and Thinking', sec: 'Unit 4 Adversity and Courage', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
     hx3u5poems: { lesson: { title: 'A Few Simple Forms of English Poems（几种简单的英语诗歌形式）', fig: 'Reading and Thinking', sec: 'Unit 5 Poems', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+  },
+  'yingyu-hsx4': {
+    hx4u1satisfaction: { lesson: { title: 'Satisfaction Guaranteed（Adapted）（满意的保证·节选）', fig: 'Reading and Thinking', sec: 'Unit 1 Science Fiction', cap: 'Reading and Thinking' }, spot: { page: 8, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx4u2iconic: { lesson: { title: 'Iconic Attractions: A Blog About Australia（澳大利亚标志性风物·博客）', fig: 'Reading and Thinking', sec: 'Unit 2 Iconic Attractions', cap: 'Reading and Thinking' }, spot: { page: 20, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx4u3sea: { lesson: { title: 'Reaching Out Across the Sea（向海而兴）', fig: 'Reading and Thinking', sec: 'Unit 3 Sea Exploration', cap: 'Reading and Thinking' }, spot: { page: 32, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx4u4bush: { lesson: { title: 'Volunteering in the Bush（在 bush 地区做志愿教师）', fig: 'Reading and Thinking', sec: 'Unit 4 Sharing', cap: 'Reading and Thinking' }, spot: { page: 44, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
+    hx4u5career: { lesson: { title: 'Working Out What You Want to Do（规划你的职业）', fig: 'Reading and Thinking', sec: 'Unit 5 Launching Your Career', cap: 'Reading and Thinking' }, spot: { page: 56, bbox: [45, 110, 480, 670], label: 'Reading and Thinking · 翻开活页', noFigure: true } },
   },
 };
 for (const [bookId, ids] of Object.entries(mapping)) {

@@ -435,6 +435,18 @@ BOOKS = {
                   ("Unit 4 Adversity and Courage", 37, [("Reading and Thinking", 38), ("Using Language", 42), ("Reading for Writing", 44)]),
                   ("Unit 5 Poems", 49, [("Reading and Thinking", 50), ("Using Language", 54), ("Reading for Writing", 56)])],
     },
+    "yingyu-hsx4": {
+        "title": "英语 选择性必修第四册",
+        "publisher": "人民教育出版社",
+        "pdf": pdf_path("yingyu-hsx4"),
+        "page_offset": 6,
+        # 五个单元各 12 页，印刷页 1/13/25/37/49；Reading and Thinking 在第 2 页（+1）。
+        "units": [("Unit 1 Science Fiction", 1, [("Reading and Thinking", 2), ("Using Language", 6), ("Reading for Writing", 8)]),
+                  ("Unit 2 Iconic Attractions", 13, [("Reading and Thinking", 14), ("Using Language", 18), ("Reading for Writing", 20)]),
+                  ("Unit 3 Sea Exploration", 25, [("Reading and Thinking", 26), ("Using Language", 30), ("Reading for Writing", 32)]),
+                  ("Unit 4 Sharing", 37, [("Reading and Thinking", 38), ("Using Language", 42), ("Reading for Writing", 44)]),
+                  ("Unit 5 Launching Your Career", 49, [("Reading and Thinking", 50), ("Using Language", 54), ("Reading for Writing", 56)])],
+    },
 }
 
 HI_HEIGHT = 2048
