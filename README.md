@@ -110,6 +110,7 @@ npm run preview
 ```
 
 - `npm run build` 在末尾由 `tools/website-public.mjs` 调用 `git rev-parse HEAD` 写入版本信息；没有 `.git` 的目录也能构建，版本会记为 `local`。
+- **现成离线成品下载**：[GitHub Releases · 离线软件打包](https://github.com/yuan-Sec/livebook/releases/tag/offline-2026-12-29)（6 个学科单文件 HTML + 学科 ZIP + 《山河人间》长卷整包 ZIP，约 250 MB；离线包体积大且有 92 MB 的单文件，按项目约定不入库，以 Release 附件提供）。
 - **离线单文件版**（U 盘拷走双击打开）：`LB_OFFLINE_MAX_MB=200 node tools/build_offline.mjs`，产物在 `dist-offline/`：六个学科各一份单文件 HTML + ZIP + `启动活页课本-<学科>.bat`，另含《山河人间》长卷目录与整包 ZIP。HTML 内嵌了封面贴图 `public/books/<id>/hi/000.jpg`，需要先用 `tools/render_covers.py`（或下载 PDF 后 `python tools/render_pages.py --render`）生成；`public/books/` 图片被 `.gitignore` 排除、不要上传。
   - **双击打不开 / 白屏**：每份离线包都附 `启动…bat`，可绕过系统文件关联直接用新版 Edge / Chrome 打开；页面也内置了老浏览器兼容垫片与升级提示。
   - **《山河人间》首次展开慢**：长卷的最终合成着色器在 Windows 默认 ANGLE/D3D11 后端上需编译约 1 分钟；用同目录的 `启动山河人间.bat` 会指定 Vulkan 后端，约 8 秒即可展开（显卡不支持 Vulkan 时仍可直接双击 `index.html`）。
