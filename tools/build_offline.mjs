@@ -38,6 +38,9 @@ async function buildSubject(subject) {
   fs.rmSync(`${dir}/index.html`);
   fs.writeFileSync(`${dir}/活页课本.html`, html);
   fs.writeFileSync(`${dir}/${offlineZipName(subject)}`, zip);
+  // 本地交付：每门学科一份，直接放在 dist-offline/ 顶层，方便整目录拷走
+  fs.copyFileSync(`${dir}/活页课本.html`, `dist-offline/活页课本-${subject.label}.html`);
+  fs.copyFileSync(`${dir}/${offlineZipName(subject)}`, `dist-offline/${offlineZipName(subject)}`);
   console.log(`${subject.label}离线版（${ids.length} 册）：HTML ${format(html.length)}，ZIP ${format(zip.length)}`);
   // 英语含朗读，未压缩的 HTML 可能超过 Pages 限额；网站只分发该册 ZIP。
   const publicHtml = `public${offlinePath(subject, 'html')}`;
@@ -46,10 +49,34 @@ async function buildSubject(subject) {
   fs.copyFileSync(`${dir}/${offlineZipName(subject)}`, `public${offlinePath(subject, 'zip')}`);
 }
 // 等所有包都收尾再退出，失败后重试时不会撞上上一轮的写入。
-const results = await Promise.allSettled(OFFLINE_SUBJECTS.map(buildSubject));
+fs.mkdirSync('dist-offline', { recursive: true });
+const results = await Promise.allSettled([...OFFLINE_SUBJECTS.map(buildSubject), buildScroll()]);
 const errors = results.filter(r => r.status === 'rejected').map(r => r.reason);
 if (errors.length) throw new AggregateError(errors, '离线版构建失败');
 for (const extension of ['html', 'zip']) fs.rmSync(`public/offline.${extension}`, { force: true });
+for (const old of fs.readdirSync('public').filter(f => /^offline-english-\d+-\d+\.(html|zip)$/.test(f))) {
+  fs.rmSync(`public/${old}`, { force: true });
+}
+
+// 《山河人间》长卷是独立的静态站点，单独打一份离线包（目录 + ZIP）
+async function buildScroll() {
+  const dir = 'dist-offline/山河人间';
+  fs.rmSync(dir, { recursive: true, force: true });
+  await run('python3', ['-B', 'scroll/serve.py', '--build-web', dir], { env: { ...process.env, NODE_OPTIONS: '' } });
+  const files = [{ name: '山河人间/打开说明.txt', data: Buffer.from(
+    '\uFEFF山河人间 · 离线长卷\r\n\r\n1. 解压后双击“山河人间/index.html”，用新版 Edge 或 Chrome 打开，无需联网。\r\n2. 长卷为多文件目录，转发时请发送整个压缩包，不要只发 HTML。\r\n', 'utf8') }];
+  const walk = (root, rel) => {
+    for (const item of fs.readdirSync(root, { withFileTypes: true })) {
+      const full = `${root}/${item.name}`, inside = `${rel}/${item.name}`;
+      if (item.isDirectory()) walk(full, inside);
+      else files.push({ name: inside, data: fs.readFileSync(full) });
+    }
+  };
+  walk(dir, '山河人间');
+  const zip = await zipFiles(files);
+  fs.writeFileSync('dist-offline/山河人间（离线版）.zip', zip);
+  console.log(`山河人间长卷离线版（${files.length} 个文件）：ZIP ${format(zip.length)}`);
+}
 
 function inlineHtml(dir) {
   let html = fs.readFileSync(`${dir}/index.html`, 'utf8');
@@ -63,7 +90,8 @@ function inlineHtml(dir) {
 }
 
 function checkSize(subject, type, bytes) {
-  if (bytes > 25 * MiB) throw new Error(`${subject.label}离线版 ${type}（${format(bytes)}）超过网站单个文件 25 MiB 的上限`);
+  const limit = (Number(process.env.LB_OFFLINE_MAX_MB) || 25) * MiB;
+  if (bytes > limit) throw new Error(`${subject.label}离线版 ${type}（${format(bytes)}）超过 ${limit / MiB} MiB 的上限`);
 }
 
 async function zipFiles(files) {

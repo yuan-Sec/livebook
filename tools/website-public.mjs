@@ -42,7 +42,12 @@ export function websitePublic(builtAt) {
       }
       // 各学科工作目录不一定有别科的封面，自测打包不能因此失败；发布时 tools/deploy.sh 会在打包前后各查一次，缺了就停。
       try { checkCovers(dir); } catch (e) { console.warn(`提醒（只影响发布）：${e.message}`); }
-      const commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: config.root, encoding: 'utf8' }).trim();
+      let commit = 'local';
+      try {
+        commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: config.root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      } catch {
+        // 没有 .git 的本地工作副本（如从远端同步下来的目录）照常打包，版本记为 local
+      }
       fs.writeFileSync(path.join(dir, 'release.json'), JSON.stringify({ commit, builtAt }) + '\n');
     },
   };
