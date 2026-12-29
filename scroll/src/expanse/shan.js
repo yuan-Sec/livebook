@@ -110,7 +110,9 @@ async function prepare(step,initial={focus:'first'}){
      }
    }
    await pause()
-   reserveSound()
+   // Creating the audio context can block the main thread for a second or
+   // more on some systems. Let the scroll appear first, then warm it up.
+   setTimeout(reserveSound,1600)
    await pause()
  }catch(error){openingError=error}
  finally{channel.port1.close();channel.port2.close()}

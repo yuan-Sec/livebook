@@ -14,7 +14,7 @@ function readme(open) {
   ].join('\r\n');
 }
 
-export const OFFLINE_README = readme('右键“活页课本.html”，选择“打开方式”→新版 Microsoft Edge 或 Google Chrome。');
+export const OFFLINE_README = readme('右键“活页课本.html”，选择“打开方式”→新版 Microsoft Edge 或 Google Chrome；或者直接双击同目录的“启动活页课本.bat”，它会自动用 Edge / Chrome 打开。');
 export const offlinePackReadme = (subjects) => readme([
   '每个科目或英语分册一个 HTML 文件，双击对应的文件就能打开，不用联网。',
   ...subjects.map((subject) => `   双击“${offlineHtmlName(subject)}”打开${subject.label}。`),

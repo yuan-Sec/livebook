@@ -15,6 +15,37 @@ const deflate = promisify(zlib.deflateRaw);
 const MiB = 1024 * 1024;
 const format = (bytes) => `${(bytes / MiB).toFixed(2)} MiB`;
 
+// 双击 HTML 打不开时（默认浏览器不是 Edge/Chrome、或文件关联到了别的软件），
+// 同目录的 .bat 会直接用 Edge / Chrome 打开，不依赖系统文件关联。
+const BROWSER_BAT = (html, extra) => [
+  '@echo off',
+  'chcp 65001>nul',
+  'setlocal',
+  'set "HERE=%~dp0"',
+  'set "HTML="',
+  `for %%F in ("${html}") do if not defined HTML set "HTML=%%~fF"`,
+  'if not defined HTML goto missing',
+  'set "BROWSER="',
+  'if not defined BROWSER if exist "%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe" set "BROWSER=%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe"',
+  'if not defined BROWSER if exist "%ProgramFiles%\\Microsoft\\Edge\\Application\\msedge.exe" set "BROWSER=%ProgramFiles%\\Microsoft\\Edge\\Application\\msedge.exe"',
+  'if not defined BROWSER if exist "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe" set "BROWSER=%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe"',
+  'if not defined BROWSER if exist "%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe" set "BROWSER=%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe"',
+  'if not defined BROWSER if exist "%LocalAppData%\\Google\\Chrome\\Application\\chrome.exe" set "BROWSER=%LocalAppData%\\Google\\Chrome\\Application\\chrome.exe"',
+  'if not defined BROWSER goto fallback',
+  `start "" "%BROWSER%" ${extra ? extra + ' ' : ''}"%HTML%"`,
+  'goto done',
+  ':fallback',
+  'start "" "%HTML%"',
+  'goto done',
+  ':missing',
+  'echo HTML file not found.',
+  'pause',
+  ':done',
+  '',
+].join('\r\n');
+const SUBJECT_BAT = BROWSER_BAT('%HERE%*.html', '');
+const SCROLL_BAT = BROWSER_BAT('%HERE%index.html', '--use-angle=vulkan --user-data-dir="%LocalAppData%\\LiveBookScroll" --no-first-run --no-default-browser-check');
+
 async function buildSubject(subject) {
   const ids = visibleBooks.filter(book => includesBook(subject, book)).map(book => book.id);
   const dir = `dist-offline/${subject.slug}`;
@@ -31,15 +62,18 @@ async function buildSubject(subject) {
   const folder = offlineFolder(subject);
   const zip = await zipFiles([
     { name: `${folder}/活页课本.html`, data: html },
+    { name: `${folder}/启动活页课本.bat`, data: Buffer.from(SUBJECT_BAT, 'utf8') },
     { name: `${folder}/打开说明.txt`, data: Buffer.from(OFFLINE_README, 'utf8') },
   ]);
   checkSize(subject, 'ZIP', zip.length);
   fs.rmSync(`${dir}/assets`, { recursive: true, force: true });
   fs.rmSync(`${dir}/index.html`);
   fs.writeFileSync(`${dir}/活页课本.html`, html);
+  fs.writeFileSync(`${dir}/启动活页课本.bat`, SUBJECT_BAT);
   fs.writeFileSync(`${dir}/${offlineZipName(subject)}`, zip);
   // 本地交付：每门学科一份，直接放在 dist-offline/ 顶层，方便整目录拷走
   fs.copyFileSync(`${dir}/活页课本.html`, `dist-offline/活页课本-${subject.label}.html`);
+  fs.writeFileSync(`dist-offline/启动活页课本-${subject.label}.bat`, BROWSER_BAT(`%HERE%活页课本-${subject.label}.html`, ''), 'utf8');
   fs.copyFileSync(`${dir}/${offlineZipName(subject)}`, `dist-offline/${offlineZipName(subject)}`);
   console.log(`${subject.label}离线版（${ids.length} 册）：HTML ${format(html.length)}，ZIP ${format(zip.length)}`);
   // 英语含朗读，未压缩的 HTML 可能超过 Pages 限额；网站只分发该册 ZIP。
@@ -63,8 +97,13 @@ async function buildScroll() {
   const dir = 'dist-offline/山河人间';
   fs.rmSync(dir, { recursive: true, force: true });
   await run('python3', ['-B', 'scroll/serve.py', '--build-web', dir], { env: { ...process.env, NODE_OPTIONS: '' } });
+  fs.writeFileSync(`${dir}/启动山河人间.bat`, SCROLL_BAT);
   const files = [{ name: '山河人间/打开说明.txt', data: Buffer.from(
-    '\uFEFF山河人间 · 离线长卷\r\n\r\n1. 解压后双击“山河人间/index.html”，用新版 Edge 或 Chrome 打开，无需联网。\r\n2. 长卷为多文件目录，转发时请发送整个压缩包，不要只发 HTML。\r\n', 'utf8') }];
+    '\uFEFF山河人间 · 离线长卷\r\n\r\n' +
+    '1. 解压后双击“山河人间/启动山河人间.bat”打开（推荐）：它会用 Edge / Chrome 的 Vulkan 后端，约 8 秒展开。\r\n' +
+    '2. 也可以直接双击“山河人间/index.html”。Windows 下默认图形后端需要编译三维画面着色器，首次打开可能卡 1 分钟左右，属正常现象。\r\n' +
+    '3. 若用 .bat 打开后画面异常（显卡不支持 Vulkan），请直接双击 index.html。\r\n' +
+    '4. 长卷为多文件目录，转发时请发送整个压缩包，不要只发 HTML；无需联网。\r\n', 'utf8') }];
   const walk = (root, rel) => {
     for (const item of fs.readdirSync(root, { withFileTypes: true })) {
       const full = `${root}/${item.name}`, inside = `${rel}/${item.name}`;

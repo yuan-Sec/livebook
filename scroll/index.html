@@ -274,7 +274,16 @@ window.ShanOpening=(function(){
    timer=setTimeout(slow,9500)
    loadReader('?retry='+Date.now())
  }
- function slow(){if(!closed)actions.hidden=false}
+ function slow(){
+  if(closed)return
+  actions.hidden=false
+  if(location.protocol==='file:'&&!actions.dataset.tip){
+    actions.dataset.tip='1'
+    var tip=document.createElement('span')
+    tip.textContent=' 首次打开需编译三维画面，Windows 默认图形后端约 1 分钟；想更快，请关闭本页后双击同目录的“启动山河人间.bat”'
+    actions.appendChild(tip)
+  }
+}
  // Coalesce brief stages so the first caption can be read. Never hold
  // the reader for a caption, and surface a load failure immediately.
  var changed=performance.now()

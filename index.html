@@ -26,6 +26,28 @@
       } catch (e) {}
     })();
   </script>
+  <script>
+    // 老浏览器兼容：补齐较新的内置方法，并检测语法支持。版本过旧时给出明确提示，避免只看到白屏。
+    (function () {
+      if (!Object.hasOwn) Object.hasOwn = function (o, k) { return Object.prototype.hasOwnProperty.call(o, k); };
+      if (!Promise.withResolvers) Promise.withResolvers = function () { var r, j, p = new Promise(function (a, b) { r = a; j = b; }); return { promise: p, resolve: r, reject: j }; };
+      if (!Array.prototype.at) Object.defineProperty(Array.prototype, 'at', { value: function (n) { n = Math.trunc(n) || 0; if (n < 0) n += this.length; return this[n]; }, writable: true, configurable: true });
+      if (!Array.prototype.findLast) Object.defineProperty(Array.prototype, 'findLast', { value: function (f, t) { for (var i = this.length - 1; i >= 0; i--) if (f.call(t, this[i], i, this)) return this[i]; }, writable: true, configurable: true });
+      if (!String.prototype.replaceAll) Object.defineProperty(String.prototype, 'replaceAll', { value: function (s, r) { if (s instanceof RegExp) { if (!s.global) throw new TypeError('replaceAll must be called with a global RegExp'); return this.replace(s, r); } return this.split(String(s)).join(String(r)); }, writable: true, configurable: true });
+      if (!window.structuredClone) window.structuredClone = function (v) { return JSON.parse(JSON.stringify(v)); };
+      var ok = true;
+      try { new Function('var o={}; return (o?.a ?? 1) + (o.x ||= 2);'); } catch (e) { ok = false; }
+      if (ok) return;
+      document.addEventListener('DOMContentLoaded', function () {
+        var d = document.createElement('div');
+        d.setAttribute('style', 'position:fixed;inset:0;z-index:2147483647;background:#f7f1e3;color:#3a2f25;font:16px/1.8 system-ui,sans-serif;padding:12vh 8vw;');
+        d.innerHTML = '<h2 style="font-size:22px;margin:0 0 12px">当前浏览器版本过旧，无法打开活页课本</h2>' +
+          '<p>请用新版 <b>Microsoft Edge</b> 或 <b>Google Chrome</b> 打开本文件。</p>' +
+          '<p>如果双击没有反应，请右键这个 HTML 文件 →「打开方式」→ 选择 Edge 或 Chrome；也可以双击同目录的「启动活页课本.bat」。</p>';
+        document.body.appendChild(d);
+      });
+    })();
+  </script>
 </head>
 <body>
   <canvas id="c" tabindex="0" aria-label="3D 课本"></canvas>
